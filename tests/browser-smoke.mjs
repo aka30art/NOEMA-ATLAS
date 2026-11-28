@@ -44,11 +44,12 @@ try {
   assert.equal(await page.title(), "NOEMA ATLAS");
   assert.equal(await page.locator("#domains .domain").count(), 12, "all domains render");
   assert.equal(await page.locator("#collections-home .collection").count(), 6, "all collections render");
+  assert.equal(await page.locator("#style-reference-list .style-card").count(), 40, "named style reference index renders");
   assert.equal(await page.locator("#cards .card").count(), 36, "library renders one page of prompts");
   assert.equal(await page.locator("#count").innerText(), "2,400 MATCHING RECORDS", "all published prompts are indexed");
   assert.equal(await page.locator("#lab-list .lab").count(), 30, "all creative lab references render");
   assert.equal(await page.locator("#workflow-list .lab").count(), 4, "all workflows render");
-  assert.equal(datasetResponses.size, 19, "all seven base datasets and twelve domain prompt datasets load");
+  assert.equal(datasetResponses.size, 21, "all nine base datasets and twelve domain prompt datasets load");
   assert.ok([...datasetResponses].every(([url, status]) => url.startsWith("/NOEMA-ATLAS/data/") && status === 200), "datasets load from the GitHub Pages project path");
   assert.match(await page.locator(".status").innerText(), /SYSTEM ONLINE/);
 
@@ -59,6 +60,10 @@ try {
     await page.locator("#domain").selectOption(domain);
     assert.equal(await page.locator("#count").innerText(), "200 MATCHING RECORDS", `${domain} has at least 200 published prompts`);
     assert.equal(await page.locator("#cards .card").count(), 36, `${domain} first page is paginated`);
+    assert.equal(await page.locator("#subcategory option").count(), 9, `${domain} specialist categories load`);
+    await page.locator("#subcategory").selectOption({ index: 1 });
+    assert.ok(Number((await page.locator("#count").innerText()).split(" ")[0].replace(/,/g, "")) > 0, `${domain} subcategory filter returns prompts`);
+    await page.locator("#subcategory").selectOption("all");
   }
   await page.locator("#domain").selectOption("all");
   await page.locator("#pagination [data-page=\"next\"]").click();
@@ -84,6 +89,13 @@ try {
   assert.ok(filteredCount > 0 && filteredCount < 36, "global search filters the current prompt page");
 
   await page.locator("#search").fill("");
+  await page.locator('nav button[data-view="collections"]').click();
+  await page.locator("#style-type").selectOption("anime");
+  assert.equal(await page.locator("#style-reference-list .style-card").count(), 10, "anime style references are filterable");
+  await page.locator("#style-type").selectOption("all");
+  await page.locator("#style-reference-list [data-style-use]").first().click();
+  assert.notEqual(await page.locator("#fields input[data-field=styleDna]").inputValue(), "", "style reference loads into the prompt builder");
+  await page.locator('nav button[data-view="library"]').click();
   await page.locator("#collection").selectOption("anime-cartoon");
   assert.equal(await page.locator("#cards .card").count(), 10, "specialist Anime & Cartoon collection filters correctly");
   await page.locator("#collection").selectOption("toys-collectibles");
