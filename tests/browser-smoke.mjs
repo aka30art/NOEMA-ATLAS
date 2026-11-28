@@ -68,7 +68,7 @@ try {
   }
   await page.locator("#domain").selectOption("all");
   await page.locator("#pagination [data-page=\"next\"]").click();
-  assert.match(await page.locator("#pagination .page-status").innerText(), /PAGE 2 \/ 68/);
+  assert.match(await page.locator("#pagination .page-status").innerText(), /PAGE 2 \/ 73/);
   await page.locator("#pagination [data-page=\"previous\"]").click();
   const firstCard = page.locator("#cards .card").first();
   const firstTitle = await firstCard.locator("h3").innerText();
