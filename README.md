@@ -49,3 +49,12 @@ Ink `#0B0D0C` · Graphite `#191D1B` · Industrial `#292E2B` · Concrete `#777B77
 - Prompt refinement removes repetitive generic endings and adds a focused production-quality instruction relevant to the prompt's specialist category.
 - Named references are used as visual-language guidance for original work. Brand marks should be supplied/authorised; protected characters, exact frames and franchise logos are not recreated by default.
 - The six curated collections remain cross-discipline shelves and are not replaced by the specialist taxonomy.
+
+
+## Phase 2F — Brand Advertising Studio
+- All 50 brand references now carry advertising-first prompt direction and a structured brand advertising DNA profile: positioning, hero products, campaign territories, audience and copy tone.
+- The Brand Advertising Studio appears when BRANDS is selected in the Style DNA index.
+- Random Brand Ad selects across all 50 brands by default, or within the selected industry filter.
+- Randomise This Brand keeps the chosen/current brand while generating a new advertising execution; New Campaign Concept creates a different campaign direction for that brand.
+- Generated prompts combine the brand profile with industry-compatible campaign formats, scenes, compositions and lighting. Prompts can be copied or loaded into Prompt Builder.
+- Randomisation runs locally in the browser; no external AI service, backend or API key is required.
