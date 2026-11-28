@@ -986,7 +986,7 @@
       "promptRule": "Resolve preserve wheelbase, functional openings, scale cues and coherent panel construction; remove decorative detail that does not help the brief."
     },
     {
-      "id": "character-creature",
+      "id": "3d-character-creature",
       "domainId": "3d-objects",
       "name": "Characters & Creatures",
       "description": "Digital characters, anatomy, creatures and sculpted figures.",
