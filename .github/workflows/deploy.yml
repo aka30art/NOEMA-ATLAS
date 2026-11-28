@@ -46,10 +46,12 @@ jobs:
           test -s _site/index.html
           test -s _site/styles.css
           test -s _site/app.js
-          test "$(find _site/data -maxdepth 1 -type f -name '*.json' | wc -l)" -eq 7
+          test "$(find _site/data -maxdepth 1 -type f -name '*.json' | wc -l)" -eq 9
+          test -s _site/data/subcategories.json
+          test -s _site/data/style-references.json
           test "$(find _site/data/prompts -maxdepth 1 -type f -name '*.json' | wc -l)" -eq 12
           test -s _site/data/prompts/art.json
-          test "$(find _site -type f | wc -l)" -eq 22
+          test "$(find _site -type f | wc -l)" -eq 24
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5

@@ -1,0 +1,1586 @@
+{
+  "schemaVersion": "1.0.0",
+  "items": [
+    {
+      "id": "key-illustration",
+      "domainId": "art",
+      "name": "Key Illustration",
+      "description": "Narrative hero images and editorial illustration.",
+      "keywords": [
+        "key illustration",
+        "narrative",
+        "story",
+        "hero art"
+      ],
+      "focus": "a clear focal action, readable silhouettes and a deliberate depth hierarchy",
+      "promptRule": "Resolve a clear focal action, readable silhouettes and a deliberate depth hierarchy; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "concept-visual-development",
+      "domainId": "art",
+      "name": "Concept Art & Visual Development",
+      "description": "Environment, prop and production concept development.",
+      "keywords": [
+        "concept art",
+        "visual development",
+        "environment concept",
+        "production design"
+      ],
+      "focus": "design decisions that communicate scale, function and visual continuity",
+      "promptRule": "Resolve design decisions that communicate scale, function and visual continuity; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "character-creature",
+      "domainId": "art",
+      "name": "Character & Creature Design",
+      "description": "Character studies, anatomy, costume and creature development.",
+      "keywords": [
+        "character",
+        "creature",
+        "anatomy",
+        "costume",
+        "turnaround"
+      ],
+      "focus": "a memorable silhouette, believable anatomy and repeatable construction details",
+      "promptRule": "Resolve a memorable silhouette, believable anatomy and repeatable construction details; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "editorial-poster",
+      "domainId": "art",
+      "name": "Editorial & Poster Art",
+      "description": "Editorial graphics, poster illustration and campaign artwork.",
+      "keywords": [
+        "poster",
+        "editorial",
+        "campaign",
+        "cover art"
+      ],
+      "focus": "a strong headline zone, controlled graphic hierarchy and thumbnail legibility",
+      "promptRule": "Resolve a strong headline zone, controlled graphic hierarchy and thumbnail legibility; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "fine-art-painting",
+      "domainId": "art",
+      "name": "Fine Art & Painting",
+      "description": "Painterly studies, still life and traditional art direction.",
+      "keywords": [
+        "painting",
+        "painted",
+        "fine art",
+        "still-life",
+        "still life",
+        "watercolour",
+        "oil"
+      ],
+      "focus": "a considered value structure, material-specific mark-making and restrained edge variation",
+      "promptRule": "Resolve a considered value structure, material-specific mark-making and restrained edge variation; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "abstract-geometric",
+      "domainId": "art",
+      "name": "Abstract & Geometric Art",
+      "description": "Non-representational, geometric and form-led image making.",
+      "keywords": [
+        "abstract",
+        "geometric",
+        "modular",
+        "minimal"
+      ],
+      "focus": "a clear system of proportion, repetition, contrast and negative space",
+      "promptRule": "Resolve a clear system of proportion, repetition, contrast and negative space; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "manga-comics",
+      "domainId": "art",
+      "name": "Manga & Sequential Art",
+      "description": "Manga panels, comics and sequential storytelling.",
+      "keywords": [
+        "manga",
+        "comic",
+        "panel",
+        "sequential",
+        "inked"
+      ],
+      "focus": "panel continuity, expressive line weight and a readable action path",
+      "promptRule": "Resolve panel continuity, expressive line weight and a readable action path; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "generative-visuals",
+      "domainId": "art",
+      "name": "Generative & Experimental Art",
+      "description": "Procedural, hybrid and experimental visual artwork.",
+      "keywords": [
+        "generative",
+        "procedural",
+        "experimental",
+        "algorithmic"
+      ],
+      "focus": "repeatable visual rules, controlled variation and a distinct visual hierarchy",
+      "promptRule": "Resolve repeatable visual rules, controlled variation and a distinct visual hierarchy; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "portrait-fashion",
+      "domainId": "photo",
+      "name": "Portrait & Fashion",
+      "description": "Portraiture, fashion editorials and character-led photography.",
+      "keywords": [
+        "portrait",
+        "fashion",
+        "model",
+        "beauty"
+      ],
+      "focus": "lens perspective, pose, skin rendering and background separation",
+      "promptRule": "Resolve lens perspective, pose, skin rendering and background separation; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "product-still-life",
+      "domainId": "photo",
+      "name": "Product & Still Life",
+      "description": "Product campaigns, object studies and still-life lighting.",
+      "keywords": [
+        "product",
+        "still life",
+        "packshot",
+        "object"
+      ],
+      "focus": "shape-defining reflections, edge separation and accurate material response",
+      "promptRule": "Resolve shape-defining reflections, edge separation and accurate material response; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "architecture-interiors",
+      "domainId": "photo",
+      "name": "Architecture & Interiors",
+      "description": "Architectural records, interior photography and spatial studies.",
+      "keywords": [
+        "architecture",
+        "architectural",
+        "interior",
+        "building",
+        "room"
+      ],
+      "focus": "vertical control, spatial depth and plausible ambient-to-practical light balance",
+      "promptRule": "Resolve vertical control, spatial depth and plausible ambient-to-practical light balance; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "automotive-transport",
+      "domainId": "photo",
+      "name": "Automotive & Transport",
+      "description": "Vehicle photography and mobility imagery.",
+      "keywords": [
+        "vehicle",
+        "automotive",
+        "car",
+        "motorcycle",
+        "train",
+        "aircraft"
+      ],
+      "focus": "body-line reflections, motion cues and precise perspective",
+      "promptRule": "Resolve body-line reflections, motion cues and precise perspective; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "landscape-nature",
+      "domainId": "photo",
+      "name": "Landscape & Nature",
+      "description": "Landscape, wildlife and environmental photography.",
+      "keywords": [
+        "landscape",
+        "nature",
+        "wildlife",
+        "coast",
+        "mountain",
+        "forest"
+      ],
+      "focus": "atmospheric depth, natural light direction and credible environmental scale",
+      "promptRule": "Resolve atmospheric depth, natural light direction and credible environmental scale; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "documentary-street",
+      "domainId": "photo",
+      "name": "Documentary & Street",
+      "description": "Observational, street and documentary image making.",
+      "keywords": [
+        "documentary",
+        "street",
+        "observational",
+        "candid"
+      ],
+      "focus": "authentic moment timing, contextual detail and unobtrusive framing",
+      "promptRule": "Resolve authentic moment timing, contextual detail and unobtrusive framing; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "macro-material",
+      "domainId": "photo",
+      "name": "Macro & Material Studies",
+      "description": "Close-up studies of surfaces, objects and fine detail.",
+      "keywords": [
+        "macro",
+        "material",
+        "texture",
+        "surface",
+        "close-up"
+      ],
+      "focus": "magnification scale, focus depth and visible microstructure",
+      "promptRule": "Resolve magnification scale, focus depth and visible microstructure; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "commercial-campaign",
+      "domainId": "photo",
+      "name": "Commercial & Campaign",
+      "description": "Brand, food, hospitality and commercial campaign photography.",
+      "keywords": [
+        "commercial",
+        "campaign",
+        "brand",
+        "food",
+        "beverage"
+      ],
+      "focus": "message hierarchy, purposeful subject placement and campaign-ready negative space",
+      "promptRule": "Resolve message hierarchy, purposeful subject placement and campaign-ready negative space; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "cinematic-coverage",
+      "domainId": "video",
+      "name": "Cinematic Shots & Coverage",
+      "description": "Shot design, camera movement and narrative coverage.",
+      "keywords": [
+        "opening",
+        "tracking shot",
+        "reveal sequence",
+        "coverage",
+        "establishing"
+      ],
+      "focus": "shot duration, motivated movement, screen direction and a clean edit point",
+      "promptRule": "Resolve shot duration, motivated movement, screen direction and a clean edit point; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "brand-commercial",
+      "domainId": "video",
+      "name": "Brand & Commercial Film",
+      "description": "Commercials, brand films and product-led stories.",
+      "keywords": [
+        "brand film",
+        "commercial",
+        "advert",
+        "campaign film"
+      ],
+      "focus": "message clarity, product visibility and coherent visual progression",
+      "promptRule": "Resolve message clarity, product visibility and coherent visual progression; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "music-video",
+      "domainId": "video",
+      "name": "Music Videos & Performance",
+      "description": "Performance films, music-led visuals and artist imagery.",
+      "keywords": [
+        "music video",
+        "performance",
+        "concert",
+        "artist",
+        "dance"
+      ],
+      "focus": "rhythmic movement, performance continuity and image changes that support the music",
+      "promptRule": "Resolve rhythmic movement, performance continuity and image changes that support the music; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "animation-motion",
+      "domainId": "video",
+      "name": "Animation & Motion Design",
+      "description": "2D/3D animation, titles and motion graphics.",
+      "keywords": [
+        "animation",
+        "motion graphics",
+        "animated",
+        "title sequence",
+        "kinetic type"
+      ],
+      "focus": "timing curves, consistent design states and legible transitions",
+      "promptRule": "Resolve timing curves, consistent design states and legible transitions; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "vfx-compositing",
+      "domainId": "video",
+      "name": "VFX & Compositing",
+      "description": "Visual effects, plates, compositing and integration.",
+      "keywords": [
+        "vfx",
+        "composit",
+        "visual effect",
+        "green screen",
+        "plate"
+      ],
+      "focus": "perspective, lens response, light wrap and matching grain",
+      "promptRule": "Resolve perspective, lens response, light wrap and matching grain; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "documentary-film",
+      "domainId": "video",
+      "name": "Short-Form Narrative & Documentary",
+      "description": "Compact narrative sequences, short-form visual stories and documentary-style coverage.",
+      "keywords": [
+        "documentary",
+        "interview",
+        "non-fiction",
+        "observational film",
+        "three-shot micro story",
+        "micro story",
+        "short film",
+        "documentary coverage"
+      ],
+      "focus": "factual continuity, purposeful coverage and unobtrusive camera behaviour",
+      "promptRule": "Resolve factual continuity, purposeful coverage and unobtrusive camera behaviour; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "product-film",
+      "domainId": "video",
+      "name": "Product & Object Film",
+      "description": "Product reveals, close-ups and functional demonstrations.",
+      "keywords": [
+        "product film",
+        "product reveal",
+        "device",
+        "unboxing"
+      ],
+      "focus": "feature legibility, controlled reflections and camera movement that explains form",
+      "promptRule": "Resolve feature legibility, controlled reflections and camera movement that explains form; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "short-form-social",
+      "domainId": "video",
+      "name": "Short-form Loops & Social Video",
+      "description": "Platform-native vertical clips, compact social stories and looping motion assets.",
+      "keywords": [
+        "short-form",
+        "social",
+        "vertical",
+        "reel",
+        "short",
+        "seamless motion loop",
+        "short-form",
+        "social",
+        "vertical",
+        "reel",
+        "short"
+      ],
+      "focus": "a fast opening hook, safe text zones and one clear visual idea per beat",
+      "promptRule": "Resolve a fast opening hook, safe text zones and one clear visual idea per beat; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "briefing-planning",
+      "domainId": "agents",
+      "name": "Briefing & Planning",
+      "description": "Intake, scoping and conversion of requests into briefs.",
+      "keywords": [
+        "brief",
+        "intake",
+        "planning",
+        "scope",
+        "requirements"
+      ],
+      "focus": "confirmed inputs, assumptions, deliverables and decision points",
+      "promptRule": "Resolve confirmed inputs, assumptions, deliverables and decision points; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "research-synthesis",
+      "domainId": "agents",
+      "name": "Research & Synthesis",
+      "description": "Structured research, evidence synthesis and insight extraction.",
+      "keywords": [
+        "research",
+        "synthesis",
+        "source",
+        "evidence",
+        "analysis"
+      ],
+      "focus": "source traceability, uncertainty labels and concise findings",
+      "promptRule": "Resolve source traceability, uncertainty labels and concise findings; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "creative-direction",
+      "domainId": "agents",
+      "name": "Creative Direction",
+      "description": "Art direction, ideation and concept development agents.",
+      "keywords": [
+        "creative direction",
+        "art direction",
+        "concept",
+        "ideation"
+      ],
+      "focus": "a clear creative objective, reference boundaries and selection criteria",
+      "promptRule": "Resolve a clear creative objective, reference boundaries and selection criteria; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "production-operations",
+      "domainId": "agents",
+      "name": "Production & Operations",
+      "description": "Production planning, coordination and repeatable workflows.",
+      "keywords": [
+        "production",
+        "operations",
+        "schedule",
+        "handoff",
+        "project"
+      ],
+      "focus": "owners, dependencies, checkpoints and handoff outputs",
+      "promptRule": "Resolve owners, dependencies, checkpoints and handoff outputs; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "prompt-engineering",
+      "domainId": "agents",
+      "name": "Prompt Engineering",
+      "description": "Prompt design, testing and model-aware instruction sets.",
+      "keywords": [
+        "prompt",
+        "instruction",
+        "system",
+        "template",
+        "model"
+      ],
+      "focus": "explicit variables, precedence rules and testable output criteria",
+      "promptRule": "Resolve explicit variables, precedence rules and testable output criteria; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "evaluation-qa",
+      "domainId": "agents",
+      "name": "Evaluation & Quality Assurance",
+      "description": "Review, evaluation, validation and quality-control agents.",
+      "keywords": [
+        "evaluation",
+        "quality",
+        "qa",
+        "review",
+        "validation",
+        "audit"
+      ],
+      "focus": "measurable acceptance criteria, failure cases and revision actions",
+      "promptRule": "Resolve measurable acceptance criteria, failure cases and revision actions; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "automation-tool-use",
+      "domainId": "agents",
+      "name": "Automation & Tool Use",
+      "description": "Tool-enabled workflows and safe action orchestration.",
+      "keywords": [
+        "automation",
+        "tool",
+        "api",
+        "action",
+        "integration"
+      ],
+      "focus": "permitted actions, required confirmations and recovery behaviour",
+      "promptRule": "Resolve permitted actions, required confirmations and recovery behaviour; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "multi-agent-systems",
+      "domainId": "agents",
+      "name": "Multi-agent Systems",
+      "description": "Role orchestration, delegation and coordinated agent teams.",
+      "keywords": [
+        "multi-agent",
+        "orchestration",
+        "delegation",
+        "agent team"
+      ],
+      "focus": "non-overlapping responsibilities, shared state and escalation rules",
+      "promptRule": "Resolve non-overlapping responsibilities, shared state and escalation rules; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "wood-timber",
+      "domainId": "materials",
+      "name": "Wood & Timber",
+      "description": "Solid timber, veneer, plywood, grain and engineered wood.",
+      "keywords": [
+        "wood",
+        "timber",
+        "walnut",
+        "oak",
+        "maple",
+        "bamboo",
+        "plywood",
+        "veneer",
+        "woodgrain"
+      ],
+      "focus": "grain direction, pores, end-grain behaviour and finish absorption must agree with the material",
+      "promptRule": "Resolve grain direction, pores, end-grain behaviour and finish absorption must agree with the material; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "metals-alloys",
+      "domainId": "materials",
+      "name": "Metals & Alloys",
+      "description": "Ferrous and non-ferrous metals, alloys and finishes.",
+      "keywords": [
+        "metal",
+        "steel",
+        "aluminium",
+        "aluminum",
+        "titanium",
+        "copper",
+        "brass",
+        "bronze",
+        "iron",
+        "chrome",
+        "alloy",
+        "anodised",
+        "anodized"
+      ],
+      "focus": "separate metallic reflectance from surface colour and keep machining or oxidation direction coherent",
+      "promptRule": "Resolve separate metallic reflectance from surface colour and keep machining or oxidation direction coherent; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "fibres-textiles",
+      "domainId": "materials",
+      "name": "Fibres & Textiles",
+      "description": "Woven, knitted and non-woven fabrics, yarns and technical fibres.",
+      "keywords": [
+        "fibre",
+        "fiber",
+        "textile",
+        "fabric",
+        "woven",
+        "knit",
+        "cotton",
+        "wool",
+        "linen",
+        "silk",
+        "carbon fibre"
+      ],
+      "focus": "show thread scale, weave structure, fibre tension and directional sheen",
+      "promptRule": "Resolve show thread scale, weave structure, fibre tension and directional sheen; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "stone-mineral",
+      "domainId": "materials",
+      "name": "Stone & Minerals",
+      "description": "Stone, concrete, mineral surfaces and geological materials.",
+      "keywords": [
+        "stone",
+        "marble",
+        "granite",
+        "limestone",
+        "slate",
+        "mineral",
+        "concrete",
+        "volcanic",
+        "sediment",
+        "quartz"
+      ],
+      "focus": "keep grain size, strata, inclusions and fracture logic consistent with the source material",
+      "promptRule": "Resolve keep grain size, strata, inclusions and fracture logic consistent with the source material; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "glass-ceramics",
+      "domainId": "materials",
+      "name": "Glass & Ceramics",
+      "description": "Glass, glaze, porcelain, clay and fired ceramic surfaces.",
+      "keywords": [
+        "glass",
+        "ceramic",
+        "porcelain",
+        "stoneware",
+        "enamel",
+        "glaze",
+        "clay",
+        "borosilicate"
+      ],
+      "focus": "distinguish transmission, refraction, glaze thickness and surface reflection",
+      "promptRule": "Resolve distinguish transmission, refraction, glaze thickness and surface reflection; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "polymers-rubber",
+      "domainId": "materials",
+      "name": "Polymers & Rubber",
+      "description": "Plastics, resins, elastomers, silicone and moulded polymers.",
+      "keywords": [
+        "polymer",
+        "plastic",
+        "resin",
+        "rubber",
+        "silicone",
+        "acrylic",
+        "nylon",
+        "urethane",
+        "moulded",
+        "molded"
+      ],
+      "focus": "account for mould seams, specular width, elasticity and translucency only where physically appropriate",
+      "promptRule": "Resolve account for mould seams, specular width, elasticity and translucency only where physically appropriate; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "paper-leather",
+      "domainId": "materials",
+      "name": "Paper, Board & Leather",
+      "description": "Paper, card, board, hide and leather surfaces.",
+      "keywords": [
+        "paper",
+        "card",
+        "board",
+        "leather",
+        "hide",
+        "vellum",
+        "pulp",
+        "cardboard"
+      ],
+      "focus": "show fibre direction, edge behaviour, grain, compression and coating response",
+      "promptRule": "Resolve show fibre direction, edge behaviour, grain, compression and coating response; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "composites-finishes",
+      "domainId": "materials",
+      "name": "Composites & Finishes",
+      "description": "Composite laminates, coatings, sealers and applied finishes.",
+      "keywords": [
+        "composite",
+        "carbon-fibre",
+        "carbon fiber",
+        "coating",
+        "finish",
+        "paint",
+        "lacquer",
+        "patina",
+        "laminate"
+      ],
+      "focus": "make layer order, substrate, finish thickness and wear transitions explicit",
+      "promptRule": "Resolve make layer order, substrate, finish thickness and wear transitions explicit; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "wood-grain",
+      "domainId": "textures",
+      "name": "Wood Grain & Timber",
+      "description": "Procedural and scanned wood grain, pores and timber cuts.",
+      "keywords": [
+        "wood",
+        "timber",
+        "grain",
+        "oak",
+        "walnut",
+        "veneer"
+      ],
+      "focus": "maintain fibre direction, believable growth variation and seamless grain continuity",
+      "promptRule": "Resolve maintain fibre direction, believable growth variation and seamless grain continuity; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "metal-surfaces",
+      "domainId": "textures",
+      "name": "Metal Surface Textures",
+      "description": "Brushed, cast, machined, oxidised and coated metals.",
+      "keywords": [
+        "metal",
+        "steel",
+        "aluminium",
+        "aluminum",
+        "copper",
+        "brushed",
+        "oxidised",
+        "oxidized",
+        "machined"
+      ],
+      "focus": "keep directional marks, anisotropy and wear scale aligned with manufacturing process",
+      "promptRule": "Resolve keep directional marks, anisotropy and wear scale aligned with manufacturing process; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "stone-concrete",
+      "domainId": "textures",
+      "name": "Stone & Concrete",
+      "description": "Mineral, aggregate, concrete and geological textures.",
+      "keywords": [
+        "stone",
+        "concrete",
+        "mineral",
+        "granite",
+        "marble",
+        "limestone",
+        "aggregate",
+        "rock"
+      ],
+      "focus": "preserve natural scale variation and avoid repeated clusters or baked lighting",
+      "promptRule": "Resolve preserve natural scale variation and avoid repeated clusters or baked lighting; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "textiles-fibres",
+      "domainId": "textures",
+      "name": "Textiles & Fibres",
+      "description": "Woven, knitted, felted and fibrous patterns.",
+      "keywords": [
+        "textile",
+        "fabric",
+        "woven",
+        "knit",
+        "fibre",
+        "fiber",
+        "cloth",
+        "felt",
+        "weave"
+      ],
+      "focus": "make yarn thickness, weave repeat, fibre direction and edge continuity consistent",
+      "promptRule": "Resolve make yarn thickness, weave repeat, fibre direction and edge continuity consistent; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "organic-natural",
+      "domainId": "textures",
+      "name": "Organic & Natural Surfaces",
+      "description": "Bark, skin, foliage, soil and biological surfaces.",
+      "keywords": [
+        "organic",
+        "natural",
+        "bark",
+        "leaf",
+        "foliage",
+        "soil",
+        "skin",
+        "biological",
+        "plant"
+      ],
+      "focus": "retain irregular microstructure and natural scale cues",
+      "promptRule": "Resolve retain irregular microstructure and natural scale cues; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "pattern-ornament",
+      "domainId": "textures",
+      "name": "Pattern & Ornament",
+      "description": "Repeating decorative systems, motifs and surface graphics.",
+      "keywords": [
+        "pattern",
+        "ornament",
+        "motif",
+        "repeat",
+        "decorative",
+        "tile",
+        "geometric"
+      ],
+      "focus": "define repeat unit, symmetry logic and edge registration before adding detail",
+      "promptRule": "Resolve define repeat unit, symmetry logic and edge registration before adding detail; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "weathering-grunge",
+      "domainId": "textures",
+      "name": "Weathering & Imperfections",
+      "description": "Wear, abrasion, corrosion, dirt and distressed surfaces.",
+      "keywords": [
+        "weather",
+        "weathered",
+        "grunge",
+        "rust",
+        "corrosion",
+        "damage",
+        "abrasion",
+        "worn",
+        "patina"
+      ],
+      "focus": "place wear according to contact, exposure and material weakness rather than random decoration",
+      "promptRule": "Resolve place wear according to contact, exposure and material weakness rather than random decoration; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "pbr-seamless",
+      "domainId": "textures",
+      "name": "PBR Maps & Seamless Sets",
+      "description": "Seamless tiles and physically based texture map families.",
+      "keywords": [
+        "pbr",
+        "seamless",
+        "albedo",
+        "normal",
+        "roughness",
+        "height",
+        "displacement",
+        "texture set",
+        "map"
+      ],
+      "focus": "state map purpose, channel convention, texel scale and edge continuity",
+      "promptRule": "Resolve state map purpose, channel convention, texel scale and edge continuity; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "lighting-illumination",
+      "domainId": "effects",
+      "name": "Lighting & Illumination",
+      "description": "Key, fill, rim, practical and stylised light behaviour.",
+      "keywords": [
+        "lighting",
+        "light",
+        "illumination",
+        "rim",
+        "key light",
+        "shadow",
+        "flare"
+      ],
+      "focus": "define source size, direction, falloff and colour interaction",
+      "promptRule": "Resolve define source size, direction, falloff and colour interaction; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "atmosphere-volumetrics",
+      "domainId": "effects",
+      "name": "Atmosphere & Volumetrics",
+      "description": "Fog, mist, haze, smoke volume and light scattering.",
+      "keywords": [
+        "volumetric",
+        "atmosphere",
+        "fog",
+        "mist",
+        "haze",
+        "dust",
+        "shaft",
+        "god ray"
+      ],
+      "focus": "control density, depth falloff and occlusion so atmosphere supports rather than obscures",
+      "promptRule": "Resolve control density, depth falloff and occlusion so atmosphere supports rather than obscures; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "particles-fluids",
+      "domainId": "effects",
+      "name": "Particles & Fluids",
+      "description": "Particle fields, sprays, splashes, fluid motion and simulations.",
+      "keywords": [
+        "particle",
+        "fluid",
+        "splash",
+        "spray",
+        "droplet",
+        "simulation",
+        "liquid"
+      ],
+      "focus": "describe emitter behaviour, scale distribution, velocity and environmental interaction",
+      "promptRule": "Resolve describe emitter behaviour, scale distribution, velocity and environmental interaction; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "fire-smoke-energy",
+      "domainId": "effects",
+      "name": "Fire, Smoke & Energy",
+      "description": "Fire, embers, electrical arcs, plasma and energetic phenomena.",
+      "keywords": [
+        "fire",
+        "smoke",
+        "ember",
+        "electric",
+        "energy",
+        "arc",
+        "plasma",
+        "lightning"
+      ],
+      "focus": "separate source, core, falloff and secondary illumination",
+      "promptRule": "Resolve separate source, core, falloff and secondary illumination; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "weather-environment",
+      "domainId": "effects",
+      "name": "Weather & Environmental FX",
+      "description": "Rain, snow, wind, storms and environmental motion.",
+      "keywords": [
+        "weather",
+        "rain",
+        "snow",
+        "wind",
+        "storm",
+        "sleet",
+        "cloud",
+        "wave"
+      ],
+      "focus": "make direction, scale, density and environmental response consistent",
+      "promptRule": "Resolve make direction, scale, density and environmental response consistent; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "optics-lens",
+      "domainId": "effects",
+      "name": "Optical & Lens Effects",
+      "description": "Refraction, diffraction, lens response, distortion and bokeh.",
+      "keywords": [
+        "optical",
+        "lens",
+        "refraction",
+        "diffraction",
+        "bokeh",
+        "chromatic",
+        "distortion",
+        "prism"
+      ],
+      "focus": "tie optical behaviour to lens position, focal depth and plausible light paths",
+      "promptRule": "Resolve tie optical behaviour to lens position, focal depth and plausible light paths; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "motion-glitch",
+      "domainId": "effects",
+      "name": "Motion, Speed & Digital Glitch",
+      "description": "Motion blur, time effects, scan errors and digital disruption.",
+      "keywords": [
+        "motion blur",
+        "speed",
+        "glitch",
+        "scan",
+        "datamosh",
+        "stutter",
+        "temporal"
+      ],
+      "focus": "define timing, direction and affected image regions while keeping the subject readable",
+      "promptRule": "Resolve define timing, direction and affected image regions while keeping the subject readable; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "compositing-stylised",
+      "domainId": "effects",
+      "name": "Compositing & Stylised FX",
+      "description": "Layered composites, transitions and designed visual treatments.",
+      "keywords": [
+        "composit",
+        "transition",
+        "overlay",
+        "stylised",
+        "stylized",
+        "screen blend",
+        "matte"
+      ],
+      "focus": "specify layer order, blend behaviour, edge integration and delivery context",
+      "promptRule": "Resolve specify layer order, blend behaviour, edge integration and delivery context; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "product-industrial",
+      "domainId": "3d-objects",
+      "name": "Product & Industrial Objects",
+      "description": "Designed products, functional objects and industrial components.",
+      "keywords": [
+        "product",
+        "industrial",
+        "device",
+        "lamp",
+        "recorder",
+        "tool",
+        "equipment"
+      ],
+      "focus": "define dimensions, functional interfaces, part boundaries and manufacturing logic",
+      "promptRule": "Resolve define dimensions, functional interfaces, part boundaries and manufacturing logic; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "hard-surface-mechanical",
+      "domainId": "3d-objects",
+      "name": "Hard-surface & Mechanical",
+      "description": "Mechanical assemblies, engineered forms and hard-surface modelling.",
+      "keywords": [
+        "hard-surface",
+        "mechanical",
+        "assembly",
+        "engine",
+        "gear",
+        "robot",
+        "machine"
+      ],
+      "focus": "maintain bevel consistency, part hierarchy and plausible mechanical clearances",
+      "promptRule": "Resolve maintain bevel consistency, part hierarchy and plausible mechanical clearances; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "furniture-interiors",
+      "domainId": "3d-objects",
+      "name": "Furniture & Interior Objects",
+      "description": "Furniture, fixtures, lighting and interior objects.",
+      "keywords": [
+        "furniture",
+        "chair",
+        "table",
+        "lamp",
+        "interior",
+        "sofa",
+        "shelving"
+      ],
+      "focus": "balance ergonomics, joinery, structural thickness and contact with the floor or wall",
+      "promptRule": "Resolve balance ergonomics, joinery, structural thickness and contact with the floor or wall; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "vehicles-transport",
+      "domainId": "3d-objects",
+      "name": "Vehicles & Transport",
+      "description": "Automotive, rail, aviation and mobility assets.",
+      "keywords": [
+        "vehicle",
+        "automotive",
+        "car",
+        "motorcycle",
+        "train",
+        "aircraft",
+        "transport"
+      ],
+      "focus": "preserve wheelbase, functional openings, scale cues and coherent panel construction",
+      "promptRule": "Resolve preserve wheelbase, functional openings, scale cues and coherent panel construction; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "3d-character-creature",
+      "domainId": "3d-objects",
+      "name": "Characters & Creatures",
+      "description": "Digital characters, anatomy, creatures and sculpted figures.",
+      "keywords": [
+        "character",
+        "creature",
+        "anatomy",
+        "figure",
+        "humanoid",
+        "beast"
+      ],
+      "focus": "prioritise silhouette, anatomical landmarks, deformation zones and surface transitions",
+      "promptRule": "Resolve prioritise silhouette, anatomical landmarks, deformation zones and surface transitions; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "props-collectibles",
+      "domainId": "3d-objects",
+      "name": "Props, Toys & Collectibles",
+      "description": "Hero props, toys, miniatures, figures and display pieces.",
+      "keywords": [
+        "prop",
+        "toy",
+        "collectible",
+        "figure",
+        "miniature",
+        "vinyl",
+        "plush"
+      ],
+      "focus": "make assembly seams, scale, display stance and tactile materials intentional",
+      "promptRule": "Resolve make assembly seams, scale, display stance and tactile materials intentional; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "architecture-structures",
+      "domainId": "3d-objects",
+      "name": "Architecture & Structures",
+      "description": "Architectural models, structural assemblies and spatial assets.",
+      "keywords": [
+        "architecture",
+        "building",
+        "structure",
+        "modular",
+        "facade",
+        "façade"
+      ],
+      "focus": "keep scale, structural logic, circulation and component alignment coherent",
+      "promptRule": "Resolve keep scale, structural logic, circulation and component alignment coherent; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "procedural-organic",
+      "domainId": "3d-objects",
+      "name": "Procedural & Organic Forms",
+      "description": "Parametric objects, abstract forms and organic sculptural assets.",
+      "keywords": [
+        "procedural",
+        "organic",
+        "sculptural",
+        "abstract",
+        "parametric",
+        "generative"
+      ],
+      "focus": "preserve design rules, surface continuity and controlled variation through the form",
+      "promptRule": "Resolve preserve design rules, surface continuity and controlled variation through the form; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "brand-identity",
+      "domainId": "design",
+      "name": "Brand Identity & Systems",
+      "description": "Identity systems, logo applications, brand assets and guidelines.",
+      "keywords": [
+        "brand identity",
+        "identity system",
+        "logo",
+        "brand",
+        "visual identity",
+        "lockup"
+      ],
+      "focus": "define brand idea, hierarchy, typography, colour roles and scalable touchpoint rules",
+      "promptRule": "Resolve define brand idea, hierarchy, typography, colour roles and scalable touchpoint rules; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "graphic-editorial",
+      "domainId": "design",
+      "name": "Graphic & Editorial Design",
+      "description": "Editorial layouts, publications, grids and graphic systems.",
+      "keywords": [
+        "editorial",
+        "layout",
+        "publication",
+        "grid",
+        "magazine",
+        "brochure"
+      ],
+      "focus": "set a clear grid, reading sequence, contrast and typographic hierarchy",
+      "promptRule": "Resolve set a clear grid, reading sequence, contrast and typographic hierarchy; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "typography-lettering",
+      "domainId": "design",
+      "name": "Typography & Lettering",
+      "description": "Type systems, lettering, logotypes and typographic specimens.",
+      "keywords": [
+        "typography",
+        "type",
+        "lettering",
+        "font",
+        "wordmark",
+        "typeface"
+      ],
+      "focus": "treat letterform rhythm, spacing, scale and legibility as structural decisions",
+      "promptRule": "Resolve treat letterform rhythm, spacing, scale and legibility as structural decisions; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "packaging",
+      "domainId": "design",
+      "name": "Packaging & Product Graphics",
+      "description": "Packaging families, labels, retail systems and print production.",
+      "keywords": [
+        "packaging",
+        "label",
+        "carton",
+        "box",
+        "sleeve",
+        "bottle"
+      ],
+      "focus": "specify dieline logic, hierarchy, substrate, print finish and shelf readability",
+      "promptRule": "Resolve specify dieline logic, hierarchy, substrate, print finish and shelf readability; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "digital-ui",
+      "domainId": "design",
+      "name": "Digital & Interface Design",
+      "description": "Web layouts, UI systems, dashboards and interaction design.",
+      "keywords": [
+        "web",
+        "ui",
+        "interface",
+        "dashboard",
+        "app",
+        "screen",
+        "digital"
+      ],
+      "focus": "define states, responsive behaviour, component consistency and accessible contrast",
+      "promptRule": "Resolve define states, responsive behaviour, component consistency and accessible contrast; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "campaign-advertising",
+      "domainId": "design",
+      "name": "Campaigns & Advertising",
+      "description": "Campaign key visuals, advertising systems and launch materials.",
+      "keywords": [
+        "campaign",
+        "advertising",
+        "advert",
+        "launch",
+        "promotion"
+      ],
+      "focus": "make the proposition immediate and preserve a message-to-image hierarchy",
+      "promptRule": "Resolve make the proposition immediate and preserve a message-to-image hierarchy; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "apparel-merch",
+      "domainId": "design",
+      "name": "Fashion, Apparel & Merchandise",
+      "description": "Garment graphics, apparel systems and merchandise design.",
+      "keywords": [
+        "apparel",
+        "fashion",
+        "garment",
+        "streetwear",
+        "merch",
+        "t-shirt",
+        "textile"
+      ],
+      "focus": "respect garment construction, print placement, scale and production constraints",
+      "promptRule": "Resolve respect garment construction, print placement, scale and production constraints; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "data-signage",
+      "domainId": "design",
+      "name": "Information, Data & Signage",
+      "description": "Wayfinding, information graphics, charts and environmental graphics.",
+      "keywords": [
+        "wayfinding",
+        "signage",
+        "information",
+        "data",
+        "chart",
+        "infographic",
+        "map"
+      ],
+      "focus": "prioritise wayfinding clarity, viewing distance, contrast and consistent information encoding",
+      "promptRule": "Resolve prioritise wayfinding clarity, viewing distance, contrast and consistent information encoding; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "architecture-urban",
+      "domainId": "worlds",
+      "name": "Architecture & Urban Environments",
+      "description": "Buildings, infrastructure, streets and urban systems.",
+      "keywords": [
+        "architecture",
+        "urban",
+        "city",
+        "building",
+        "street",
+        "infrastructure",
+        "station"
+      ],
+      "focus": "show circulation, structural logic, scale references and relationships between built forms",
+      "promptRule": "Resolve show circulation, structural logic, scale references and relationships between built forms; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "natural-landscape",
+      "domainId": "worlds",
+      "name": "Natural Landscapes & Biomes",
+      "description": "Terrain, ecosystems, weather and natural environments.",
+      "keywords": [
+        "landscape",
+        "forest",
+        "mountain",
+        "coast",
+        "desert",
+        "biome",
+        "wetland",
+        "nature"
+      ],
+      "focus": "connect terrain, climate, vegetation and atmospheric conditions into one coherent ecology",
+      "promptRule": "Resolve connect terrain, climate, vegetation and atmospheric conditions into one coherent ecology; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "sci-fi-space",
+      "domainId": "worlds",
+      "name": "Science Fiction & Space",
+      "description": "Futuristic settlements, spacecraft and speculative technology.",
+      "keywords": [
+        "sci-fi",
+        "science fiction",
+        "spacecraft",
+        "orbital",
+        "moon",
+        "mars",
+        "futuristic",
+        "alien"
+      ],
+      "focus": "make technology, scale and human use legible through construction and environmental cues",
+      "promptRule": "Resolve make technology, scale and human use legible through construction and environmental cues; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "fantasy-mythic",
+      "domainId": "worlds",
+      "name": "Fantasy & Mythic Worlds",
+      "description": "Mythic landscapes, magical places and speculative cultures.",
+      "keywords": [
+        "fantasy",
+        "mythic",
+        "magic",
+        "dragon",
+        "enchanted",
+        "folklore"
+      ],
+      "focus": "define cultural logic, material language and environmental rules rather than relying on decoration",
+      "promptRule": "Resolve define cultural logic, material language and environmental rules rather than relying on decoration; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "historical-cultures",
+      "domainId": "worlds",
+      "name": "Historical & Cultural Settings",
+      "description": "Period environments, settlements and material culture.",
+      "keywords": [
+        "historical",
+        "period",
+        "ancient",
+        "medieval",
+        "civilisation",
+        "civilization",
+        "culture"
+      ],
+      "focus": "keep architecture, tools, materials and settlement patterns consistent with the setting",
+      "promptRule": "Resolve keep architecture, tools, materials and settlement patterns consistent with the setting; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "post-apocalyptic",
+      "domainId": "worlds",
+      "name": "Post-apocalyptic & Ruined Worlds",
+      "description": "Ruins, abandoned places and reclaimed infrastructure.",
+      "keywords": [
+        "post-apocalyptic",
+        "ruin",
+        "abandoned",
+        "decay",
+        "flooded",
+        "derelict",
+        "wasteland"
+      ],
+      "focus": "show decay through erosion, repair, reuse and vegetation with a plausible timeline",
+      "promptRule": "Resolve show decay through erosion, repair, reuse and vegetation with a plausible timeline; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "aquatic-underwater",
+      "domainId": "worlds",
+      "name": "Aquatic & Underwater Environments",
+      "description": "Underwater habitats, oceans and submerged architecture.",
+      "keywords": [
+        "underwater",
+        "aquatic",
+        "ocean",
+        "deep-sea",
+        "submerged",
+        "coral",
+        "marine"
+      ],
+      "focus": "respect depth, pressure, visibility, light absorption and aquatic movement",
+      "promptRule": "Resolve respect depth, pressure, visibility, light absorption and aquatic movement; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "game-film-environments",
+      "domainId": "worlds",
+      "name": "Game & Film Environments",
+      "description": "Playable spaces, narrative sets and production environments.",
+      "keywords": [
+        "game environment",
+        "film set",
+        "level design",
+        "set design",
+        "location"
+      ],
+      "focus": "create clear navigation, sightlines, playable spaces and narrative landmarks",
+      "promptRule": "Resolve create clear navigation, sightlines, playable spaces and narrative landmarks; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "composition-scoring",
+      "domainId": "audio",
+      "name": "Composition & Scoring",
+      "description": "Original music, themes, harmony and orchestration.",
+      "keywords": [
+        "composition",
+        "compose",
+        "score",
+        "scoring",
+        "theme",
+        "orchestration",
+        "melody"
+      ],
+      "focus": "state tempo, meter, tonal centre, motif development and structural arc",
+      "promptRule": "Resolve state tempo, meter, tonal centre, motif development and structural arc; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "beatmaking-production",
+      "domainId": "audio",
+      "name": "Beatmaking & Music Production",
+      "description": "Beats, grooves, arrangement and production sound.",
+      "keywords": [
+        "beat",
+        "beatmaking",
+        "production",
+        "drums",
+        "groove",
+        "hip-hop",
+        "trap"
+      ],
+      "focus": "define drum pocket, low-end relationship, transient shape and arrangement progression",
+      "promptRule": "Resolve define drum pocket, low-end relationship, transient shape and arrangement progression; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "sound-design-fx",
+      "domainId": "audio",
+      "name": "Sound Design & Effects",
+      "description": "Designed sounds, transitions, impacts and sonic identities.",
+      "keywords": [
+        "sound design",
+        "sfx",
+        "effect",
+        "impact",
+        "whoosh",
+        "transition",
+        "synth"
+      ],
+      "focus": "specify source character, transient, tonal body, decay and mix position",
+      "promptRule": "Resolve specify source character, transient, tonal body, decay and mix position; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "ambience-foley",
+      "domainId": "audio",
+      "name": "Ambience & Foley",
+      "description": "Environmental beds, foley, movement and tactile sound.",
+      "keywords": [
+        "ambience",
+        "ambiance",
+        "foley",
+        "environmental",
+        "room tone",
+        "footstep",
+        "field recording"
+      ],
+      "focus": "layer perspective, distance, movement and room response without masking foreground",
+      "promptRule": "Resolve layer perspective, distance, movement and room response without masking foreground; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "voice-dialogue",
+      "domainId": "audio",
+      "name": "Voice & Dialogue",
+      "description": "Voice performance, dialogue, narration and character speech.",
+      "keywords": [
+        "voice",
+        "dialogue",
+        "narration",
+        "speech",
+        "vocal",
+        "character voice"
+      ],
+      "focus": "define delivery, proximity, articulation, emotional intent and intelligibility",
+      "promptRule": "Resolve define delivery, proximity, articulation, emotional intent and intelligibility; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "mixing-mastering",
+      "domainId": "audio",
+      "name": "Mixing & Mastering",
+      "description": "Mix balance, processing, loudness and final delivery.",
+      "keywords": [
+        "mix",
+        "mixing",
+        "master",
+        "mastering",
+        "eq",
+        "compression",
+        "loudness"
+      ],
+      "focus": "set balance target, dynamic intent, translation checks and delivery format",
+      "promptRule": "Resolve set balance target, dynamic intent, translation checks and delivery format; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "audio-branding",
+      "domainId": "audio",
+      "name": "Audio Branding & Identity",
+      "description": "Sonic logos, brand sound and repeatable audio identity.",
+      "keywords": [
+        "audio brand",
+        "sonic logo",
+        "branding",
+        "sonic identity",
+        "brand sound"
+      ],
+      "focus": "make the motif recognisable, short, repeatable and adaptable across playback contexts",
+      "promptRule": "Resolve make the motif recognisable, short, repeatable and adaptable across playback contexts; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "interactive-game-audio",
+      "domainId": "audio",
+      "name": "Interactive & Game Audio",
+      "description": "Adaptive music, game sound and spatial audio systems.",
+      "keywords": [
+        "interactive",
+        "game audio",
+        "adaptive",
+        "spatial",
+        "game",
+        "trigger",
+        "middleware"
+      ],
+      "focus": "define event triggers, state transitions, spatial placement and variation rules",
+      "promptRule": "Resolve define event triggers, state transitions, spatial placement and variation rules; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "procedural-graphics",
+      "domainId": "generative-systems",
+      "name": "Procedural Graphics",
+      "description": "Rule-based graphic systems, layouts and pattern generation.",
+      "keywords": [
+        "procedural graphics",
+        "graphic generator",
+        "poster generator",
+        "pattern engine"
+      ],
+      "focus": "define compositional rules, parameter ranges and layout response to inputs",
+      "promptRule": "Resolve define compositional rules, parameter ranges and layout response to inputs; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "algorithmic-art",
+      "domainId": "generative-systems",
+      "name": "Algorithmic & Generative Art",
+      "description": "Algorithmic images, visual variation and generative systems.",
+      "keywords": [
+        "algorithmic",
+        "generative art",
+        "generative",
+        "stochastic",
+        "random"
+      ],
+      "focus": "expose the underlying rule, seed behaviour and bounded variation",
+      "promptRule": "Resolve expose the underlying rule, seed behaviour and bounded variation; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "parametric-design",
+      "domainId": "generative-systems",
+      "name": "Parametric Design",
+      "description": "Parameter-driven objects, structures and design families.",
+      "keywords": [
+        "parametric",
+        "parameterised",
+        "parameterized",
+        "design family",
+        "furniture family"
+      ],
+      "focus": "name controllable dimensions, constraints and relationships between parameters",
+      "promptRule": "Resolve name controllable dimensions, constraints and relationships between parameters; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "creative-coding",
+      "domainId": "generative-systems",
+      "name": "Creative Coding & Graphics",
+      "description": "Code-driven visuals, sketches and interactive graphics.",
+      "keywords": [
+        "creative coding",
+        "code",
+        "canvas",
+        "webgl",
+        "javascript"
+      ],
+      "focus": "define inputs, render loop, state handling and practical implementation target",
+      "promptRule": "Resolve define inputs, render loop, state handling and practical implementation target; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "shader-materials",
+      "domainId": "generative-systems",
+      "name": "Shaders & Material Systems",
+      "description": "Shader design, procedural materials and render treatments.",
+      "keywords": [
+        "shader",
+        "material system",
+        "pbr",
+        "surface shader",
+        "fluid-like"
+      ],
+      "focus": "specify coordinate space, uniforms, sampling, precision and expected visual response",
+      "promptRule": "Resolve specify coordinate space, uniforms, sampling, precision and expected visual response; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "simulation-particles",
+      "domainId": "generative-systems",
+      "name": "Simulation & Particles",
+      "description": "Particle systems, physics, growth and environmental simulation.",
+      "keywords": [
+        "simulation",
+        "particle",
+        "physics",
+        "growth",
+        "flocking",
+        "fluid"
+      ],
+      "focus": "define forces, integration order, boundaries, stability and performance limits",
+      "promptRule": "Resolve define forces, integration order, boundaries, stability and performance limits; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "data-visualisation",
+      "domainId": "generative-systems",
+      "name": "Data-driven Visualisation",
+      "description": "Information-led visual systems and data mapping.",
+      "keywords": [
+        "data-driven",
+        "data visualisation",
+        "data visualization",
+        "chart",
+        "atlas",
+        "visualisation",
+        "visualization"
+      ],
+      "focus": "map variables to visible channels while preserving scale, labels and uncertainty",
+      "promptRule": "Resolve map variables to visible channels while preserving scale, labels and uncertainty; remove decorative detail that does not help the brief."
+    },
+    {
+      "id": "interactive-systems",
+      "domainId": "generative-systems",
+      "name": "Interactive & Responsive Systems",
+      "description": "Reactive installations, interfaces and rule-based interaction.",
+      "keywords": [
+        "interactive",
+        "installation",
+        "real-time",
+        "real time",
+        "responsive",
+        "sensor",
+        "input"
+      ],
+      "focus": "specify interaction states, feedback, reset behaviour and accessible user control",
+      "promptRule": "Resolve specify interaction states, feedback, reset behaviour and accessible user control; remove decorative detail that does not help the brief."
+    }
+  ]
+}

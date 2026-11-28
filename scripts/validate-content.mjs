@@ -41,18 +41,31 @@ const materials = dataset("data/materials.json");
 const effects = dataset("data/effects.json");
 const styles = dataset("data/styles.json");
 const workflows = dataset("data/workflows.json");
+const subcategories = dataset("data/subcategories.json");
+const styleReferences = dataset("data/style-references.json");
+const domainIds = new Set(domains.items.map(item => item.id));
 const domainPromptSets = new Map();
+const subcategoryIds = new Set();
+for (const item of subcategories.items) {
+  if (subcategoryIds.has(item.id)) errors.push(`duplicate subcategory id "${item.id}"`);
+  subcategoryIds.add(item.id);
+  if (!domainIds.has(item.domainId)) errors.push(`subcategory ${item.id}: unknown domain "${item.domainId}"`);
+  if (!item.name || !item.description || !item.promptRule || !Array.isArray(item.keywords)) errors.push(`subcategory ${item.id}: missing taxonomy or prompt-quality fields`);
+}
 for (const domain of domains.items) {
+  if (!subcategories.items.some(item => item.domainId === domain.id)) errors.push(`domain ${domain.id}: missing subcategories`);
   domainPromptSets.set(domain.id, dataset(`data/prompts/${domain.id}.json`));
 }
 const allPrompts = [...prompts.items, ...[...domainPromptSets.values()].flatMap(set => set.items)];
-const domainIds = new Set(domains.items.map(item => item.id));
+const subcategoryById = new Map(subcategories.items.map(item => [item.id, item]));
+const styleReferenceIds = new Set(styleReferences.items.map(item => item.id));
 const promptById = new Map();
 const promptIds = new Set();
 const titleKeys = new Set();
 const bodyKeys = new Set();
 const domainOrders = new Set();
 const publishedCounts = new Map();
+const subcategoryCounts = new Map();
 
 for (const [index, prompt] of allPrompts.entries()) {
   if (!promptSchema(prompt)) reportSchemaErrors(`prompt record ${prompt.id || index}`, promptSchema);
@@ -60,8 +73,12 @@ for (const [index, prompt] of allPrompts.entries()) {
   promptIds.add(prompt.id);
   promptById.set(prompt.id, prompt);
   if (!domainIds.has(prompt.domainId)) errors.push(`prompt ${prompt.id}: unknown domain "${prompt.domainId}"`);
+  if (!subcategoryById.has(prompt.subcategoryId)) errors.push(`prompt ${prompt.id}: unknown or missing subcategory "${prompt.subcategoryId}"`);
+  else if (subcategoryById.get(prompt.subcategoryId).domainId !== prompt.domainId) errors.push(`prompt ${prompt.id}: subcategory does not belong to its domain`);
+  if (prompt.styleReferenceId && !styleReferenceIds.has(prompt.styleReferenceId)) errors.push(`prompt ${prompt.id}: unknown style reference "${prompt.styleReferenceId}"`);
   if (prompt.status === "published" && prompt.visibility === "public") {
     publishedCounts.set(prompt.domainId, (publishedCounts.get(prompt.domainId) || 0) + 1);
+    subcategoryCounts.set(prompt.subcategoryId, (subcategoryCounts.get(prompt.subcategoryId) || 0) + 1);
   }
   const titleKey = String(prompt.title || "").trim().toLowerCase();
   if (titleKeys.has(titleKey)) errors.push(`duplicate prompt title: "${prompt.title}"`);
@@ -84,7 +101,13 @@ for (const [domainId, set] of domainPromptSets) {
     if (!Array.isArray(prompt.tags) || prompt.tags.length < 3) errors.push(`prompt ${prompt.id}: expected at least three descriptive tags`);
   }
 }
+for (const item of subcategories.items) {
+  const count = subcategoryCounts.get(item.id) || 0;
+  if (count < 1) errors.push(`subcategory ${item.id}: requires at least one published prompt`);
+}
 for (const domain of domains.items) {
+  const categoryCount = subcategories.items.filter(item => item.domainId === domain.id).length;
+  if (categoryCount !== 8) errors.push(`domain ${domain.id}: expected 8 specialist subcategories; found ${categoryCount}`);
   if (typeof domain.name !== "string" || !domain.name.trim()) errors.push(`domain ${domain.id}: missing name`);
   if (typeof domain.description !== "string" || !domain.description.trim()) errors.push(`domain ${domain.id}: missing description`);
   if (!Number.isInteger(domain.order) || domain.order < 1) errors.push(`domain ${domain.id}: order must be a positive integer`);
@@ -106,6 +129,14 @@ for (const [file, records] of [["materials", materials.items], ["effects", effec
     if (typeof item.description !== "string" || !item.description.trim()) errors.push(`${file} ${item.id}: missing description`);
   }
 }
+const referenceIds = new Set();
+for (const reference of styleReferences.items) {
+  if (referenceIds.has(reference.id)) errors.push(`duplicate style reference id "${reference.id}"`);
+  referenceIds.add(reference.id);
+  if (!["brand","anime","cartoon","game"].includes(reference.type)) errors.push(`style reference ${reference.id}: invalid type`);
+  if (!reference.name || !reference.description || !reference.stylePrompt || !Array.isArray(reference.tags)) errors.push(`style reference ${reference.id}: missing usable style prompt metadata`);
+  if (String(reference.stylePrompt || "").trim().split(/\s+/).filter(Boolean).length < 55) errors.push(`style reference ${reference.id}: style prompt is too short`);
+}
 for (const workflow of workflows.items) {
   if (typeof workflow.title !== "string" || !workflow.title.trim()) errors.push(`workflow ${workflow.id}: missing title`);
   if (!Array.isArray(workflow.steps) || workflow.steps.length < 2 || workflow.steps.some(step => typeof step !== "string" || !step.trim())) {
@@ -113,13 +144,13 @@ for (const workflow of workflows.items) {
   }
 }
 const app = fs.readFileSync(path.join(root, "app.js"), "utf8");
-const loaderStart = app.indexOf("async function loadContent()");
-const loaderEnd = app.indexOf("async function init()", loaderStart);
+const loaderStart = app.lastIndexOf("async function loadContent()");
+const loaderEnd = app.indexOf("function wireInterface()", loaderStart);
 if (loaderStart < 0 || loaderEnd < 0) {
   errors.push("app.js: expected an async loadContent() runtime loader");
 } else {
   const loader = app.slice(loaderStart, loaderEnd);
-  for (const name of ["prompts", "domains", "collections", "materials", "effects", "styles", "workflows"]) {
+  for (const name of ["prompts", "domains", "collections", "materials", "effects", "styles", "workflows", "subcategories", "style-references"]) {
     if (!loader.includes("\"" + name + "\"")) errors.push(`app.js: runtime loader is missing the ${name} dataset`);
   }
   if (!loader.includes('fetchItems("prompts/"+domain.id)')) errors.push("app.js: runtime loader is missing the per-domain prompt catalogue fetch");

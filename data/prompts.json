@@ -15,7 +15,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "architecture-urban"
     },
     {
       "id": "p02",
@@ -33,7 +34,8 @@
       "version": 1,
       "collectionIds": [
         "material-atlas"
-      ]
+      ],
+      "subcategoryId": "abstract-geometric"
     },
     {
       "id": "p03",
@@ -49,7 +51,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "portrait-fashion"
     },
     {
       "id": "p04",
@@ -65,7 +68,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "brand-identity"
     },
     {
       "id": "p05",
@@ -81,7 +85,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "natural-landscape"
     },
     {
       "id": "p06",
@@ -99,7 +104,8 @@
       "version": 1,
       "collectionIds": [
         "style-operators"
-      ]
+      ],
+      "subcategoryId": "procedural-graphics"
     },
     {
       "id": "p07",
@@ -115,7 +121,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "architecture-urban"
     },
     {
       "id": "p08",
@@ -133,7 +140,8 @@
       "version": 1,
       "collectionIds": [
         "material-atlas"
-      ]
+      ],
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "p09",
@@ -151,7 +159,8 @@
       "version": 1,
       "collectionIds": [
         "chromatic-systems"
-      ]
+      ],
+      "subcategoryId": "brand-identity"
     },
     {
       "id": "p10",
@@ -167,7 +176,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "cinematic-coverage"
     },
     {
       "id": "p11",
@@ -183,7 +193,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "ambience-foley"
     },
     {
       "id": "p12",
@@ -199,7 +210,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "portrait-fashion"
     },
     {
       "id": "p13",
@@ -217,7 +229,8 @@
       "version": 1,
       "collectionIds": [
         "anime-cartoon"
-      ]
+      ],
+      "subcategoryId": "character-creature"
     },
     {
       "id": "p14",
@@ -235,7 +248,8 @@
       "version": 1,
       "collectionIds": [
         "anime-cartoon"
-      ]
+      ],
+      "subcategoryId": "key-illustration"
     },
     {
       "id": "p15",
@@ -253,7 +267,8 @@
       "version": 1,
       "collectionIds": [
         "anime-cartoon"
-      ]
+      ],
+      "subcategoryId": "manga-comics"
     },
     {
       "id": "p16",
@@ -271,7 +286,8 @@
       "version": 1,
       "collectionIds": [
         "anime-cartoon"
-      ]
+      ],
+      "subcategoryId": "character-creature"
     },
     {
       "id": "p17",
@@ -289,7 +305,8 @@
       "version": 1,
       "collectionIds": [
         "anime-cartoon"
-      ]
+      ],
+      "subcategoryId": "brand-identity"
     },
     {
       "id": "p18",
@@ -307,7 +324,8 @@
       "version": 1,
       "collectionIds": [
         "anime-cartoon"
-      ]
+      ],
+      "subcategoryId": "key-illustration"
     },
     {
       "id": "p19",
@@ -325,7 +343,8 @@
       "version": 1,
       "collectionIds": [
         "anime-cartoon"
-      ]
+      ],
+      "subcategoryId": "character-creature"
     },
     {
       "id": "p20",
@@ -343,7 +362,8 @@
       "version": 1,
       "collectionIds": [
         "anime-cartoon"
-      ]
+      ],
+      "subcategoryId": "animation-motion"
     },
     {
       "id": "p21",
@@ -361,7 +381,8 @@
       "version": 1,
       "collectionIds": [
         "anime-cartoon"
-      ]
+      ],
+      "subcategoryId": "character-creature"
     },
     {
       "id": "p22",
@@ -379,7 +400,8 @@
       "version": 1,
       "collectionIds": [
         "anime-cartoon"
-      ]
+      ],
+      "subcategoryId": "key-illustration"
     },
     {
       "id": "p23",
@@ -397,7 +419,8 @@
       "version": 1,
       "collectionIds": [
         "toys-collectibles"
-      ]
+      ],
+      "subcategoryId": "props-collectibles"
     },
     {
       "id": "p24",
@@ -415,7 +438,8 @@
       "version": 1,
       "collectionIds": [
         "toys-collectibles"
-      ]
+      ],
+      "subcategoryId": "props-collectibles"
     },
     {
       "id": "p25",
@@ -433,7 +457,8 @@
       "version": 1,
       "collectionIds": [
         "toys-collectibles"
-      ]
+      ],
+      "subcategoryId": "props-collectibles"
     },
     {
       "id": "p26",
@@ -451,7 +476,8 @@
       "version": 1,
       "collectionIds": [
         "toys-collectibles"
-      ]
+      ],
+      "subcategoryId": "props-collectibles"
     },
     {
       "id": "p27",
@@ -469,7 +495,8 @@
       "version": 1,
       "collectionIds": [
         "toys-collectibles"
-      ]
+      ],
+      "subcategoryId": "props-collectibles"
     },
     {
       "id": "p28",
@@ -487,7 +514,8 @@
       "version": 1,
       "collectionIds": [
         "toys-collectibles"
-      ]
+      ],
+      "subcategoryId": "props-collectibles"
     },
     {
       "id": "p29",
@@ -505,7 +533,8 @@
       "version": 1,
       "collectionIds": [
         "toys-collectibles"
-      ]
+      ],
+      "subcategoryId": "packaging"
     },
     {
       "id": "p30",
@@ -523,7 +552,8 @@
       "version": 1,
       "collectionIds": [
         "toys-collectibles"
-      ]
+      ],
+      "subcategoryId": "product-still-life"
     },
     {
       "id": "p31",
@@ -541,7 +571,8 @@
       "version": 1,
       "collectionIds": [
         "toys-collectibles"
-      ]
+      ],
+      "subcategoryId": "props-collectibles"
     },
     {
       "id": "p32",
@@ -559,7 +590,8 @@
       "version": 1,
       "collectionIds": [
         "toys-collectibles"
-      ]
+      ],
+      "subcategoryId": "commercial-campaign"
     },
     {
       "id": "p33",
@@ -577,7 +609,8 @@
       "version": 1,
       "collectionIds": [
         "material-atlas"
-      ]
+      ],
+      "subcategoryId": "pbr-seamless"
     },
     {
       "id": "p34",
@@ -595,7 +628,8 @@
       "version": 1,
       "collectionIds": [
         "material-atlas"
-      ]
+      ],
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "p35",
@@ -613,7 +647,8 @@
       "version": 1,
       "collectionIds": [
         "material-atlas"
-      ]
+      ],
+      "subcategoryId": "textiles-fibres"
     },
     {
       "id": "p36",
@@ -631,7 +666,8 @@
       "version": 1,
       "collectionIds": [
         "chromatic-systems"
-      ]
+      ],
+      "subcategoryId": "digital-ui"
     },
     {
       "id": "p37",
@@ -650,7 +686,8 @@
       "collectionIds": [
         "chromatic-systems",
         "style-operators"
-      ]
+      ],
+      "subcategoryId": "abstract-geometric"
     },
     {
       "id": "p38",
@@ -666,7 +703,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "optics-lens"
     },
     {
       "id": "p39",
@@ -684,7 +722,8 @@
       "version": 1,
       "collectionIds": [
         "creative-workflows"
-      ]
+      ],
+      "subcategoryId": "prompt-engineering"
     },
     {
       "id": "p40",
@@ -702,7 +741,8 @@
       "version": 1,
       "collectionIds": [
         "creative-workflows"
-      ]
+      ],
+      "subcategoryId": "prompt-engineering"
     },
     {
       "id": "p41",
@@ -720,7 +760,8 @@
       "version": 1,
       "collectionIds": [
         "creative-workflows"
-      ]
+      ],
+      "subcategoryId": "algorithmic-art"
     },
     {
       "id": "p42",
@@ -736,7 +777,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "short-form-social"
     },
     {
       "id": "p43",
@@ -752,7 +794,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "product-industrial"
     },
     {
       "id": "p44",
@@ -768,7 +811,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "architecture-urban"
     },
     {
       "id": "p45",
@@ -784,7 +828,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "brand-identity"
     },
     {
       "id": "p46",
@@ -800,7 +845,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "interactive-game-audio"
     },
     {
       "id": "p47",
@@ -816,7 +862,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "lighting-illumination"
     },
     {
       "id": "p48",
@@ -834,7 +881,8 @@
       "version": 1,
       "collectionIds": [
         "creative-workflows"
-      ]
+      ],
+      "subcategoryId": "research-synthesis"
     },
     {
       "id": "p49",
@@ -850,7 +898,8 @@
       "status": "published",
       "visibility": "public",
       "version": 1,
-      "collectionIds": []
+      "collectionIds": [],
+      "subcategoryId": "architecture-structures"
     },
     {
       "id": "p50",
@@ -868,7 +917,8 @@
       "version": 1,
       "collectionIds": [
         "style-operators"
-      ]
+      ],
+      "subcategoryId": "character-creature"
     }
   ]
 }

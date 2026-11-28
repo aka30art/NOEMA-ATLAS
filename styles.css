@@ -6,3 +6,24 @@
 .collection[data-collection="anime-cartoon"],.collection[data-collection="toys-collectibles"]{border-top:2px solid var(--lime)}
 
 .pagination{display:flex;align-items:center;justify-content:center;gap:14px;padding:24px 0 8px}.pagination button{min-width:112px}.pagination button:disabled{opacity:.35;cursor:not-allowed}.page-status{font:600 10px/1.2 var(--mono,monospace);letter-spacing:.12em;color:var(--muted,#999)}
+
+/* Phase 2D — taxonomy, simplified browsing and named style references */
+.domain-meta{font:9px var(--mono);color:var(--muted);letter-spacing:.08em;margin-top:8px}
+.browse-path{font:10px var(--mono);letter-spacing:.12em;color:var(--lime);padding:12px 0 4px;border-bottom:1px solid var(--line)}
+.subcategory-chips{margin:10px 0 4px;max-height:96px;overflow:auto}
+.subcategory-chips .tag span{opacity:.65;margin-left:5px}
+.style-intro{max-width:850px;color:var(--muted);margin:14px 0}
+.style-tools{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;align-items:center}
+.style-tools input,.style-tools select{background:#151A16;border:1px solid #4A524B;color:var(--text);padding:10px;min-width:200px}
+.style-tools input{flex:1}
+.style-reference-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.style-card{background:linear-gradient(145deg,#202720,#111512);border:1px solid #465047;padding:15px;display:flex;flex-direction:column;min-height:220px}
+.style-card:hover{border-color:var(--lime);transform:translateY(-2px)}
+.style-card-top{display:flex;justify-content:space-between;gap:12px;align-items:center;font:9px var(--mono);color:var(--lime)}
+.style-card-top small{color:var(--muted);text-align:right}
+.style-card h3{font-size:17px;margin:14px 0 7px}
+.style-card p{font-size:11px;color:#B7BFB4;margin:0 0 14px}
+.style-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:auto}
+.style-actions button{flex:1;padding:9px 8px;font:9px var(--mono);margin:0}
+@media(max-width:1050px){.style-reference-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.style-reference-list{grid-template-columns:1fr}.style-card{min-height:170px}.style-tools input,.style-tools select{min-width:0;width:100%}}
