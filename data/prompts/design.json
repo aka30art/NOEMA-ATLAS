@@ -395,7 +395,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "campaign-advertising"
     },
     {
       "id": "design-023",
@@ -521,7 +521,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "graphic-editorial"
+      "subcategoryId": "campaign-advertising"
     },
     {
       "id": "design-030",
@@ -557,7 +557,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "packaging"
+      "subcategoryId": "campaign-advertising"
     },
     {
       "id": "design-032",
@@ -701,7 +701,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "packaging"
+      "subcategoryId": "campaign-advertising"
     },
     {
       "id": "design-040",
@@ -1115,7 +1115,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "packaging"
     },
     {
       "id": "design-063",
@@ -1205,7 +1205,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "data-signage"
+      "subcategoryId": "packaging"
     },
     {
       "id": "design-068",
@@ -1241,7 +1241,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "graphic-editorial"
+      "subcategoryId": "packaging"
     },
     {
       "id": "design-070",
@@ -1474,7 +1474,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "typography-lettering"
     },
     {
       "id": "design-083",
@@ -1600,7 +1600,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "graphic-editorial"
+      "subcategoryId": "typography-lettering"
     },
     {
       "id": "design-090",
@@ -2176,7 +2176,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-122",
@@ -2194,7 +2194,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-123",
@@ -2212,7 +2212,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-124",
@@ -2230,7 +2230,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-125",
@@ -2248,7 +2248,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-126",
@@ -2266,7 +2266,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-127",
@@ -2302,7 +2302,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-129",
@@ -2320,7 +2320,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-130",
@@ -2338,7 +2338,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-131",
@@ -2356,7 +2356,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "packaging"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-132",
@@ -2374,7 +2374,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-133",
@@ -2392,7 +2392,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-134",
@@ -2410,7 +2410,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-135",
@@ -2428,7 +2428,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-136",
@@ -2446,7 +2446,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-137",
@@ -2464,7 +2464,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-138",
@@ -2482,7 +2482,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-139",
@@ -2500,7 +2500,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "packaging"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-140",
@@ -2518,7 +2518,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "data-signage"
     },
     {
       "id": "design-141",
@@ -2644,7 +2644,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "data-signage"
+      "subcategoryId": "digital-ui"
     },
     {
       "id": "design-148",
@@ -2716,7 +2716,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "packaging"
+      "subcategoryId": "digital-ui"
     },
     {
       "id": "design-152",
@@ -2860,7 +2860,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "packaging"
+      "subcategoryId": "digital-ui"
     },
     {
       "id": "design-160",
@@ -2896,7 +2896,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-162",
@@ -2914,7 +2914,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-163",
@@ -2932,7 +2932,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-164",
@@ -2950,7 +2950,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-165",
@@ -2968,7 +2968,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-166",
@@ -2986,7 +2986,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-167",
@@ -3004,7 +3004,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-168",
@@ -3022,7 +3022,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-169",
@@ -3040,7 +3040,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "graphic-editorial"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-170",
@@ -3058,7 +3058,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-171",
@@ -3076,7 +3076,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-172",
@@ -3094,7 +3094,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-173",
@@ -3112,7 +3112,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-174",
@@ -3130,7 +3130,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-175",
@@ -3148,7 +3148,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-176",
@@ -3166,7 +3166,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-177",
@@ -3184,7 +3184,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-178",
@@ -3202,7 +3202,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-179",
@@ -3220,7 +3220,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-180",
@@ -3238,7 +3238,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-181",
@@ -3256,7 +3256,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-182",
@@ -3274,7 +3274,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-183",
@@ -3292,7 +3292,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-184",
@@ -3310,7 +3310,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-185",
@@ -3328,7 +3328,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-186",
@@ -3346,7 +3346,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-187",
@@ -3364,7 +3364,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-188",
@@ -3382,7 +3382,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-189",
@@ -3400,7 +3400,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-190",
@@ -3418,7 +3418,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-191",
@@ -3436,7 +3436,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-192",
@@ -3454,7 +3454,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-193",
@@ -3472,7 +3472,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     },
     {
       "id": "design-194",
@@ -3490,7 +3490,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "typography-lettering"
+      "subcategoryId": "apparel-merch"
     }
   ]
 }
