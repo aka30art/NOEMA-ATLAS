@@ -17,7 +17,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "product-industrial"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-002",
@@ -53,7 +53,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "product-industrial"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-004",
@@ -179,7 +179,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "product-industrial"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-011",
@@ -233,7 +233,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "product-industrial"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-014",
@@ -377,7 +377,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-022",
@@ -413,7 +413,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-024",
@@ -539,7 +539,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-031",
@@ -593,7 +593,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-034",
@@ -737,7 +737,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "product-industrial"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-042",
@@ -773,7 +773,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "product-industrial"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-044",
@@ -899,7 +899,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "product-industrial"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-051",
@@ -953,7 +953,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "product-industrial"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-054",
@@ -1097,7 +1097,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-062",
@@ -1133,7 +1133,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-064",
@@ -1259,7 +1259,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-071",
@@ -1313,7 +1313,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-074",
@@ -1457,7 +1457,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "vehicles-transport"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-082",
@@ -1493,7 +1493,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "vehicles-transport"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-084",
@@ -1619,7 +1619,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "vehicles-transport"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-091",
@@ -1673,7 +1673,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "vehicles-transport"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-094",
@@ -1817,7 +1817,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-structures"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-102",
@@ -1853,7 +1853,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-structures"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-104",
@@ -1979,7 +1979,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-structures"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-111",
@@ -2033,7 +2033,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-structures"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-114",
@@ -2177,7 +2177,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-122",
@@ -2213,7 +2213,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-124",
@@ -2339,7 +2339,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-131",
@@ -2393,7 +2393,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "hard-surface-mechanical"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-134",
@@ -2537,7 +2537,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "procedural-organic"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-142",
@@ -2573,7 +2573,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "procedural-organic"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-144",
@@ -2699,7 +2699,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "procedural-organic"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-151",
@@ -2753,7 +2753,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "procedural-organic"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-154",
@@ -2897,7 +2897,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "props-collectibles"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-162",
@@ -2933,7 +2933,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "props-collectibles"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-164",
@@ -3059,7 +3059,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "props-collectibles"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-171",
@@ -3113,7 +3113,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "props-collectibles"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-174",
@@ -3257,7 +3257,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "vehicles-transport"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-182",
@@ -3293,7 +3293,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "vehicles-transport"
+      "subcategoryId": "furniture-interiors"
     },
     {
       "id": "3d-objects-184",
@@ -3419,7 +3419,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "vehicles-transport"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-191",
