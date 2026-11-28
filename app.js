@@ -70,7 +70,8 @@ function renderStyleReferences(){
  const industrySelect=$("#style-industry");
  const industry=type==="brand"?(industrySelect.value||"all"):"all";
  const labels={brand:"BRANDS",anime:"ANIME SERIES",cartoon:"CARTOONS",game:"VIDEO GAMES"};
- const industryLabels={"automotive-mobility":"Automotive & Mobility","apparel-footwear":"Apparel & Footwear","luxury-fashion":"Luxury Fashion","watches-accessories":"Watches & Accessories","consumer-technology":"Consumer Technology","gaming-entertainment":"Gaming & Entertainment","food-beverage":"Food & Beverage","sports-energy":"Sports & Energy","home-furniture":"Home & Furniture","toys-play":"Toys & Play","beauty-personal-care":"Beauty & Personal Care","science-media":"Science & Media"};
+ const industryLabels={"automotive-mobility":"Automotive & Mobility","apparel-footwear":"Apparel & Footwear","luxury-fashion":"Luxury Fashion","watches-accessories":"Watches & Accessories","consumer-technology":"Consumer Technology","gaming-entertainment":"Gaming & Entertainment","food-beverage":"Food & Beverage","energy-drinks":"Energy Drinks","home-furniture":"Home & Furniture","toys-play":"Toys & Play","beauty-personal-care":"Beauty & Personal Care","aerospace-space-research":"Aerospace & Space Research",
+ "media-publishing":"Media & Publishing"};
  const order=["anime","cartoon","game","brand"];
  $("#style-category-counts").innerHTML=order.map(key=>{const count=styleReferences.filter(r=>r.type===key).length;return `<button class="tag ${type===key?"active":""}" data-style-type="${key}">${labels[key]} <span>${count}</span></button>`}).join("");
  $("#style-category-counts").querySelectorAll("[data-style-type]").forEach(button=>button.onclick=()=>{$("#style-type").value=button.dataset.styleType;renderStyleReferences()});
