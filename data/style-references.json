@@ -3085,7 +3085,7 @@
         "style-reference",
         "franchise-reference"
       ],
-      "industry": "sports-energy"
+      "industry": "energy-drinks"
     },
     {
       "id": "pepsi",
@@ -3293,7 +3293,7 @@
         "style-reference",
         "franchise-reference"
       ],
-      "industry": "science-media"
+      "industry": "aerospace-space-research"
     },
     {
       "id": "national-geographic",
@@ -3309,7 +3309,7 @@
         "style-reference",
         "franchise-reference"
       ],
-      "industry": "science-media"
+      "industry": "media-publishing"
     }
   ]
 }
