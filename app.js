@@ -67,12 +67,20 @@ function renderSubcategoryControls(){
 
 function renderStyleReferences(){
  const type=$("#style-type").value||"all",query=$("#style-search").value.trim().toLowerCase();
+ const industrySelect=$("#style-industry");
+ const industry=type==="brand"?(industrySelect.value||"all"):"all";
  const labels={brand:"BRANDS",anime:"ANIME SERIES",cartoon:"CARTOONS",game:"VIDEO GAMES"};
+ const industryLabels={"automotive-mobility":"Automotive & Mobility","apparel-footwear":"Apparel & Footwear","luxury-fashion":"Luxury Fashion","watches-accessories":"Watches & Accessories","consumer-technology":"Consumer Technology","gaming-entertainment":"Gaming & Entertainment","food-beverage":"Food & Beverage","sports-energy":"Sports & Energy","home-furniture":"Home & Furniture","toys-play":"Toys & Play","beauty-personal-care":"Beauty & Personal Care","science-media":"Science & Media"};
  const order=["anime","cartoon","game","brand"];
  $("#style-category-counts").innerHTML=order.map(key=>{const count=styleReferences.filter(r=>r.type===key).length;return `<button class="tag ${type===key?"active":""}" data-style-type="${key}">${labels[key]} <span>${count}</span></button>`}).join("");
  $("#style-category-counts").querySelectorAll("[data-style-type]").forEach(button=>button.onclick=()=>{$("#style-type").value=button.dataset.styleType;renderStyleReferences()});
- const filtered=styleReferences.filter(r=>(type==="all"||r.type===type)&&(`${r.name} ${r.subtitle} ${r.description} ${r.visualDNA||""} ${r.stylePrompt||""} ${r.tags.join(" ")}`).toLowerCase().includes(query));
- $("#style-reference-list").innerHTML=filtered.map(r=>`<article class="style-card" data-reference-type="${safe(r.type)}"><div class="style-card-top"><span>${labels[r.type]} / STYLE DNA</span><small>${safe(r.subtitle)}</small></div><h3>${safe(r.name)}</h3><p>${safe(r.description)}</p><div class="style-actions"><button class="outline" data-style-copy="${safe(r.id)}">COPY STYLE PROMPT</button><button class="lime" data-style-use="${safe(r.id)}">USE IN BUILDER ↗</button></div></article>`).join("");
+ const brandIndustryCounts=Object.fromEntries(Object.keys(industryLabels).map(key=>[key,styleReferences.filter(r=>r.type==="brand"&&r.industry===key).length]));
+ industrySelect.hidden=type!=="brand";
+ industrySelect.innerHTML='<option value="all">ALL BRAND INDUSTRIES (50)</option>'+Object.entries(industryLabels).filter(([key])=>brandIndustryCounts[key]>0).map(([key,label])=>`<option value="${key}">${label.toUpperCase()} (${brandIndustryCounts[key]})</option>`).join("");
+ if(type!=="brand")industrySelect.value="all";
+ else if(industry!=="all")industrySelect.value=industry;
+ const filtered=styleReferences.filter(r=>(type==="all"||r.type===type)&&(type!=="brand"||industry==="all"||r.industry===industry)&&(`${r.name} ${r.subtitle} ${r.description} ${r.visualDNA||""} ${r.stylePrompt||""} ${r.tags.join(" ")} ${industryLabels[r.industry]||""}`).toLowerCase().includes(query));
+ $("#style-reference-list").innerHTML=filtered.map(r=>`<article class="style-card" data-reference-type="${safe(r.type)}" data-industry="${safe(r.industry||"")}"><div class="style-card-top"><span>${labels[r.type]}${r.type==="brand"?" / "+(industryLabels[r.industry]||"OTHER"):""} / STYLE DNA</span><small>${safe(r.subtitle)}</small></div><h3>${safe(r.name)}</h3><p>${safe(r.description)}</p><div class="style-actions"><button class="outline" data-style-copy="${safe(r.id)}">COPY STYLE PROMPT</button><button class="lime" data-style-use="${safe(r.id)}">USE IN BUILDER ↗</button></div></article>`).join("");
  $("#style-reference-count").textContent=`${filtered.length} REFERENCES`;
  $("#style-reference-list").querySelectorAll("[data-style-copy]").forEach(b=>b.onclick=()=>{const ref=styleReferences.find(x=>x.id===b.dataset.styleCopy);if(ref)copyText(ref.stylePrompt)});
  $("#style-reference-list").querySelectorAll("[data-style-use]").forEach(b=>b.onclick=()=>useStyleReference(b.dataset.styleUse));
@@ -142,7 +150,7 @@ function wireInterface(){
  $("#close").onclick=closeDetail;$("#modal").onclick=e=>{if(e.target.id==="modal")closeDetail()};$("#detail-copy").onclick=()=>activePrompt&&copyText(activePrompt.prompt);$("#detail-save").onclick=()=>activePrompt&&savePrompt(activePrompt.id);
  $("#copy").onclick=()=>copyText($("#output").value);$("#save").onclick=()=>{const text=$("#output").value.trim();if(!text)return notify("BUILD A PROMPT FIRST");custom.unshift({id:"custom-"+Date.now(),title:"Custom Prompt",domain:"CUSTOM",subcategory:"CUSTOM",desc:"Prompt assembled in Prompt Builder.",tags:["custom","builder"],prompt:text});storage.set("custom",custom);renderVault();notify("SAVED TO VAULT")};
  $("#clear").onclick=()=>{$$("#fields input").forEach(i=>i.value="");build()};$("#new").onclick=createCustom;
- $("#style-search").oninput=renderStyleReferences;$("#style-type").onchange=renderStyleReferences;
+ $("#style-search").oninput=renderStyleReferences;$("#style-type").onchange=renderStyleReferences;$("#style-industry").onchange=renderStyleReferences;
 }
 
 function init(){
