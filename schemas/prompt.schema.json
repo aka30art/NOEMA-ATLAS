@@ -12,7 +12,8 @@
     "prompt",
     "status",
     "visibility",
-    "version"
+    "version",
+    "subcategoryId"
   ],
   "properties": {
     "id": {
