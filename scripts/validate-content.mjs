@@ -43,6 +43,7 @@ const styles = dataset("data/styles.json");
 const workflows = dataset("data/workflows.json");
 const subcategories = dataset("data/subcategories.json");
 const styleReferences = dataset("data/style-references.json");
+const domainIds = new Set(domains.items.map(item => item.id));
 const domainPromptSets = new Map();
 const subcategoryIds = new Set();
 for (const item of subcategories.items) {
@@ -56,7 +57,6 @@ for (const domain of domains.items) {
   domainPromptSets.set(domain.id, dataset(`data/prompts/${domain.id}.json`));
 }
 const allPrompts = [...prompts.items, ...[...domainPromptSets.values()].flatMap(set => set.items)];
-const domainIds = new Set(domains.items.map(item => item.id));
 const subcategoryById = new Map(subcategories.items.map(item => [item.id, item]));
 const styleReferenceIds = new Set(styleReferences.items.map(item => item.id));
 const promptById = new Map();
@@ -136,8 +136,8 @@ for (const workflow of workflows.items) {
   }
 }
 const app = fs.readFileSync(path.join(root, "app.js"), "utf8");
-const loaderStart = app.indexOf("async function loadContent()");
-const loaderEnd = app.indexOf("async function init()", loaderStart);
+const loaderStart = app.lastIndexOf("async function loadContent()");
+const loaderEnd = app.indexOf("function wireInterface()", loaderStart);
 if (loaderStart < 0 || loaderEnd < 0) {
   errors.push("app.js: expected an async loadContent() runtime loader");
 } else {
