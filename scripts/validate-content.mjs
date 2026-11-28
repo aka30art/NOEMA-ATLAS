@@ -65,6 +65,7 @@ const titleKeys = new Set();
 const bodyKeys = new Set();
 const domainOrders = new Set();
 const publishedCounts = new Map();
+const subcategoryCounts = new Map();
 
 for (const [index, prompt] of allPrompts.entries()) {
   if (!promptSchema(prompt)) reportSchemaErrors(`prompt record ${prompt.id || index}`, promptSchema);
@@ -77,6 +78,7 @@ for (const [index, prompt] of allPrompts.entries()) {
   if (prompt.styleReferenceId && !styleReferenceIds.has(prompt.styleReferenceId)) errors.push(`prompt ${prompt.id}: unknown style reference "${prompt.styleReferenceId}"`);
   if (prompt.status === "published" && prompt.visibility === "public") {
     publishedCounts.set(prompt.domainId, (publishedCounts.get(prompt.domainId) || 0) + 1);
+    subcategoryCounts.set(prompt.subcategoryId, (subcategoryCounts.get(prompt.subcategoryId) || 0) + 1);
   }
   const titleKey = String(prompt.title || "").trim().toLowerCase();
   if (titleKeys.has(titleKey)) errors.push(`duplicate prompt title: "${prompt.title}"`);
@@ -99,7 +101,13 @@ for (const [domainId, set] of domainPromptSets) {
     if (!Array.isArray(prompt.tags) || prompt.tags.length < 3) errors.push(`prompt ${prompt.id}: expected at least three descriptive tags`);
   }
 }
+for (const item of subcategories.items) {
+  const count = subcategoryCounts.get(item.id) || 0;
+  if (count < 1) errors.push(`subcategory ${item.id}: requires at least one published prompt`);
+}
 for (const domain of domains.items) {
+  const categoryCount = subcategories.items.filter(item => item.domainId === domain.id).length;
+  if (categoryCount !== 8) errors.push(`domain ${domain.id}: expected 8 specialist subcategories; found ${categoryCount}`);
   if (typeof domain.name !== "string" || !domain.name.trim()) errors.push(`domain ${domain.id}: missing name`);
   if (typeof domain.description !== "string" || !domain.description.trim()) errors.push(`domain ${domain.id}: missing description`);
   if (!Number.isInteger(domain.order) || domain.order < 1) errors.push(`domain ${domain.id}: order must be a positive integer`);
