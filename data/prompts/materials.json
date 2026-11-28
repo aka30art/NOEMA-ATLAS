@@ -71,7 +71,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-005",
@@ -89,7 +89,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-006",
@@ -107,7 +107,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "wood-timber"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-007",
@@ -143,7 +143,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-009",
@@ -179,7 +179,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-011",
@@ -215,7 +215,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-013",
@@ -251,7 +251,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "paper-leather"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-015",
@@ -377,7 +377,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-022",
@@ -395,7 +395,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-023",
@@ -413,7 +413,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-024",
@@ -431,7 +431,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-025",
@@ -449,7 +449,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-026",
@@ -485,7 +485,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-028",
@@ -503,7 +503,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-029",
@@ -521,7 +521,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-030",
@@ -539,7 +539,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-031",
@@ -557,7 +557,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-032",
@@ -575,7 +575,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-033",
@@ -593,7 +593,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-034",
@@ -611,7 +611,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "paper-leather"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-035",
@@ -629,7 +629,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-036",
@@ -647,7 +647,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-037",
@@ -665,7 +665,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-038",
@@ -683,7 +683,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-039",
@@ -701,7 +701,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-040",
@@ -719,7 +719,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "wood-timber"
     },
     {
       "id": "materials-041",
@@ -737,7 +737,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-042",
@@ -755,7 +755,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-043",
@@ -773,7 +773,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-044",
@@ -791,7 +791,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-045",
@@ -809,7 +809,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-046",
@@ -827,7 +827,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "wood-timber"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-047",
@@ -845,7 +845,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-048",
@@ -863,7 +863,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-049",
@@ -881,7 +881,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-050",
@@ -899,7 +899,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-051",
@@ -917,7 +917,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-052",
@@ -935,7 +935,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-053",
@@ -953,7 +953,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-054",
@@ -971,7 +971,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "paper-leather"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-055",
@@ -989,7 +989,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-056",
@@ -1025,7 +1025,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-058",
@@ -1043,7 +1043,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "stone-mineral"
     },
     {
       "id": "materials-059",
@@ -1097,7 +1097,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-062",
@@ -1115,7 +1115,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-063",
@@ -1133,7 +1133,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-064",
@@ -1151,7 +1151,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-065",
@@ -1169,7 +1169,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-066",
@@ -1187,7 +1187,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "wood-timber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-067",
@@ -1205,7 +1205,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-068",
@@ -1223,7 +1223,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-069",
@@ -1241,7 +1241,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-070",
@@ -1259,7 +1259,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-071",
@@ -1277,7 +1277,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-072",
@@ -1295,7 +1295,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-073",
@@ -1313,7 +1313,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-074",
@@ -1331,7 +1331,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "paper-leather"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-075",
@@ -1349,7 +1349,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-076",
@@ -1367,7 +1367,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-077",
@@ -1385,7 +1385,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-078",
@@ -1403,7 +1403,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-079",
@@ -1421,7 +1421,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-080",
@@ -1439,7 +1439,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-081",
@@ -1457,7 +1457,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-082",
@@ -1475,7 +1475,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-083",
@@ -1493,7 +1493,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-084",
@@ -1511,7 +1511,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-085",
@@ -1529,7 +1529,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-086",
@@ -1547,7 +1547,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "wood-timber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-087",
@@ -1565,7 +1565,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-088",
@@ -1583,7 +1583,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-089",
@@ -1601,7 +1601,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-090",
@@ -1619,7 +1619,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-091",
@@ -1637,7 +1637,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-092",
@@ -1655,7 +1655,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-093",
@@ -1673,7 +1673,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-094",
@@ -1691,7 +1691,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "paper-leather"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-095",
@@ -1709,7 +1709,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-096",
@@ -1727,7 +1727,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-097",
@@ -1745,7 +1745,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-098",
@@ -1763,7 +1763,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-099",
@@ -1781,7 +1781,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-100",
@@ -1799,7 +1799,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-101",
@@ -1817,7 +1817,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-102",
@@ -1835,7 +1835,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-103",
@@ -1853,7 +1853,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-104",
@@ -1871,7 +1871,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-105",
@@ -1889,7 +1889,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-106",
@@ -1907,7 +1907,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "wood-timber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-107",
@@ -1925,7 +1925,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-108",
@@ -1943,7 +1943,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-109",
@@ -1961,7 +1961,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-110",
@@ -1979,7 +1979,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-111",
@@ -1997,7 +1997,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-112",
@@ -2015,7 +2015,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-113",
@@ -2033,7 +2033,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-114",
@@ -2051,7 +2051,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "paper-leather"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-115",
@@ -2069,7 +2069,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-116",
@@ -2087,7 +2087,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-117",
@@ -2105,7 +2105,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-118",
@@ -2123,7 +2123,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-119",
@@ -2141,7 +2141,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-120",
@@ -2159,7 +2159,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "composites-finishes"
     },
     {
       "id": "materials-121",
@@ -2213,7 +2213,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-124",
@@ -2231,7 +2231,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-125",
@@ -2249,7 +2249,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-126",
@@ -2267,7 +2267,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "wood-timber"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-127",
@@ -2303,7 +2303,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-129",
@@ -2339,7 +2339,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-131",
@@ -2357,7 +2357,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-132",
@@ -2375,7 +2375,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-133",
@@ -2411,7 +2411,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "paper-leather"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-135",
@@ -2429,7 +2429,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-136",
@@ -2447,7 +2447,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-137",
@@ -2501,7 +2501,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-140",
@@ -2519,7 +2519,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "metals-alloys"
     },
     {
       "id": "materials-141",
@@ -2537,7 +2537,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-142",
@@ -2555,7 +2555,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-143",
@@ -2591,7 +2591,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-145",
@@ -2609,7 +2609,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-146",
@@ -2627,7 +2627,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "wood-timber"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-147",
@@ -2645,7 +2645,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-148",
@@ -2681,7 +2681,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-150",
@@ -2699,7 +2699,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-151",
@@ -2735,7 +2735,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-153",
@@ -2753,7 +2753,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-154",
@@ -2771,7 +2771,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "paper-leather"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-155",
@@ -2807,7 +2807,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-157",
@@ -2825,7 +2825,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-158",
@@ -2843,7 +2843,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-159",
@@ -2861,7 +2861,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-160",
@@ -2879,7 +2879,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "polymers-rubber"
     },
     {
       "id": "materials-161",
@@ -2897,7 +2897,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-162",
@@ -2915,7 +2915,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-163",
@@ -2933,7 +2933,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-164",
@@ -2987,7 +2987,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "wood-timber"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-167",
@@ -3005,7 +3005,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-168",
@@ -3023,7 +3023,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-169",
@@ -3041,7 +3041,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-170",
@@ -3077,7 +3077,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-172",
@@ -3095,7 +3095,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-173",
@@ -3113,7 +3113,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-174",
@@ -3131,7 +3131,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "paper-leather"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-175",
@@ -3149,7 +3149,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-176",
@@ -3167,7 +3167,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-177",
@@ -3185,7 +3185,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-178",
@@ -3203,7 +3203,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-179",
@@ -3221,7 +3221,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-180",
@@ -3239,7 +3239,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "glass-ceramics"
     },
     {
       "id": "materials-181",
@@ -3257,7 +3257,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-182",
@@ -3275,7 +3275,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-183",
@@ -3293,7 +3293,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-184",
@@ -3311,7 +3311,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-185",
@@ -3329,7 +3329,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-186",
@@ -3347,7 +3347,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "wood-timber"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-187",
@@ -3365,7 +3365,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-188",
@@ -3383,7 +3383,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-189",
@@ -3401,7 +3401,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-190",
@@ -3419,7 +3419,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-191",
@@ -3437,7 +3437,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-192",
@@ -3455,7 +3455,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fibres-textiles"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-193",
@@ -3473,7 +3473,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-194",
@@ -3509,7 +3509,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-196",
@@ -3527,7 +3527,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-197",
@@ -3545,7 +3545,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "paper-leather"
     },
     {
       "id": "materials-198",
@@ -3563,7 +3563,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "paper-leather"
     }
   ]
 }
