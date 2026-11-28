@@ -67,8 +67,12 @@ function renderSubcategoryControls(){
 
 function renderStyleReferences(){
  const type=$("#style-type").value||"all",query=$("#style-search").value.trim().toLowerCase();
- const filtered=styleReferences.filter(r=>(type==="all"||r.type===type)&&(`${r.name} ${r.subtitle} ${r.description} ${r.tags.join(" ")}`).toLowerCase().includes(query));
- $("#style-reference-list").innerHTML=filtered.map(r=>`<article class="style-card"><div class="style-card-top"><span>${safe(r.type.toUpperCase())} / STYLE DNA</span><small>${safe(r.subtitle)}</small></div><h3>${safe(r.name)}</h3><p>${safe(r.description)}</p><div class="style-actions"><button class="outline" data-style-copy="${safe(r.id)}">COPY STYLE PROMPT</button><button class="lime" data-style-use="${safe(r.id)}">USE IN BUILDER ↗</button></div></article>`).join("");
+ const labels={brand:"BRANDS",anime:"ANIME SERIES",cartoon:"CARTOONS",game:"VIDEO GAMES"};
+ const order=["anime","cartoon","game","brand"];
+ $("#style-category-counts").innerHTML=order.map(key=>{const count=styleReferences.filter(r=>r.type===key).length;return `<button class="tag ${type===key?"active":""}" data-style-type="${key}">${labels[key]} <span>${count}</span></button>`}).join("");
+ $("#style-category-counts").querySelectorAll("[data-style-type]").forEach(button=>button.onclick=()=>{$("#style-type").value=button.dataset.styleType;renderStyleReferences()});
+ const filtered=styleReferences.filter(r=>(type==="all"||r.type===type)&&(`${r.name} ${r.subtitle} ${r.description} ${r.visualDNA||""} ${r.stylePrompt||""} ${r.tags.join(" ")}`).toLowerCase().includes(query));
+ $("#style-reference-list").innerHTML=filtered.map(r=>`<article class="style-card" data-reference-type="${safe(r.type)}"><div class="style-card-top"><span>${labels[r.type]} / STYLE DNA</span><small>${safe(r.subtitle)}</small></div><h3>${safe(r.name)}</h3><p>${safe(r.description)}</p><div class="style-actions"><button class="outline" data-style-copy="${safe(r.id)}">COPY STYLE PROMPT</button><button class="lime" data-style-use="${safe(r.id)}">USE IN BUILDER ↗</button></div></article>`).join("");
  $("#style-reference-count").textContent=`${filtered.length} REFERENCES`;
  $("#style-reference-list").querySelectorAll("[data-style-copy]").forEach(b=>b.onclick=()=>{const ref=styleReferences.find(x=>x.id===b.dataset.styleCopy);if(ref)copyText(ref.stylePrompt)});
  $("#style-reference-list").querySelectorAll("[data-style-use]").forEach(b=>b.onclick=()=>useStyleReference(b.dataset.styleUse));
@@ -146,7 +150,7 @@ function init(){
   loadContent().then(()=>{renderDomains();renderCollections();renderLab();renderWorkflows();recent();
    $("#fields").innerHTML=fields.map((field,i)=>`<div class="field"><label>${String(i+1).padStart(2,"0")} / ${safe(field.label)}</label><input data-field="${field.id}" value="${safe(field.value)}"></div>`).join("");
    $("#fields").addEventListener("input",build);build();initLibrary();filters();renderSaved();renderVault();
-   $("#style-type").innerHTML='<option value="all">ALL REFERENCE TYPES</option>'+["brand","anime","cartoon","game"].map(type=>`<option value="${type}">${type.toUpperCase()}</option>`).join("");
+   $("#style-type").innerHTML='<option value="all">ALL STYLE REFERENCES</option>'+[["anime","ANIME SERIES"],["cartoon","CARTOONS"],["game","VIDEO GAMES"],["brand","BRANDS"]].map(([type,label])=>`<option value="${type}">${label} (${styleReferences.filter(item=>item.type===type).length})</option>`).join("");
    renderStyleReferences();wireInterface();const start=location.hash.slice(1);if(start&&$("#"+start))view(start);
   }).catch(error=>{console.error("NOEMA ATLAS content loading failed:",error);const toast=$("#toast");toast.textContent="CONTENT LOAD ERROR — "+error.message;toast.classList.add("show");document.querySelector(".status").textContent="● CONTENT UNAVAILABLE";document.querySelector(".status").style.color="#ff786f"});
  }catch(error){console.error(error)}
