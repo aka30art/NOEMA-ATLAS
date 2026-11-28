@@ -99,7 +99,7 @@ try {
   assert.equal(await page.locator("#style-reference-list .style-card").count(), 50, "all 50 video-game references are filterable");
   await page.locator("#style-type").selectOption("brand");
   assert.equal(await page.locator("#style-reference-list .style-card").count(), 50, "all 50 brand references are filterable");
-  assert.equal(await page.locator("#style-industry option").count(), 13, "all twelve brand industries plus the all-industries option are available");
+  assert.equal(await page.locator("#style-industry option").count(), 14, "all thirteen brand industries plus the all-industries option are available");
   const industryExpectations = {
     "automotive-mobility": 10,
     "apparel-footwear": 11,
@@ -108,11 +108,12 @@ try {
     "consumer-technology": 6,
     "gaming-entertainment": 3,
     "food-beverage": 4,
-    "sports-energy": 1,
+    "energy-drinks": 1,
     "home-furniture": 1,
     "toys-play": 1,
     "beauty-personal-care": 1,
-    "science-media": 2
+    "aerospace-space-research": 1,
+    "media-publishing": 1
   };
   for (const [industry, expected] of Object.entries(industryExpectations)) {
     await page.locator("#style-industry").selectOption(industry);
