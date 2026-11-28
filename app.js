@@ -55,9 +55,10 @@ function renderSubcategoryControls(){
  const domainName=$("#domain").value||"all";
  const domain=domains.find(d=>d.name===domainName);
  const choices=domain?subcategories.filter(s=>s.domainId===domain.id&&prompts.some(p=>p.subcategoryId===s.id)):[];
- const select=$("#subcategory");
+ const select=$("#subcategory"),previous=select.value;
  select.innerHTML=domain?'<option value="all">ALL SPECIALISMS</option>'+choices.map(s=>`<option value="${safe(s.id)}">${safe(s.name)}</option>`).join(""):'<option value="all">SELECT A DOMAIN FIRST</option>';
  select.disabled=!domain;
+ select.value=choices.some(s=>s.id===previous)?previous:"all";
  const selected=choices.find(s=>s.id===select.value);
  $("#browse-path").textContent=domainName==="all"?"ALL DOMAINS / ALL SPECIALISMS":`${domainName} / ${selected?selected.name.toUpperCase():"ALL SPECIALISMS"}`;
  $("#subcategory-chips").innerHTML=choices.map(s=>{const count=prompts.filter(p=>p.subcategoryId===s.id).length;return `<button class="tag ${select.value===s.id?"active":""}" data-subcat="${safe(s.id)}">${safe(s.name.toUpperCase())} <span>${count}</span></button>`}).join("");
