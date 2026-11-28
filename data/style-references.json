@@ -13,7 +13,8 @@
         "brand",
         "nike",
         "style-reference"
-      ]
+      ],
+      "industry": "apparel-footwear"
     },
     {
       "id": "adidas",
@@ -27,7 +28,8 @@
         "brand",
         "adidas",
         "style-reference"
-      ]
+      ],
+      "industry": "apparel-footwear"
     },
     {
       "id": "apple",
@@ -41,7 +43,8 @@
         "brand",
         "apple",
         "style-reference"
-      ]
+      ],
+      "industry": "consumer-technology"
     },
     {
       "id": "lego",
@@ -55,7 +58,8 @@
         "brand",
         "lego",
         "style-reference"
-      ]
+      ],
+      "industry": "toys-play"
     },
     {
       "id": "ikea",
@@ -69,7 +73,8 @@
         "brand",
         "ikea",
         "style-reference"
-      ]
+      ],
+      "industry": "home-furniture"
     },
     {
       "id": "coca-cola",
@@ -83,7 +88,8 @@
         "brand",
         "coca-cola",
         "style-reference"
-      ]
+      ],
+      "industry": "food-beverage"
     },
     {
       "id": "porsche",
@@ -97,7 +103,8 @@
         "brand",
         "porsche",
         "style-reference"
-      ]
+      ],
+      "industry": "automotive-mobility"
     },
     {
       "id": "patagonia",
@@ -111,7 +118,8 @@
         "brand",
         "patagonia",
         "style-reference"
-      ]
+      ],
+      "industry": "apparel-footwear"
     },
     {
       "id": "supreme",
@@ -125,7 +133,8 @@
         "brand",
         "supreme",
         "style-reference"
-      ]
+      ],
+      "industry": "apparel-footwear"
     },
     {
       "id": "aesop",
@@ -139,7 +148,8 @@
         "brand",
         "aesop",
         "style-reference"
-      ]
+      ],
+      "industry": "beauty-personal-care"
     },
     {
       "id": "akira",
@@ -2674,7 +2684,8 @@
         "puma",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "apparel-footwear"
     },
     {
       "id": "new-balance",
@@ -2689,7 +2700,8 @@
         "new-balance",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "apparel-footwear"
     },
     {
       "id": "converse",
@@ -2704,7 +2716,8 @@
         "converse",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "apparel-footwear"
     },
     {
       "id": "vans",
@@ -2719,7 +2732,8 @@
         "vans",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "apparel-footwear"
     },
     {
       "id": "stussy",
@@ -2734,7 +2748,8 @@
         "st-ssy",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "apparel-footwear"
     },
     {
       "id": "off-white",
@@ -2749,7 +2764,8 @@
         "off-white",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "apparel-footwear"
     },
     {
       "id": "bape",
@@ -2764,7 +2780,8 @@
         "bape",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "apparel-footwear"
     },
     {
       "id": "louis-vuitton",
@@ -2779,7 +2796,8 @@
         "louis-vuitton",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "luxury-fashion"
     },
     {
       "id": "gucci",
@@ -2794,7 +2812,8 @@
         "gucci",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "luxury-fashion"
     },
     {
       "id": "prada",
@@ -2809,7 +2828,8 @@
         "prada",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "luxury-fashion"
     },
     {
       "id": "balenciaga",
@@ -2824,7 +2844,8 @@
         "balenciaga",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "luxury-fashion"
     },
     {
       "id": "dior",
@@ -2839,7 +2860,8 @@
         "dior",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "luxury-fashion"
     },
     {
       "id": "chanel",
@@ -2854,7 +2876,8 @@
         "chanel",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "luxury-fashion"
     },
     {
       "id": "hermes",
@@ -2869,7 +2892,8 @@
         "herm-s",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "luxury-fashion"
     },
     {
       "id": "rolex",
@@ -2884,7 +2908,8 @@
         "rolex",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "watches-accessories"
     },
     {
       "id": "casio",
@@ -2899,7 +2924,8 @@
         "casio",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "watches-accessories"
     },
     {
       "id": "swatch",
@@ -2914,7 +2940,8 @@
         "swatch",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "watches-accessories"
     },
     {
       "id": "sony",
@@ -2929,7 +2956,8 @@
         "sony",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "consumer-technology"
     },
     {
       "id": "samsung",
@@ -2944,7 +2972,8 @@
         "samsung",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "consumer-technology"
     },
     {
       "id": "microsoft",
@@ -2959,7 +2988,8 @@
         "microsoft",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "consumer-technology"
     },
     {
       "id": "nothing",
@@ -2974,7 +3004,8 @@
         "nothing",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "consumer-technology"
     },
     {
       "id": "teenage-engineering",
@@ -2989,7 +3020,8 @@
         "teenage-engineering",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "consumer-technology"
     },
     {
       "id": "playstation",
@@ -3004,7 +3036,8 @@
         "playstation",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "gaming-entertainment"
     },
     {
       "id": "nintendo",
@@ -3019,7 +3052,8 @@
         "nintendo",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "gaming-entertainment"
     },
     {
       "id": "xbox",
@@ -3034,7 +3068,8 @@
         "xbox",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "gaming-entertainment"
     },
     {
       "id": "red-bull",
@@ -3049,7 +3084,8 @@
         "red-bull",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "sports-energy"
     },
     {
       "id": "pepsi",
@@ -3064,7 +3100,8 @@
         "pepsi",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "food-beverage"
     },
     {
       "id": "mcdonald-s",
@@ -3079,7 +3116,8 @@
         "mcdonald-s",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "food-beverage"
     },
     {
       "id": "starbucks",
@@ -3094,7 +3132,8 @@
         "starbucks",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "food-beverage"
     },
     {
       "id": "ferrari",
@@ -3109,7 +3148,8 @@
         "ferrari",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "automotive-mobility"
     },
     {
       "id": "lamborghini",
@@ -3124,7 +3164,8 @@
         "lamborghini",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "automotive-mobility"
     },
     {
       "id": "mercedes-benz",
@@ -3139,7 +3180,8 @@
         "mercedes-benz",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "automotive-mobility"
     },
     {
       "id": "bmw",
@@ -3154,7 +3196,8 @@
         "bmw",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "automotive-mobility"
     },
     {
       "id": "audi",
@@ -3169,7 +3212,8 @@
         "audi",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "automotive-mobility"
     },
     {
       "id": "tesla",
@@ -3184,7 +3228,8 @@
         "tesla",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "automotive-mobility"
     },
     {
       "id": "toyota",
@@ -3199,7 +3244,8 @@
         "toyota",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "automotive-mobility"
     },
     {
       "id": "honda",
@@ -3214,7 +3260,8 @@
         "honda",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "automotive-mobility"
     },
     {
       "id": "polestar",
@@ -3229,7 +3276,8 @@
         "polestar",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "automotive-mobility"
     },
     {
       "id": "nasa",
@@ -3244,7 +3292,8 @@
         "nasa",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "science-media"
     },
     {
       "id": "national-geographic",
@@ -3259,7 +3308,8 @@
         "national-geographic",
         "style-reference",
         "franchise-reference"
-      ]
+      ],
+      "industry": "science-media"
     }
   ]
 }
