@@ -85,8 +85,8 @@ try {
 
   await page.locator("#search").fill("cinematic");
   await page.locator('nav button[data-view="library"]').click();
-  const filteredCount = await page.locator("#cards .card").count();
-  assert.ok(filteredCount > 0 && filteredCount < 36, "global search filters the current prompt page");
+  const filteredCount = Number((await page.locator("#count").innerText()).split(" ")[0].replace(/,/g, ""));
+  assert.ok(filteredCount > 0 && filteredCount < 2440, "global search narrows the indexed prompt set");
 
   await page.locator("#search").fill("");
   await page.locator('nav button[data-view="collections"]').click();
