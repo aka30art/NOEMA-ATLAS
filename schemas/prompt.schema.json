@@ -81,6 +81,14 @@
     },
     "parameters": {
       "type": "object"
+    },
+    "subcategoryId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "styleReferenceId": {
+      "type": "string",
+      "minLength": 1
     }
   }
 }
