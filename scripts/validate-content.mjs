@@ -127,7 +127,7 @@ for (const reference of styleReferences.items) {
   referenceIds.add(reference.id);
   if (!["brand","anime","cartoon","game"].includes(reference.type)) errors.push(`style reference ${reference.id}: invalid type`);
   if (!reference.name || !reference.description || !reference.stylePrompt || !Array.isArray(reference.tags)) errors.push(`style reference ${reference.id}: missing usable style prompt metadata`);
-  if (String(reference.stylePrompt || "").trim().split(/\\s+/).filter(Boolean).length < 55) errors.push(`style reference ${reference.id}: style prompt is too short`);
+  if (String(reference.stylePrompt || "").trim().split(/\s+/).filter(Boolean).length < 55) errors.push(`style reference ${reference.id}: style prompt is too short`);
 }
 for (const workflow of workflows.items) {
   if (typeof workflow.title !== "string" || !workflow.title.trim()) errors.push(`workflow ${workflow.id}: missing title`);
