@@ -27,3 +27,12 @@
 .style-actions button{flex:1;padding:9px 8px;font:9px var(--mono);margin:0}
 @media(max-width:1050px){.style-reference-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.style-reference-list{grid-template-columns:1fr}.style-card{min-height:170px}.style-tools input,.style-tools select{min-width:0;width:100%}}
+
+
+/* Phase 2E — expanded franchise Style DNA index */
+.style-category-counts{margin:10px 0 14px;gap:7px}
+.style-category-counts .tag{display:inline-flex;align-items:center;gap:8px}
+.style-category-counts .tag span{color:var(--lime);font-weight:700}
+.style-category-counts .tag.active span,.style-category-counts .tag:hover span{color:var(--bg)}
+.style-card{min-height:230px}
+.style-card-top span{font-weight:700}
