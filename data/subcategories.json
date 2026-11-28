@@ -314,13 +314,17 @@
     {
       "id": "documentary-film",
       "domainId": "video",
-      "name": "Documentary & Non-fiction",
-      "description": "Documentary scenes, interviews and factual sequences.",
+      "name": "Short-Form Narrative & Documentary",
+      "description": "Compact narrative sequences, short-form visual stories and documentary-style coverage.",
       "keywords": [
         "documentary",
         "interview",
         "non-fiction",
-        "observational film"
+        "observational film",
+        "three-shot micro story",
+        "micro story",
+        "short film",
+        "documentary coverage"
       ],
       "focus": "factual continuity, purposeful coverage and unobtrusive camera behaviour",
       "promptRule": "Resolve factual continuity, purposeful coverage and unobtrusive camera behaviour; remove decorative detail that does not help the brief."
