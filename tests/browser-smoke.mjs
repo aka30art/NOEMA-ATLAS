@@ -122,6 +122,30 @@ try {
   }
   await page.locator("#style-industry").selectOption("all");
   assert.equal(await page.locator("#style-reference-list .style-card").count(), 50, "all brand references return when industry filter is reset");
+  assert.ok(await page.locator("#brand-ad-studio").isVisible(), "Brand Advertising Studio appears when BRANDS is selected");
+  assert.equal(await page.locator("#brand-ad-brand option").count(), 51, "brand selector contains random option and all 50 brands");
+  await page.locator("#brand-ad-random").click();
+  assert.ok(await page.locator("#brand-ad-result").isVisible(), "random brand advertisement is generated");
+  const randomBrandMeta = await page.locator("#brand-ad-result-meta").innerText();
+  const randomBrandPrompt = await page.locator("#brand-ad-result-prompt").innerText();
+  assert.match(randomBrandPrompt, /BRAND POSITIONING:/);
+  assert.match(randomBrandPrompt, /CAMPAIGN FORMAT:/);
+  assert.match(randomBrandPrompt, /HERO PRODUCT \/ SERVICE:/);
+  assert.match(randomBrandPrompt, /COPY AND TRADEMARKS:/);
+  assert.ok(randomBrandMeta.length > 0);
+  await page.locator("#brand-ad-variation").click();
+  assert.ok((await page.locator("#brand-ad-result-prompt").innerText()).length > 300, "same-brand variation generates a complete prompt");
+  await page.locator("#brand-ad-concept").click();
+  assert.ok((await page.locator("#brand-ad-result-prompt").innerText()).length > 300, "new campaign concept generates a complete prompt");
+  await page.locator("#brand-ad-use").click();
+  assert.match(await page.locator("#fields input[data-field=reference]").inputValue(), /Brand Advertising DNA/);
+  assert.match(await page.locator("#fields input[data-field=styleDna]").inputValue(), /Create an original, production-ready advertising campaign/);
+  await page.locator('nav button[data-view="collections"]').click();
+  await page.locator("#style-type").selectOption("brand");
+  await page.locator("#style-industry").selectOption("automotive-mobility");
+  assert.equal(await page.locator("#brand-ad-brand option").count(), 11, "industry selection limits random brand options to the ten automotive brands plus random");
+  await page.locator("#brand-ad-random").click();
+  assert.match(await page.locator("#brand-ad-result-meta").innerText(), /AUTOMOTIVE & MOBILITY/);
 
   await page.locator("#style-type").selectOption("all");
   await page.locator("#style-reference-list [data-style-use]").first().click();
