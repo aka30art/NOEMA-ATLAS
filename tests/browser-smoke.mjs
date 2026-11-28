@@ -44,9 +44,10 @@ try {
   assert.equal(await page.title(), "NOEMA ATLAS");
   assert.equal(await page.locator("#domains .domain").count(), 12, "all domains render");
   assert.equal(await page.locator("#collections-home .collection").count(), 6, "all collections render");
-  assert.equal(await page.locator("#style-reference-list .style-card").count(), 40, "named style reference index renders");
+  assert.equal(await page.locator("#style-reference-list .style-card").count(), 220, "expanded named style reference index renders");
+  assert.equal(await page.locator("#style-reference-count").innerText(), "220 REFERENCES", "all specific style references are counted");
   assert.equal(await page.locator("#cards .card").count(), 36, "library renders one page of prompts");
-  assert.equal(await page.locator("#count").innerText(), "2,440 MATCHING RECORDS", "all published prompts are indexed");
+  assert.equal(await page.locator("#count").innerText(), "2,620 MATCHING RECORDS", "all published prompts are indexed");
   assert.equal(await page.locator("#lab-list .lab").count(), 30, "all creative lab references render");
   assert.equal(await page.locator("#workflow-list .lab").count(), 4, "all workflows render");
   assert.equal(datasetResponses.size, 21, "all nine base datasets and twelve domain prompt datasets load");
@@ -67,7 +68,7 @@ try {
   }
   await page.locator("#domain").selectOption("all");
   await page.locator("#pagination [data-page=\"next\"]").click();
-  assert.match(await page.locator("#pagination .page-status").innerText(), /PAGE 2 \/ 68/);
+  assert.match(await page.locator("#pagination .page-status").innerText(), /PAGE 2 \/ 73/);
   await page.locator("#pagination [data-page=\"previous\"]").click();
   const firstCard = page.locator("#cards .card").first();
   const firstTitle = await firstCard.locator("h3").innerText();
@@ -91,7 +92,37 @@ try {
   await page.locator("#search").fill("");
   await page.locator('nav button[data-view="collections"]').click();
   await page.locator("#style-type").selectOption("anime");
-  assert.equal(await page.locator("#style-reference-list .style-card").count(), 10, "anime style references are filterable");
+  assert.equal(await page.locator("#style-reference-list .style-card").count(), 60, "all 60 anime references are filterable");
+  await page.locator("#style-type").selectOption("cartoon");
+  assert.equal(await page.locator("#style-reference-list .style-card").count(), 60, "all 60 cartoon references are filterable");
+  await page.locator("#style-type").selectOption("game");
+  assert.equal(await page.locator("#style-reference-list .style-card").count(), 50, "all 50 video-game references are filterable");
+  await page.locator("#style-type").selectOption("brand");
+  assert.equal(await page.locator("#style-reference-list .style-card").count(), 50, "all 50 brand references are filterable");
+  assert.equal(await page.locator("#style-industry option").count(), 14, "all thirteen brand industries plus the all-industries option are available");
+  const industryExpectations = {
+    "automotive-mobility": 10,
+    "apparel-footwear": 11,
+    "luxury-fashion": 7,
+    "watches-accessories": 3,
+    "consumer-technology": 6,
+    "gaming-entertainment": 3,
+    "food-beverage": 4,
+    "energy-drinks": 1,
+    "home-furniture": 1,
+    "toys-play": 1,
+    "beauty-personal-care": 1,
+    "aerospace-space-research": 1,
+    "media-publishing": 1
+  };
+  for (const [industry, expected] of Object.entries(industryExpectations)) {
+    await page.locator("#style-industry").selectOption(industry);
+    assert.equal(await page.locator("#style-reference-list .style-card").count(), expected, `${industry} industry filter returns the expected brands`);
+    assert.ok(await page.locator("#style-reference-list .style-card").first().getAttribute("data-industry") === industry);
+  }
+  await page.locator("#style-industry").selectOption("all");
+  assert.equal(await page.locator("#style-reference-list .style-card").count(), 50, "all brand references return when industry filter is reset");
+
   await page.locator("#style-type").selectOption("all");
   await page.locator("#style-reference-list [data-style-use]").first().click();
   assert.notEqual(await page.locator("#fields input[data-field=styleDna]").inputValue(), "", "style reference loads into the prompt builder");

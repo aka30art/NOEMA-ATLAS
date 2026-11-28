@@ -136,7 +136,40 @@ for (const reference of styleReferences.items) {
   if (!["brand","anime","cartoon","game"].includes(reference.type)) errors.push(`style reference ${reference.id}: invalid type`);
   if (!reference.name || !reference.description || !reference.stylePrompt || !Array.isArray(reference.tags)) errors.push(`style reference ${reference.id}: missing usable style prompt metadata`);
   if (String(reference.stylePrompt || "").trim().split(/\s+/).filter(Boolean).length < 55) errors.push(`style reference ${reference.id}: style prompt is too short`);
+  if (!reference.subtitle || !reference.visualDNA) errors.push(`style reference ${reference.id}: missing subtitle or visual DNA`);
 }
+const styleTypeCounts = Object.fromEntries(["anime", "cartoon", "game", "brand"].map(type => [type, styleReferences.items.filter(item => item.type === type).length]));
+for (const [type, expected] of Object.entries({ anime: 60, cartoon: 60, game: 50, brand: 50 })) {
+  if (styleTypeCounts[type] !== expected) errors.push(`style references: expected ${expected} ${type} entries, found ${styleTypeCounts[type]}`);
+}
+if (styleReferences.items.length !== 220) errors.push(`style references: expected 220 total entries, found ${styleReferences.items.length}`);
+const expectedBrandIndustries = {
+  "automotive-mobility": 10,
+  "apparel-footwear": 11,
+  "luxury-fashion": 7,
+  "watches-accessories": 3,
+  "consumer-technology": 6,
+  "gaming-entertainment": 3,
+  "food-beverage": 4,
+  "energy-drinks": 1,
+  "home-furniture": 1,
+  "toys-play": 1,
+  "beauty-personal-care": 1,
+  "aerospace-space-research": 1,
+  "media-publishing": 1
+};
+const brandIndustryCounts = Object.fromEntries(Object.keys(expectedBrandIndustries).map(industry => [industry, styleReferences.items.filter(item => item.type === "brand" && item.industry === industry).length]));
+for (const [industry, expected] of Object.entries(expectedBrandIndustries)) {
+  if (brandIndustryCounts[industry] !== expected) errors.push(`brand industry ${industry}: expected ${expected} references, found ${brandIndustryCounts[industry]}`);
+}
+for (const brand of styleReferences.items.filter(item => item.type === "brand")) {
+  if (!Object.hasOwn(expectedBrandIndustries, brand.industry)) errors.push(`brand ${brand.id}: missing or invalid industry classification`);
+}
+for (const reference of styleReferences.items.filter(item => item.type !== "brand")) {
+  if (reference.industry !== undefined) errors.push(`style reference ${reference.id}: non-brand reference must not have a brand industry`);
+}
+if (Object.values(brandIndustryCounts).reduce((sum, count) => sum + count, 0) !== 50) errors.push("brand industries: expected 50 classified brand references");
+
 for (const workflow of workflows.items) {
   if (typeof workflow.title !== "string" || !workflow.title.trim()) errors.push(`workflow ${workflow.id}: missing title`);
   if (!Array.isArray(workflow.steps) || workflow.steps.length < 2 || workflow.steps.some(step => typeof step !== "string" || !step.trim())) {
