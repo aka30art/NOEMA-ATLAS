@@ -46,7 +46,7 @@ try {
   assert.equal(await page.locator("#collections-home .collection").count(), 6, "all collections render");
   assert.equal(await page.locator("#style-reference-list .style-card").count(), 40, "named style reference index renders");
   assert.equal(await page.locator("#cards .card").count(), 36, "library renders one page of prompts");
-  assert.equal(await page.locator("#count").innerText(), "2,400 MATCHING RECORDS", "all published prompts are indexed");
+  assert.equal(await page.locator("#count").innerText(), "2,440 MATCHING RECORDS", "all published prompts are indexed");
   assert.equal(await page.locator("#lab-list .lab").count(), 30, "all creative lab references render");
   assert.equal(await page.locator("#workflow-list .lab").count(), 4, "all workflows render");
   assert.equal(datasetResponses.size, 21, "all nine base datasets and twelve domain prompt datasets load");
