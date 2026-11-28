@@ -215,7 +215,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "fibres-textiles"
     },
     {
       "id": "materials-013",
@@ -575,7 +575,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "wood-timber"
+      "subcategoryId": "fibres-textiles"
     },
     {
       "id": "materials-033",
@@ -935,7 +935,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "stone-mineral"
+      "subcategoryId": "fibres-textiles"
     },
     {
       "id": "materials-053",
@@ -1295,7 +1295,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "composites-finishes"
+      "subcategoryId": "fibres-textiles"
     },
     {
       "id": "materials-073",
@@ -1655,7 +1655,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "composites-finishes"
+      "subcategoryId": "fibres-textiles"
     },
     {
       "id": "materials-093",
@@ -2015,7 +2015,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "composites-finishes"
+      "subcategoryId": "fibres-textiles"
     },
     {
       "id": "materials-113",
@@ -2375,7 +2375,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "metals-alloys"
+      "subcategoryId": "fibres-textiles"
     },
     {
       "id": "materials-133",
@@ -2735,7 +2735,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "polymers-rubber"
+      "subcategoryId": "fibres-textiles"
     },
     {
       "id": "materials-153",
@@ -3095,7 +3095,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "glass-ceramics"
+      "subcategoryId": "fibres-textiles"
     },
     {
       "id": "materials-173",
@@ -3455,7 +3455,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "paper-leather"
+      "subcategoryId": "fibres-textiles"
     },
     {
       "id": "materials-193",
