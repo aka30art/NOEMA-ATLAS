@@ -539,7 +539,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "character-creature"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-031",
@@ -1259,7 +1259,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "character-creature"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-071",
@@ -1619,7 +1619,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "character-creature"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-091",
@@ -1979,7 +1979,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "character-creature"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-111",
@@ -2339,7 +2339,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "character-creature"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-131",
@@ -2699,7 +2699,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "character-creature"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-151",
@@ -3059,7 +3059,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "character-creature"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-171",
@@ -3419,7 +3419,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "character-creature"
+      "subcategoryId": "3d-character-creature"
     },
     {
       "id": "3d-objects-191",
