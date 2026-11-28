@@ -1,0 +1,565 @@
+{
+  "schemaVersion": "1.0.0",
+  "items": [
+    {
+      "id": "nike",
+      "type": "brand",
+      "name": "Nike",
+      "subtitle": "Performance campaign",
+      "description": "Kinetic athlete framing, low camera positions, decisive movement, high-contrast light, technical fabric detail and disciplined negative space.",
+      "visualDNA": "Kinetic athlete framing, low camera positions, decisive movement, high-contrast light, technical fabric detail and disciplined negative space.",
+      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Nike. Kinetic athlete framing, low camera positions, decisive movement, high-contrast light, technical fabric detail and disciplined negative space. Build an image-led performance campaign with a monochrome base, one high-energy accent and a bold copy zone. Let gesture, effort and material texture carry the image. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "brand",
+        "nike",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "adidas",
+      "type": "brand",
+      "name": "adidas",
+      "subtitle": "Sport-lifestyle editorial",
+      "description": "Graphic sport-lifestyle composition, functional apparel, hard-edged framing, technical textiles and confident geometric rhythm.",
+      "visualDNA": "Graphic sport-lifestyle composition, functional apparel, hard-edged framing, technical textiles and confident geometric rhythm.",
+      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with adidas. Graphic sport-lifestyle composition, functional apparel, hard-edged framing, technical textiles and confident geometric rhythm. Balance performance and everyday culture through authentic movement, layered apparel and a compact graphic system. Use clean geometry and controlled colour blocking. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "brand",
+        "adidas",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "apple",
+      "type": "brand",
+      "name": "Apple",
+      "subtitle": "Minimal product art direction",
+      "description": "Quiet product staging, precise silhouette, restrained palette, soft sculptural light, immaculate material transitions and generous negative space.",
+      "visualDNA": "Quiet product staging, precise silhouette, restrained palette, soft sculptural light, immaculate material transitions and generous negative space.",
+      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Apple. Quiet product staging, precise silhouette, restrained palette, soft sculptural light, immaculate material transitions and generous negative space. Present the object as the sole visual anchor. Use a seamless neutral environment, precise reflections and restrained typography; let proportion and finish do the work. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "brand",
+        "apple",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "lego",
+      "type": "brand",
+      "name": "LEGO",
+      "subtitle": "Modular playful construction",
+      "description": "Bright modular geometry, tactile plastic, visible connection logic, primary colour accents and playful miniature-scale worldbuilding.",
+      "visualDNA": "Bright modular geometry, tactile plastic, visible connection logic, primary colour accents and playful miniature-scale worldbuilding.",
+      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with LEGO. Bright modular geometry, tactile plastic, visible connection logic, primary colour accents and playful miniature-scale worldbuilding. Build a coherent constructed scene from repeatable units. Keep joints, scale and material response readable, with a playful but disciplined composition. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "brand",
+        "lego",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "ikea",
+      "type": "brand",
+      "name": "IKEA",
+      "subtitle": "Scandinavian functional living",
+      "description": "Practical spatial layouts, warm natural light, honest materials, approachable styling, soft neutrals and clear product utility.",
+      "visualDNA": "Practical spatial layouts, warm natural light, honest materials, approachable styling, soft neutrals and clear product utility.",
+      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with IKEA. Practical spatial layouts, warm natural light, honest materials, approachable styling, soft neutrals and clear product utility. Show how the object or space works in daily life. Use daylight, believable proportions, useful details and an uncluttered editorial arrangement. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "brand",
+        "ikea",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "coca-cola",
+      "type": "brand",
+      "name": "Coca-Cola",
+      "subtitle": "Joyful beverage campaign",
+      "description": "Energetic social staging, crisp beverage cues, bright red-and-white contrast, condensation, expressive gestures and optimistic commercial lighting.",
+      "visualDNA": "Energetic social staging, crisp beverage cues, bright red-and-white contrast, condensation, expressive gestures and optimistic commercial lighting.",
+      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Coca-Cola. Energetic social staging, crisp beverage cues, bright red-and-white contrast, condensation, expressive gestures and optimistic commercial lighting. Create an inviting social moment with a strong beverage focal point, lively rhythm and clean product readability. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "brand",
+        "coca-cola",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "porsche",
+      "type": "brand",
+      "name": "Porsche",
+      "subtitle": "Precision automotive editorial",
+      "description": "Sculpted automotive silhouettes, controlled studio reflections, engineered detail, purposeful motion and restrained performance-led composition.",
+      "visualDNA": "Sculpted automotive silhouettes, controlled studio reflections, engineered detail, purposeful motion and restrained performance-led composition.",
+      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Porsche. Sculpted automotive silhouettes, controlled studio reflections, engineered detail, purposeful motion and restrained performance-led composition. Emphasise proportion, stance, surfacing and mechanical precision. Use a motivated light path across the bodywork and a clean environment. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "brand",
+        "porsche",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "patagonia",
+      "type": "brand",
+      "name": "Patagonia",
+      "subtitle": "Outdoor documentary campaign",
+      "description": "Authentic outdoor activity, environmental context, weathered textiles, natural light, earthy colour and documentary restraint.",
+      "visualDNA": "Authentic outdoor activity, environmental context, weathered textiles, natural light, earthy colour and documentary restraint.",
+      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Patagonia. Authentic outdoor activity, environmental context, weathered textiles, natural light, earthy colour and documentary restraint. Prioritise an unforced human moment and a credible landscape. Retain weather, wear and terrain details; avoid glossy artificial staging. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "brand",
+        "patagonia",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "supreme",
+      "type": "brand",
+      "name": "Supreme",
+      "subtitle": "Streetwear graphic editorial",
+      "description": "Direct street-culture framing, assertive graphic scale, stark red-white-black contrasts, raw flash photography and compact typography.",
+      "visualDNA": "Direct street-culture framing, assertive graphic scale, stark red-white-black contrasts, raw flash photography and compact typography.",
+      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Supreme. Direct street-culture framing, assertive graphic scale, stark red-white-black contrasts, raw flash photography and compact typography. Use a bold graphic focal point, authentic urban context and deliberate print texture. Do not imitate proprietary logo lockups. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "brand",
+        "supreme",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "aesop",
+      "type": "brand",
+      "name": "Aesop",
+      "subtitle": "Apothecary minimalism",
+      "description": "Amber glass, tactile paper, muted earth tones, restrained serif typography, soft directional light and carefully ordered product still life.",
+      "visualDNA": "Amber glass, tactile paper, muted earth tones, restrained serif typography, soft directional light and carefully ordered product still life.",
+      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Aesop. Amber glass, tactile paper, muted earth tones, restrained serif typography, soft directional light and carefully ordered product still life. Compose a quiet product study around material tactility, measured spacing and warm shadow. Use an original label system and leave the brand mark area blank unless authorised assets are supplied. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "brand",
+        "aesop",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "akira",
+      "type": "anime",
+      "name": "Akira",
+      "subtitle": "Neo-Tokyo cyberpunk animation",
+      "description": "Dense nocturnal megacity layers, hand-painted urban atmosphere, mechanical vehicle detail, hard-edged cel shading and electric red against deep night tones.",
+      "visualDNA": "Dense nocturnal megacity layers, hand-painted urban atmosphere, mechanical vehicle detail, hard-edged cel shading and electric red against deep night tones.",
+      "stylePrompt": "Create an original anime-inspired scene guided by the visual language associated with Akira. Dense nocturnal megacity layers, hand-painted urban atmosphere, mechanical vehicle detail, hard-edged cel shading and electric red against deep night tones. Use cinematic perspective, believable infrastructure and light that describes smoke, wet asphalt and metal. Design original people, vehicles and locations rather than copying a film frame. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "anime",
+        "akira",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "dragon-ball",
+      "type": "anime",
+      "name": "Dragon Ball",
+      "subtitle": "High-energy shonen action",
+      "description": "Expressive heroic anatomy, bold contour lines, strong silhouette posing, speed-line direction, explosive energy shapes and saturated colour.",
+      "visualDNA": "Expressive heroic anatomy, bold contour lines, strong silhouette posing, speed-line direction, explosive energy shapes and saturated colour.",
+      "stylePrompt": "Create an original anime-inspired scene guided by the visual language associated with Dragon Ball. Expressive heroic anatomy, bold contour lines, strong silhouette posing, speed-line direction, explosive energy shapes and saturated colour. Stage a readable action beat with clear force direction and distinct figure silhouettes. Keep energy effects subordinate to the action and create original characters. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "anime",
+        "dragon-ball",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "naruto",
+      "type": "anime",
+      "name": "Naruto",
+      "subtitle": "Ninja-fantasy action",
+      "description": "Dynamic hand-drawn action, layered costume shapes, elemental motifs, expressive faces, strong pose silhouettes and warm-cool scene contrast.",
+      "visualDNA": "Dynamic hand-drawn action, layered costume shapes, elemental motifs, expressive faces, strong pose silhouettes and warm-cool scene contrast.",
+      "stylePrompt": "Create an original anime-inspired scene guided by the visual language associated with Naruto. Dynamic hand-drawn action, layered costume shapes, elemental motifs, expressive faces, strong pose silhouettes and warm-cool scene contrast. Build the scene around a legible gesture and a clear environment cue. Use original ninja-inspired characters and insignia, with consistent costume construction. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "anime",
+        "naruto",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "one-piece",
+      "type": "anime",
+      "name": "One Piece",
+      "subtitle": "Expressive adventure manga",
+      "description": "Elastic character proportions, lively silhouettes, playful world design, bold ink contours, high-contrast expressions and vivid colour relationships.",
+      "visualDNA": "Elastic character proportions, lively silhouettes, playful world design, bold ink contours, high-contrast expressions and vivid colour relationships.",
+      "stylePrompt": "Create an original anime-inspired scene guided by the visual language associated with One Piece. Elastic character proportions, lively silhouettes, playful world design, bold ink contours, high-contrast expressions and vivid colour relationships. Use exaggerated but consistent anatomy, readable facial acting and a strong sense of adventure. Invent a new crew, setting and symbols. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "anime",
+        "one-piece",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "spirited-away",
+      "type": "anime",
+      "name": "Spirited Away",
+      "subtitle": "Surreal hand-painted fantasy",
+      "description": "Layered bathhouse-like architecture, folkloric atmosphere, painterly natural backgrounds, warm lantern light and shifts between familiar and uncanny.",
+      "visualDNA": "Layered bathhouse-like architecture, folkloric atmosphere, painterly natural backgrounds, warm lantern light and shifts between familiar and uncanny.",
+      "stylePrompt": "Create an original anime-inspired scene guided by the visual language associated with Spirited Away. Layered bathhouse-like architecture, folkloric atmosphere, painterly natural backgrounds, warm lantern light and shifts between familiar and uncanny. Let environmental storytelling lead: layered thresholds, small signs of life and atmospheric depth. Design new architecture and spirits. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "anime",
+        "spirited-away",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "evangelion",
+      "type": "anime",
+      "name": "Neon Genesis Evangelion",
+      "subtitle": "Psychological mecha drama",
+      "description": "Monolithic machine silhouettes, industrial scale, warning-colour accents, stark cel shadows, infrastructure detail and psychologically charged framing.",
+      "visualDNA": "Monolithic machine silhouettes, industrial scale, warning-colour accents, stark cel shadows, infrastructure detail and psychologically charged framing.",
+      "stylePrompt": "Create an original anime-inspired scene guided by the visual language associated with Neon Genesis Evangelion. Monolithic machine silhouettes, industrial scale, warning-colour accents, stark cel shadows, infrastructure detail and psychologically charged framing. Contrast immense engineered forms with human-scale vulnerability. Use controlled negative space, technical labels and original machine design. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "anime",
+        "neon-genesis-evangelion",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "cowboy-bebop",
+      "type": "anime",
+      "name": "Cowboy Bebop",
+      "subtitle": "Retro space-noir",
+      "description": "Jazz-noir mood, lived-in retro-futurist spaces, economical cel linework, smoky interiors, muted colours and graphic hard-light accents.",
+      "visualDNA": "Jazz-noir mood, lived-in retro-futurist spaces, economical cel linework, smoky interiors, muted colours and graphic hard-light accents.",
+      "stylePrompt": "Create an original anime-inspired scene guided by the visual language associated with Cowboy Bebop. Jazz-noir mood, lived-in retro-futurist spaces, economical cel linework, smoky interiors, muted colours and graphic hard-light accents. Compose with an observational late-night rhythm. Let signage, worn surfaces and practical light suggest history; create an original cast and location. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "anime",
+        "cowboy-bebop",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "sailor-moon",
+      "type": "anime",
+      "name": "Sailor Moon",
+      "subtitle": "Celestial magical-girl elegance",
+      "description": "Elegant character silhouettes, flowing costume geometry, luminous celestial motifs, pastel and jewel-tone balance and clean ink contours.",
+      "visualDNA": "Elegant character silhouettes, flowing costume geometry, luminous celestial motifs, pastel and jewel-tone balance and clean ink contours.",
+      "stylePrompt": "Create an original anime-inspired scene guided by the visual language associated with Sailor Moon. Elegant character silhouettes, flowing costume geometry, luminous celestial motifs, pastel and jewel-tone balance and clean ink contours. Use graceful gesture, carefully layered accessories and clear silhouette separation. Invent new emblems, costumes and characters. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "anime",
+        "sailor-moon",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "demon-slayer",
+      "type": "anime",
+      "name": "Demon Slayer",
+      "subtitle": "Expressive historical-fantasy action",
+      "description": "Crisp cel shading, expressive brush-like elemental patterns, dramatic rim light, detailed period-inspired costume and strong motion composition.",
+      "visualDNA": "Crisp cel shading, expressive brush-like elemental patterns, dramatic rim light, detailed period-inspired costume and strong motion composition.",
+      "stylePrompt": "Create an original anime-inspired scene guided by the visual language associated with Demon Slayer. Crisp cel shading, expressive brush-like elemental patterns, dramatic rim light, detailed period-inspired costume and strong motion composition. Separate physical action from its stylised elemental overlay. Keep costume, weapon and environment original. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "anime",
+        "demon-slayer",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "jujutsu-kaisen",
+      "type": "anime",
+      "name": "Jujutsu Kaisen",
+      "subtitle": "Contemporary supernatural action",
+      "description": "Modern urban settings, heavy shadow masses, gestural linework, sharp action angles, restrained palettes and disruptive supernatural forms.",
+      "visualDNA": "Modern urban settings, heavy shadow masses, gestural linework, sharp action angles, restrained palettes and disruptive supernatural forms.",
+      "stylePrompt": "Create an original anime-inspired scene guided by the visual language associated with Jujutsu Kaisen. Modern urban settings, heavy shadow masses, gestural linework, sharp action angles, restrained palettes and disruptive supernatural forms. Use urban texture and strong light-dark design to establish tension. Make supernatural effects obey a readable visual rule and create original characters. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "anime",
+        "jujutsu-kaisen",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "looney-tunes",
+      "type": "cartoon",
+      "name": "Looney Tunes",
+      "subtitle": "Classic theatrical cartoon",
+      "description": "Elastic posing, squash-and-stretch, graphic silhouettes, bold ink contours, bright flat colour and comedic anticipation.",
+      "visualDNA": "Elastic posing, squash-and-stretch, graphic silhouettes, bold ink contours, bright flat colour and comedic anticipation.",
+      "stylePrompt": "Create an original cartoon or animation visual guided by the visual language associated with Looney Tunes. Elastic posing, squash-and-stretch, graphic silhouettes, bold ink contours, bright flat colour and comedic anticipation. Design a single readable gag with setup, anticipation and payoff pose. Keep the character design original and the silhouette legible. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "cartoon",
+        "looney-tunes",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "the-simpsons",
+      "type": "cartoon",
+      "name": "The Simpsons",
+      "subtitle": "Flat satirical sitcom animation",
+      "description": "Simple rounded shape language, clean dark outlines, flat cel colour, compact staging and expressive everyday character acting.",
+      "visualDNA": "Simple rounded shape language, clean dark outlines, flat cel colour, compact staging and expressive everyday character acting.",
+      "stylePrompt": "Create an original cartoon or animation visual guided by the visual language associated with The Simpsons. Simple rounded shape language, clean dark outlines, flat cel colour, compact staging and expressive everyday character acting. Use economical forms and readable facial gestures in a suburban-comedy rhythm. Build an original cast and setting. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "cartoon",
+        "the-simpsons",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "spongebob",
+      "type": "cartoon",
+      "name": "SpongeBob SquarePants",
+      "subtitle": "Playful underwater comedy",
+      "description": "High-saturation underwater environments, bold outlines, graphic shape contrast, expressive facial geometry and absurd background details.",
+      "visualDNA": "High-saturation underwater environments, bold outlines, graphic shape contrast, expressive facial geometry and absurd background details.",
+      "stylePrompt": "Create an original cartoon or animation visual guided by the visual language associated with SpongeBob SquarePants. High-saturation underwater environments, bold outlines, graphic shape contrast, expressive facial geometry and absurd background details. Balance a clear foreground character with playful environmental shapes. Keep the underwater setting coherent and create new characters. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "cartoon",
+        "spongebob-squarepants",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "adventure-time",
+      "type": "cartoon",
+      "name": "Adventure Time",
+      "subtitle": "Whimsical minimalist fantasy",
+      "description": "Rounded geometric forms, compact silhouettes, simple facial marks, pastel colour fields and strange-but-gentle fantasy landscapes.",
+      "visualDNA": "Rounded geometric forms, compact silhouettes, simple facial marks, pastel colour fields and strange-but-gentle fantasy landscapes.",
+      "stylePrompt": "Create an original cartoon or animation visual guided by the visual language associated with Adventure Time. Rounded geometric forms, compact silhouettes, simple facial marks, pastel colour fields and strange-but-gentle fantasy landscapes. Let a small number of clean shapes carry the scene. Use one unusual environmental idea, restrained detail and original characters. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "cartoon",
+        "adventure-time",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "scooby-doo",
+      "type": "cartoon",
+      "name": "Scooby-Doo",
+      "subtitle": "Retro mystery cartoon",
+      "description": "Limited-animation economy, groovy late-1960s colour, flat painted backgrounds, elongated silhouettes and spooky-comedy staging.",
+      "visualDNA": "Limited-animation economy, groovy late-1960s colour, flat painted backgrounds, elongated silhouettes and spooky-comedy staging.",
+      "stylePrompt": "Create an original cartoon or animation visual guided by the visual language associated with Scooby-Doo. Limited-animation economy, groovy late-1960s colour, flat painted backgrounds, elongated silhouettes and spooky-comedy staging. Use a strong silhouette group, atmospheric location and clue-led composition. Keep the mystery playful and invent a new team and creature. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "cartoon",
+        "scooby-doo",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "peanuts",
+      "type": "cartoon",
+      "name": "Peanuts",
+      "subtitle": "Quiet minimal line cartoon",
+      "description": "Sparse backgrounds, delicate line, simple rounded figures, understated expression, muted colour and generous open space.",
+      "visualDNA": "Sparse backgrounds, delicate line, simple rounded figures, understated expression, muted colour and generous open space.",
+      "stylePrompt": "Create an original cartoon or animation visual guided by the visual language associated with Peanuts. Sparse backgrounds, delicate line, simple rounded figures, understated expression, muted colour and generous open space. Communicate emotion through pose, spacing and one small prop. Keep linework economical and the scene gentle. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "cartoon",
+        "peanuts",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "batman-animated",
+      "type": "cartoon",
+      "name": "Batman: The Animated Series",
+      "subtitle": "Art-deco noir animation",
+      "description": "Angular city silhouettes, deep shadow shapes, graphic art-deco architecture, restrained colour and theatrical pools of light.",
+      "visualDNA": "Angular city silhouettes, deep shadow shapes, graphic art-deco architecture, restrained colour and theatrical pools of light.",
+      "stylePrompt": "Create an original cartoon or animation visual guided by the visual language associated with Batman: The Animated Series. Angular city silhouettes, deep shadow shapes, graphic art-deco architecture, restrained colour and theatrical pools of light. Build a noir composition from silhouette, geometry and selective illumination. Create an original masked hero and city. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "cartoon",
+        "batman-the-animated-series",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "spider-verse",
+      "type": "cartoon",
+      "name": "Spider-Man: Into the Spider-Verse",
+      "subtitle": "Comic-print hybrid animation",
+      "description": "Halftone and print registration textures, graphic outlines, layered colour separation, energetic perspective and varied visual rhythms.",
+      "visualDNA": "Halftone and print registration textures, graphic outlines, layered colour separation, energetic perspective and varied visual rhythms.",
+      "stylePrompt": "Create an original cartoon or animation visual guided by the visual language associated with Spider-Man: Into the Spider-Verse. Halftone and print registration textures, graphic outlines, layered colour separation, energetic perspective and varied visual rhythms. Combine comic-page graphic devices with cinematic staging. Keep effects controlled and create original characters, poses and symbols. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "cartoon",
+        "spider-man-into-the-spider-verse",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "wallace-gromit",
+      "type": "cartoon",
+      "name": "Wallace & Gromit",
+      "subtitle": "Tactile stop-motion clay",
+      "description": "Hand-shaped clay surfaces, fingerprints, miniature set construction, warm practical light and carefully posed physical comedy.",
+      "visualDNA": "Hand-shaped clay surfaces, fingerprints, miniature set construction, warm practical light and carefully posed physical comedy.",
+      "stylePrompt": "Create an original cartoon or animation visual guided by the visual language associated with Wallace & Gromit. Hand-shaped clay surfaces, fingerprints, miniature set construction, warm practical light and carefully posed physical comedy. Show material tactility, handmade seams and small imperfections. Stage the action like a photographed miniature set with original characters. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "cartoon",
+        "wallace-gromit",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "bluey",
+      "type": "cartoon",
+      "name": "Bluey",
+      "subtitle": "Warm contemporary family animation",
+      "description": "Clean rounded shapes, warm colour fields, readable gestures, simple backgrounds and expressive but understated staging.",
+      "visualDNA": "Clean rounded shapes, warm colour fields, readable gestures, simple backgrounds and expressive but understated staging.",
+      "stylePrompt": "Create an original cartoon or animation visual guided by the visual language associated with Bluey. Clean rounded shapes, warm colour fields, readable gestures, simple backgrounds and expressive but understated staging. Use clear silhouette acting and a warm domestic or outdoor environment. Keep the composition calm and original. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "cartoon",
+        "bluey",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "super-mario",
+      "type": "game",
+      "name": "Super Mario",
+      "subtitle": "Bright platform-game visual language",
+      "description": "Clear mascot silhouettes, bright primary colour, clean dimensional forms, playful scale shifts and readable environmental obstacles.",
+      "visualDNA": "Clear mascot silhouettes, bright primary colour, clean dimensional forms, playful scale shifts and readable environmental obstacles.",
+      "stylePrompt": "Create an original game-art visual guided by the visual language associated with Super Mario. Clear mascot silhouettes, bright primary colour, clean dimensional forms, playful scale shifts and readable environmental obstacles. Create an original platform-game scene with route readability, playful scale and a clear visual objective. Avoid copying named characters or level layouts. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "game",
+        "super-mario",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "zelda-botw",
+      "type": "game",
+      "name": "The Legend of Zelda: Breath of the Wild",
+      "subtitle": "Painterly cel-shaded adventure",
+      "description": "Painterly open-world landscapes, clean cel-shaded forms, natural colour harmony, atmospheric distance and quiet monumental landmarks.",
+      "visualDNA": "Painterly open-world landscapes, clean cel-shaded forms, natural colour harmony, atmospheric distance and quiet monumental landmarks.",
+      "stylePrompt": "Create an original game-art visual guided by the visual language associated with The Legend of Zelda: Breath of the Wild. Painterly open-world landscapes, clean cel-shaded forms, natural colour harmony, atmospheric distance and quiet monumental landmarks. Prioritise exploration, layered terrain and a strong landmark silhouette. Design an original fantasy world, equipment and creatures. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "game",
+        "the-legend-of-zelda-breath-of-the-wild",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "pokemon",
+      "type": "game",
+      "name": "Pokémon",
+      "subtitle": "Creature-collecting design language",
+      "description": "Compact creature silhouettes, species-defining motifs, clean contour lines, friendly colour grouping and readable collectible presentation.",
+      "visualDNA": "Compact creature silhouettes, species-defining motifs, clean contour lines, friendly colour grouping and readable collectible presentation.",
+      "stylePrompt": "Create an original game-art visual guided by the visual language associated with Pokémon. Compact creature silhouettes, species-defining motifs, clean contour lines, friendly colour grouping and readable collectible presentation. Invent a new creature with one clear ecological idea, a distinct silhouette and controlled colour identity. Do not reproduce existing species. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "game",
+        "pok-mon",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "sonic",
+      "type": "game",
+      "name": "Sonic the Hedgehog",
+      "subtitle": "High-speed mascot action",
+      "description": "Strong directional silhouettes, saturated blue accents, graphic speed cues, looped environmental forms and energetic retro-game composition.",
+      "visualDNA": "Strong directional silhouettes, saturated blue accents, graphic speed cues, looped environmental forms and energetic retro-game composition.",
+      "stylePrompt": "Create an original game-art visual guided by the visual language associated with Sonic the Hedgehog. Strong directional silhouettes, saturated blue accents, graphic speed cues, looped environmental forms and energetic retro-game composition. Show speed through pose, perspective and repeating environmental rhythm. Use an original character and track design. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "game",
+        "sonic-the-hedgehog",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "minecraft",
+      "type": "game",
+      "name": "Minecraft",
+      "subtitle": "Voxel construction aesthetic",
+      "description": "Block-based geometry, modular grid logic, pixel-scale texture, readable orthogonal structure and simple environmental lighting.",
+      "visualDNA": "Block-based geometry, modular grid logic, pixel-scale texture, readable orthogonal structure and simple environmental lighting.",
+      "stylePrompt": "Create an original game-art visual guided by the visual language associated with Minecraft. Block-based geometry, modular grid logic, pixel-scale texture, readable orthogonal structure and simple environmental lighting. Build the scene from consistent voxel units. Keep scale, grid alignment and material variation coherent; use original architecture and subjects. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "game",
+        "minecraft",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "animal-crossing",
+      "type": "game",
+      "name": "Animal Crossing",
+      "subtitle": "Soft cosy life-simulation world",
+      "description": "Rounded toy-like forms, gentle pastel palette, cosy diorama staging, soft ambient light and approachable everyday objects.",
+      "visualDNA": "Rounded toy-like forms, gentle pastel palette, cosy diorama staging, soft ambient light and approachable everyday objects.",
+      "stylePrompt": "Create an original game-art visual guided by the visual language associated with Animal Crossing. Rounded toy-like forms, gentle pastel palette, cosy diorama staging, soft ambient light and approachable everyday objects. Create a calm miniature world with a clear focal activity, friendly proportions and tactile materials. Keep characters and setting original. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "game",
+        "animal-crossing",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "final-fantasy-vii",
+      "type": "game",
+      "name": "Final Fantasy VII Remake",
+      "subtitle": "Cinematic fantasy realism",
+      "description": "Detailed material rendering, atmospheric industrial-fantasy environments, dramatic volumetric light and emotionally staged character composition.",
+      "visualDNA": "Detailed material rendering, atmospheric industrial-fantasy environments, dramatic volumetric light and emotionally staged character composition.",
+      "stylePrompt": "Create an original game-art visual guided by the visual language associated with Final Fantasy VII Remake. Detailed material rendering, atmospheric industrial-fantasy environments, dramatic volumetric light and emotionally staged character composition. Balance believable surfaces with heightened fantasy scale. Use motivated light and original characters, architecture and equipment. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "game",
+        "final-fantasy-vii-remake",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "street-fighter",
+      "type": "game",
+      "name": "Street Fighter",
+      "subtitle": "Graphic martial-arts character design",
+      "description": "Dynamic combat poses, exaggerated but controlled anatomy, bold silhouette separation, impact framing and saturated arcade-era accents.",
+      "visualDNA": "Dynamic combat poses, exaggerated but controlled anatomy, bold silhouette separation, impact framing and saturated arcade-era accents.",
+      "stylePrompt": "Create an original game-art visual guided by the visual language associated with Street Fighter. Dynamic combat poses, exaggerated but controlled anatomy, bold silhouette separation, impact framing and saturated arcade-era accents. Make action direction instantly readable and preserve anatomical weight through contact. Create original fighters, costumes and arena elements. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "game",
+        "street-fighter",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "overwatch",
+      "type": "game",
+      "name": "Overwatch",
+      "subtitle": "Stylised heroic sci-fi game art",
+      "description": "Readable heroic silhouettes, polished material separation, bright faction colour accents and clean futuristic prop design.",
+      "visualDNA": "Readable heroic silhouettes, polished material separation, bright faction colour accents and clean futuristic prop design.",
+      "stylePrompt": "Create an original game-art visual guided by the visual language associated with Overwatch. Readable heroic silhouettes, polished material separation, bright faction colour accents and clean futuristic prop design. Create a team-ready character concept with functional gear, clear role cues and cohesive material families. Avoid reproducing named heroes or insignia. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "game",
+        "overwatch",
+        "style-reference"
+      ]
+    },
+    {
+      "id": "fortnite",
+      "type": "game",
+      "name": "Fortnite",
+      "subtitle": "Playful high-contrast game-campaign art",
+      "description": "Graphic character posing, clean stylised 3D forms, punchy colour, playful prop scale and bold campaign-like staging.",
+      "visualDNA": "Graphic character posing, clean stylised 3D forms, punchy colour, playful prop scale and bold campaign-like staging.",
+      "stylePrompt": "Create an original game-art visual guided by the visual language associated with Fortnite. Graphic character posing, clean stylised 3D forms, punchy colour, playful prop scale and bold campaign-like staging. Use a lively hero pose, clean silhouette and strong environment contrast. Design original characters and props. Create original characters, props and locations; do not reproduce recognisable protected characters, exact frames, costumes or franchise logos. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "tags": [
+        "game",
+        "fortnite",
+        "style-reference"
+      ]
+    }
+  ]
+}
