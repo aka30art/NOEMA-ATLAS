@@ -218,3 +218,9 @@ const advertisingApp = fs.readFileSync(path.join(root, "app.js"), "utf8");
 for (const marker of ["brand-ad-studio", "generateBrandAd", "RANDOM BRAND AD", "RANDOMISE THIS BRAND", "NEW CAMPAIGN CONCEPT", "useGeneratedBrandAd"]) {
   if (!advertisingApp.includes(marker)) errors.push(`app.js: missing Brand Advertising Studio feature ${marker}`);
 }
+
+if (errors.length) {
+  console.error("NOEMA ATLAS content validation failed:");
+  for (const error of errors) console.error(`- ${error}`);
+  process.exit(1);
+}
