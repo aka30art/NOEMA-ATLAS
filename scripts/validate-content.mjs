@@ -151,11 +151,12 @@ const expectedBrandIndustries = {
   "consumer-technology": 6,
   "gaming-entertainment": 3,
   "food-beverage": 4,
-  "sports-energy": 1,
+  "energy-drinks": 1,
   "home-furniture": 1,
   "toys-play": 1,
   "beauty-personal-care": 1,
-  "science-media": 2
+  "aerospace-space-research": 1,
+  "media-publishing": 1
 };
 const brandIndustryCounts = Object.fromEntries(Object.keys(expectedBrandIndustries).map(industry => [industry, styleReferences.items.filter(item => item.type === "brand" && item.industry === industry).length]));
 for (const [industry, expected] of Object.entries(expectedBrandIndustries)) {
