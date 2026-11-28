@@ -346,9 +346,15 @@
     {
       "id": "short-form-social",
       "domainId": "video",
-      "name": "Short-form & Social Video",
-      "description": "Short-form vertical content and platform-native edits.",
+      "name": "Short-form Loops & Social Video",
+      "description": "Platform-native vertical clips, compact social stories and looping motion assets.",
       "keywords": [
+        "short-form",
+        "social",
+        "vertical",
+        "reel",
+        "short",
+        "seamless motion loop",
         "short-form",
         "social",
         "vertical",
