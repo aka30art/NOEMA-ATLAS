@@ -200,3 +200,31 @@ if (errors.length) {
 }
 const summary = domains.items.map(domain => `${domain.name} ${publishedCounts.get(domain.id) || 0}`).join(", ");
 console.log(`NOEMA ATLAS content validation passed: ${allPrompts.length} prompts across ${domains.items.length} domains (minimum 200 each), ${collections.items.length} collections; counts: ${summary}.`);
+
+const brandProfiles = styleReferences.items.filter(item => item.type === "brand");
+for (const brand of brandProfiles) {
+  const ad = brand.advertisingDNA;
+  if (!ad || !ad.positioning || !Array.isArray(ad.heroProducts) || ad.heroProducts.length < 2 ||
+      !Array.isArray(ad.campaignTerritories) || ad.campaignTerritories.length < 3 ||
+      !ad.audience || !ad.copyTone) {
+    errors.push(`brand ${brand.id}: missing complete advertising DNA profile`);
+  }
+  if (!String(brand.stylePrompt || "").toLowerCase().includes("advertising campaign")) {
+    errors.push(`brand ${brand.id}: style prompt must be advertising-led`);
+  }
+}
+if (brandProfiles.length !== 50) errors.push(`brand advertising studio: expected 50 brand profiles, found ${brandProfiles.length}`);
+const advertisingApp = fs.readFileSync(path.join(root, "app.js"), "utf8");
+for (const marker of ["#brand-ad-studio", "generateBrandAd", "useGeneratedBrandAd"]) {
+  if (!advertisingApp.includes(marker)) errors.push(`app.js: missing Brand Advertising Studio feature ${marker}`);
+}
+const advertisingHtml = fs.readFileSync(path.join(root, "index.html"), "utf8");
+for (const marker of ["brand-ad-studio", "RANDOM BRAND AD", "RANDOMISE THIS BRAND", "NEW CAMPAIGN CONCEPT"]) {
+  if (!advertisingHtml.includes(marker)) errors.push(`index.html: missing Brand Advertising Studio control ${marker}`);
+}
+
+if (errors.length) {
+  console.error("NOEMA ATLAS content validation failed:");
+  for (const error of errors) console.error(`- ${error}`);
+  process.exit(1);
+}

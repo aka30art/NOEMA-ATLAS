@@ -36,3 +36,20 @@
 .style-category-counts .tag.active span,.style-category-counts .tag:hover span{color:var(--bg)}
 .style-card{min-height:230px}
 .style-card-top span{font-weight:700}
+
+/* Phase 2F — Brand Advertising Studio */
+.brand-ad-studio{margin:18px 0 22px;padding:18px;border:1px solid #66705F;background:linear-gradient(145deg,#1B211C,#101411)}
+.brand-ad-heading,.brand-ad-result-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px}
+.brand-ad-heading small,.brand-ad-result-head small{font:9px var(--mono);letter-spacing:1.1px;color:var(--lime)}
+.brand-ad-heading h3{font-size:21px;letter-spacing:-.6px;margin:5px 0}
+.brand-ad-heading p{max-width:720px;color:var(--muted);margin:0}
+.brand-ad-total,.brand-ad-result-head>span{font:9px var(--mono);color:var(--lime);white-space:nowrap}
+.brand-ad-controls{display:flex;align-items:end;gap:8px;flex-wrap:wrap;margin-top:15px}
+.brand-ad-controls label{display:grid;gap:5px;min-width:220px;color:var(--muted);font:9px var(--mono)}
+.brand-ad-controls select{background:#111612;border:1px solid #566052;color:var(--text);padding:11px;min-width:220px}
+.brand-ad-controls .lime,.brand-ad-controls .outline{margin:0;min-height:40px}
+.brand-ad-result{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.brand-ad-result-head h4{font-size:18px;margin:4px 0}
+.brand-ad-result pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#0B0F0C;border:1px solid #39413A;padding:16px;color:#E2E8DC;font:11px/1.65 var(--mono);max-height:420px;overflow:auto}
+.brand-ad-result .style-actions{display:flex;gap:8px;flex-wrap:wrap}
+@media(max-width:900px){.brand-ad-controls{align-items:stretch}.brand-ad-controls label,.brand-ad-controls select{width:100%}.brand-ad-controls button{flex:1}.brand-ad-heading{display:block}.brand-ad-total{display:inline-block;margin-top:10px}}

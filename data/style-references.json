@@ -8,13 +8,30 @@
       "subtitle": "Performance campaign",
       "description": "Kinetic athlete framing, low camera positions, decisive movement, high-contrast light, technical fabric detail and disciplined negative space.",
       "visualDNA": "Kinetic athlete framing, low camera positions, decisive movement, high-contrast light, technical fabric detail and disciplined negative space.",
-      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Nike. Kinetic athlete framing, low camera positions, decisive movement, high-contrast light, technical fabric detail and disciplined negative space. Build an image-led performance campaign with a monochrome base, one high-energy accent and a bold copy zone. Let gesture, effort and material texture carry the image. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Nike, not a generic brand-inspired artwork. Positioning: Performance as personal progress. Hero products: performance footwear, technical training apparel, running and sportswear collections. Campaign territories: Break personal limits; Athlete-led movement story; Innovation under pressure. Audience: Athletes and ambitious everyday movers. Preserve the brand's advertising identity through this visual DNA: Kinetic athlete framing, low camera positions, decisive movement, high-contrast light, technical fabric detail and disciplined negative space.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Direct, motivational, concise and action-led. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "nike",
-        "style-reference"
+        "style-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "apparel-footwear"
+      "industry": "apparel-footwear",
+      "advertisingDNA": {
+        "positioning": "Performance as personal progress",
+        "heroProducts": [
+          "performance footwear",
+          "technical training apparel",
+          "running and sportswear collections"
+        ],
+        "campaignTerritories": [
+          "Break personal limits",
+          "Athlete-led movement story",
+          "Innovation under pressure"
+        ],
+        "audience": "Athletes and ambitious everyday movers",
+        "copyTone": "Direct, motivational, concise and action-led"
+      }
     },
     {
       "id": "adidas",
@@ -23,13 +40,30 @@
       "subtitle": "Sport-lifestyle editorial",
       "description": "Graphic sport-lifestyle composition, functional apparel, hard-edged framing, technical textiles and confident geometric rhythm.",
       "visualDNA": "Graphic sport-lifestyle composition, functional apparel, hard-edged framing, technical textiles and confident geometric rhythm.",
-      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with adidas. Graphic sport-lifestyle composition, functional apparel, hard-edged framing, technical textiles and confident geometric rhythm. Balance performance and everyday culture through authentic movement, layered apparel and a compact graphic system. Use clean geometry and controlled colour blocking. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for adidas, not a generic brand-inspired artwork. Positioning: Sport culture where performance meets self-expression. Hero products: performance trainers, football and training apparel, sport-lifestyle footwear. Campaign territories: Sport meets street; Team and community energy; Design-led performance. Audience: Sport participants and culture-led consumers. Preserve the brand's advertising identity through this visual DNA: Graphic sport-lifestyle composition, functional apparel, hard-edged framing, technical textiles and confident geometric rhythm.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Confident, rhythmic and culturally aware. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "adidas",
-        "style-reference"
+        "style-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "apparel-footwear"
+      "industry": "apparel-footwear",
+      "advertisingDNA": {
+        "positioning": "Sport culture where performance meets self-expression",
+        "heroProducts": [
+          "performance trainers",
+          "football and training apparel",
+          "sport-lifestyle footwear"
+        ],
+        "campaignTerritories": [
+          "Sport meets street",
+          "Team and community energy",
+          "Design-led performance"
+        ],
+        "audience": "Sport participants and culture-led consumers",
+        "copyTone": "Confident, rhythmic and culturally aware"
+      }
     },
     {
       "id": "apple",
@@ -38,13 +72,30 @@
       "subtitle": "Minimal product art direction",
       "description": "Quiet product staging, precise silhouette, restrained palette, soft sculptural light, immaculate material transitions and generous negative space.",
       "visualDNA": "Quiet product staging, precise silhouette, restrained palette, soft sculptural light, immaculate material transitions and generous negative space.",
-      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Apple. Quiet product staging, precise silhouette, restrained palette, soft sculptural light, immaculate material transitions and generous negative space. Present the object as the sole visual anchor. Use a seamless neutral environment, precise reflections and restrained typography; let proportion and finish do the work. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Apple, not a generic brand-inspired artwork. Positioning: Human-centred technology presented through considered simplicity. Hero products: iPhone and camera system, Mac and creative tools, Apple ecosystem devices. Campaign territories: A product changes a daily ritual; Creative work made more fluid; Quiet design and meaningful innovation. Audience: Design-conscious technology users and creative professionals. Preserve the brand's advertising identity through this visual DNA: Quiet product staging, precise silhouette, restrained palette, soft sculptural light, immaculate material transitions and generous negative space.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Minimal, assured, human and benefit-led. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "apple",
-        "style-reference"
+        "style-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "consumer-technology"
+      "industry": "consumer-technology",
+      "advertisingDNA": {
+        "positioning": "Human-centred technology presented through considered simplicity",
+        "heroProducts": [
+          "iPhone and camera system",
+          "Mac and creative tools",
+          "Apple ecosystem devices"
+        ],
+        "campaignTerritories": [
+          "A product changes a daily ritual",
+          "Creative work made more fluid",
+          "Quiet design and meaningful innovation"
+        ],
+        "audience": "Design-conscious technology users and creative professionals",
+        "copyTone": "Minimal, assured, human and benefit-led"
+      }
     },
     {
       "id": "lego",
@@ -53,13 +104,30 @@
       "subtitle": "Modular playful construction",
       "description": "Bright modular geometry, tactile plastic, visible connection logic, primary colour accents and playful miniature-scale worldbuilding.",
       "visualDNA": "Bright modular geometry, tactile plastic, visible connection logic, primary colour accents and playful miniature-scale worldbuilding.",
-      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with LEGO. Bright modular geometry, tactile plastic, visible connection logic, primary colour accents and playful miniature-scale worldbuilding. Build a coherent constructed scene from repeatable units. Keep joints, scale and material response readable, with a playful but disciplined composition. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for LEGO, not a generic brand-inspired artwork. Positioning: Imagination made tangible through hands-on creative play. Hero products: modular construction sets, display models and collectible builds, family creative play sets. Campaign territories: Build a world of your own; Shared family creativity; The joy of the unexpected build. Audience: Children, families, adult builders and collectors. Preserve the brand's advertising identity through this visual DNA: Bright modular geometry, tactile plastic, visible connection logic, primary colour accents and playful miniature-scale worldbuilding.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Playful, optimistic and invitation-led. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "lego",
-        "style-reference"
+        "style-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "toys-play"
+      "industry": "toys-play",
+      "advertisingDNA": {
+        "positioning": "Imagination made tangible through hands-on creative play",
+        "heroProducts": [
+          "modular construction sets",
+          "display models and collectible builds",
+          "family creative play sets"
+        ],
+        "campaignTerritories": [
+          "Build a world of your own",
+          "Shared family creativity",
+          "The joy of the unexpected build"
+        ],
+        "audience": "Children, families, adult builders and collectors",
+        "copyTone": "Playful, optimistic and invitation-led"
+      }
     },
     {
       "id": "ikea",
@@ -68,13 +136,30 @@
       "subtitle": "Scandinavian functional living",
       "description": "Practical spatial layouts, warm natural light, honest materials, approachable styling, soft neutrals and clear product utility.",
       "visualDNA": "Practical spatial layouts, warm natural light, honest materials, approachable styling, soft neutrals and clear product utility.",
-      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with IKEA. Practical spatial layouts, warm natural light, honest materials, approachable styling, soft neutrals and clear product utility. Show how the object or space works in daily life. Use daylight, believable proportions, useful details and an uncluttered editorial arrangement. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for IKEA, not a generic brand-inspired artwork. Positioning: Democratic design that makes everyday living work better. Hero products: modular storage and furniture, small-space living solutions, lighting and home accessories. Campaign territories: A better use of a small space; Everyday room transformation; Affordable design for real homes. Audience: Practical households, renters and design-minded families. Preserve the brand's advertising identity through this visual DNA: Practical spatial layouts, warm natural light, honest materials, approachable styling, soft neutrals and clear product utility.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Warm, practical, accessible and lightly witty. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "ikea",
-        "style-reference"
+        "style-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "home-furniture"
+      "industry": "home-furniture",
+      "advertisingDNA": {
+        "positioning": "Democratic design that makes everyday living work better",
+        "heroProducts": [
+          "modular storage and furniture",
+          "small-space living solutions",
+          "lighting and home accessories"
+        ],
+        "campaignTerritories": [
+          "A better use of a small space",
+          "Everyday room transformation",
+          "Affordable design for real homes"
+        ],
+        "audience": "Practical households, renters and design-minded families",
+        "copyTone": "Warm, practical, accessible and lightly witty"
+      }
     },
     {
       "id": "coca-cola",
@@ -83,13 +168,30 @@
       "subtitle": "Joyful beverage campaign",
       "description": "Energetic social staging, crisp beverage cues, bright red-and-white contrast, condensation, expressive gestures and optimistic commercial lighting.",
       "visualDNA": "Energetic social staging, crisp beverage cues, bright red-and-white contrast, condensation, expressive gestures and optimistic commercial lighting.",
-      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Coca-Cola. Energetic social staging, crisp beverage cues, bright red-and-white contrast, condensation, expressive gestures and optimistic commercial lighting. Create an inviting social moment with a strong beverage focal point, lively rhythm and clean product readability. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Coca-Cola, not a generic brand-inspired artwork. Positioning: Optimistic refreshment built around shared human moments. Hero products: sparkling soft drinks, sharing packs and chilled cans, zero-sugar beverage range. Campaign territories: A spontaneous moment together; Refreshment in the middle of the day; Seasonal celebration and connection. Audience: Social, occasion-led beverage consumers. Preserve the brand's advertising identity through this visual DNA: Energetic social staging, crisp beverage cues, bright red-and-white contrast, condensation, expressive gestures and optimistic commercial lighting.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Joyful, inclusive, warm and emotionally direct. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "coca-cola",
-        "style-reference"
+        "style-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "food-beverage"
+      "industry": "food-beverage",
+      "advertisingDNA": {
+        "positioning": "Optimistic refreshment built around shared human moments",
+        "heroProducts": [
+          "sparkling soft drinks",
+          "sharing packs and chilled cans",
+          "zero-sugar beverage range"
+        ],
+        "campaignTerritories": [
+          "A spontaneous moment together",
+          "Refreshment in the middle of the day",
+          "Seasonal celebration and connection"
+        ],
+        "audience": "Social, occasion-led beverage consumers",
+        "copyTone": "Joyful, inclusive, warm and emotionally direct"
+      }
     },
     {
       "id": "porsche",
@@ -98,13 +200,30 @@
       "subtitle": "Precision automotive editorial",
       "description": "Sculpted automotive silhouettes, controlled studio reflections, engineered detail, purposeful motion and restrained performance-led composition.",
       "visualDNA": "Sculpted automotive silhouettes, controlled studio reflections, engineered detail, purposeful motion and restrained performance-led composition.",
-      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Porsche. Sculpted automotive silhouettes, controlled studio reflections, engineered detail, purposeful motion and restrained performance-led composition. Emphasise proportion, stance, surfacing and mechanical precision. Use a motivated light path across the bodywork and a clean environment. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Porsche, not a generic brand-inspired artwork. Positioning: Precision engineering expressed through performance and design. Hero products: sports cars, performance driving experience, vehicle design and engineering. Campaign territories: The sculpted form in motion; Engineering detail as desire; A road shaped around the driver. Audience: Automotive enthusiasts and premium performance buyers. Preserve the brand's advertising identity through this visual DNA: Sculpted automotive silhouettes, controlled studio reflections, engineered detail, purposeful motion and restrained performance-led composition.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Restrained, confident, precise and performance-led. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "porsche",
-        "style-reference"
+        "style-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "automotive-mobility"
+      "industry": "automotive-mobility",
+      "advertisingDNA": {
+        "positioning": "Precision engineering expressed through performance and design",
+        "heroProducts": [
+          "sports cars",
+          "performance driving experience",
+          "vehicle design and engineering"
+        ],
+        "campaignTerritories": [
+          "The sculpted form in motion",
+          "Engineering detail as desire",
+          "A road shaped around the driver"
+        ],
+        "audience": "Automotive enthusiasts and premium performance buyers",
+        "copyTone": "Restrained, confident, precise and performance-led"
+      }
     },
     {
       "id": "patagonia",
@@ -113,13 +232,30 @@
       "subtitle": "Outdoor documentary campaign",
       "description": "Authentic outdoor activity, environmental context, weathered textiles, natural light, earthy colour and documentary restraint.",
       "visualDNA": "Authentic outdoor activity, environmental context, weathered textiles, natural light, earthy colour and documentary restraint.",
-      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Patagonia. Authentic outdoor activity, environmental context, weathered textiles, natural light, earthy colour and documentary restraint. Prioritise an unforced human moment and a credible landscape. Retain weather, wear and terrain details; avoid glossy artificial staging. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Patagonia, not a generic brand-inspired artwork. Positioning: Purpose-led outdoor equipment connected to nature and responsible use. Hero products: technical outdoor jackets, trail and climbing apparel, durable outdoor equipment. Campaign territories: Go further with less impact; Weather, terrain and human resilience; Repair, reuse and long-life product stories. Audience: Outdoor practitioners and environmentally conscious consumers. Preserve the brand's advertising identity through this visual DNA: Authentic outdoor activity, environmental context, weathered textiles, natural light, earthy colour and documentary restraint.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Honest, grounded, documentary and purpose-led. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "patagonia",
-        "style-reference"
+        "style-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "apparel-footwear"
+      "industry": "apparel-footwear",
+      "advertisingDNA": {
+        "positioning": "Purpose-led outdoor equipment connected to nature and responsible use",
+        "heroProducts": [
+          "technical outdoor jackets",
+          "trail and climbing apparel",
+          "durable outdoor equipment"
+        ],
+        "campaignTerritories": [
+          "Go further with less impact",
+          "Weather, terrain and human resilience",
+          "Repair, reuse and long-life product stories"
+        ],
+        "audience": "Outdoor practitioners and environmentally conscious consumers",
+        "copyTone": "Honest, grounded, documentary and purpose-led"
+      }
     },
     {
       "id": "supreme",
@@ -128,13 +264,30 @@
       "subtitle": "Streetwear graphic editorial",
       "description": "Direct street-culture framing, assertive graphic scale, stark red-white-black contrasts, raw flash photography and compact typography.",
       "visualDNA": "Direct street-culture framing, assertive graphic scale, stark red-white-black contrasts, raw flash photography and compact typography.",
-      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Supreme. Direct street-culture framing, assertive graphic scale, stark red-white-black contrasts, raw flash photography and compact typography. Use a bold graphic focal point, authentic urban context and deliberate print texture. Do not imitate proprietary logo lockups. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Supreme, not a generic brand-inspired artwork. Positioning: Culture-led streetwear with scarcity, attitude and graphic impact. Hero products: limited streetwear drops, graphic apparel, collaborative accessories. Campaign territories: A drop enters the street; Object as cultural signal; Raw city energy and self-expression. Audience: Streetwear collectors and youth-culture audiences. Preserve the brand's advertising identity through this visual DNA: Direct street-culture framing, assertive graphic scale, stark red-white-black contrasts, raw flash photography and compact typography.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Direct, irreverent, sparse and uncompromising. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "supreme",
-        "style-reference"
+        "style-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "apparel-footwear"
+      "industry": "apparel-footwear",
+      "advertisingDNA": {
+        "positioning": "Culture-led streetwear with scarcity, attitude and graphic impact",
+        "heroProducts": [
+          "limited streetwear drops",
+          "graphic apparel",
+          "collaborative accessories"
+        ],
+        "campaignTerritories": [
+          "A drop enters the street",
+          "Object as cultural signal",
+          "Raw city energy and self-expression"
+        ],
+        "audience": "Streetwear collectors and youth-culture audiences",
+        "copyTone": "Direct, irreverent, sparse and uncompromising"
+      }
     },
     {
       "id": "aesop",
@@ -143,13 +296,30 @@
       "subtitle": "Apothecary minimalism",
       "description": "Amber glass, tactile paper, muted earth tones, restrained serif typography, soft directional light and carefully ordered product still life.",
       "visualDNA": "Amber glass, tactile paper, muted earth tones, restrained serif typography, soft directional light and carefully ordered product still life.",
-      "stylePrompt": "Create an original brand-led visual guided by the visual language associated with Aesop. Amber glass, tactile paper, muted earth tones, restrained serif typography, soft directional light and carefully ordered product still life. Compose a quiet product study around material tactility, measured spacing and warm shadow. Use an original label system and leave the brand mark area blank unless authorised assets are supplied. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the reference legible through art direction and visual grammar rather than direct copying. Deliver one resolved composition with a clear focal hierarchy and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Aesop, not a generic brand-inspired artwork. Positioning: Thoughtful personal care expressed through ritual, formulation and sensory restraint. Hero products: skin and body care formulations, fragrance and hand care, bathroom and home ritual products. Campaign territories: A considered daily ritual; Texture and formulation study; Quiet sensory luxury. Audience: Design-conscious personal-care and fragrance customers. Preserve the brand's advertising identity through this visual DNA: Amber glass, tactile paper, muted earth tones, restrained serif typography, soft directional light and carefully ordered product still life.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Measured, literary, intelligent and understated. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "aesop",
-        "style-reference"
+        "style-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "beauty-personal-care"
+      "industry": "beauty-personal-care",
+      "advertisingDNA": {
+        "positioning": "Thoughtful personal care expressed through ritual, formulation and sensory restraint",
+        "heroProducts": [
+          "skin and body care formulations",
+          "fragrance and hand care",
+          "bathroom and home ritual products"
+        ],
+        "campaignTerritories": [
+          "A considered daily ritual",
+          "Texture and formulation study",
+          "Quiet sensory luxury"
+        ],
+        "audience": "Design-conscious personal-care and fragrance customers",
+        "copyTone": "Measured, literary, intelligent and understated"
+      }
     },
     {
       "id": "akira",
@@ -2678,14 +2848,31 @@
       "subtitle": "Sport-performance street culture",
       "description": "Fast directional framing, athletic product silhouettes, energetic diagonal graphics and crisp material detail.",
       "visualDNA": "Fast directional framing, athletic product silhouettes, energetic diagonal graphics and crisp material detail.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Puma. Fast directional framing, athletic product silhouettes, energetic diagonal graphics and crisp material detail. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Puma, not a generic brand-inspired artwork. Positioning: Fast, expressive sport performance with street-culture crossover. Hero products: performance trainers, football and training apparel, sport-style footwear. Campaign territories: Speed changes the frame; Athlete attitude beyond the arena; Performance with street energy. Audience: Athletes and sport-style consumers. Preserve the brand's advertising identity through this visual DNA: Fast directional framing, athletic product silhouettes, energetic diagonal graphics and crisp material detail.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Energetic, bold, concise and movement-led. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "puma",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "apparel-footwear"
+      "industry": "apparel-footwear",
+      "advertisingDNA": {
+        "positioning": "Fast, expressive sport performance with street-culture crossover",
+        "heroProducts": [
+          "performance trainers",
+          "football and training apparel",
+          "sport-style footwear"
+        ],
+        "campaignTerritories": [
+          "Speed changes the frame",
+          "Athlete attitude beyond the arena",
+          "Performance with street energy"
+        ],
+        "audience": "Athletes and sport-style consumers",
+        "copyTone": "Energetic, bold, concise and movement-led"
+      }
     },
     {
       "id": "new-balance",
@@ -2694,14 +2881,31 @@
       "subtitle": "Technical running heritage",
       "description": "Layered mesh and suede textures, precise footwear profiles, understated tonal palettes and documentary sport photography.",
       "visualDNA": "Layered mesh and suede textures, precise footwear profiles, understated tonal palettes and documentary sport photography.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with New Balance. Layered mesh and suede textures, precise footwear profiles, understated tonal palettes and documentary sport photography. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for New Balance, not a generic brand-inspired artwork. Positioning: Crafted running performance with understated design credibility. Hero products: running footwear, technical running apparel, heritage lifestyle trainers. Campaign territories: Miles built over time; Craft and comfort in motion; Everyday movement, considered design. Audience: Runners and understated sport-style consumers. Preserve the brand's advertising identity through this visual DNA: Layered mesh and suede textures, precise footwear profiles, understated tonal palettes and documentary sport photography.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Authentic, calm, technically credible and human. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "new-balance",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "apparel-footwear"
+      "industry": "apparel-footwear",
+      "advertisingDNA": {
+        "positioning": "Crafted running performance with understated design credibility",
+        "heroProducts": [
+          "running footwear",
+          "technical running apparel",
+          "heritage lifestyle trainers"
+        ],
+        "campaignTerritories": [
+          "Miles built over time",
+          "Craft and comfort in motion",
+          "Everyday movement, considered design"
+        ],
+        "audience": "Runners and understated sport-style consumers",
+        "copyTone": "Authentic, calm, technically credible and human"
+      }
     },
     {
       "id": "converse",
@@ -2710,14 +2914,31 @@
       "subtitle": "Youthful canvas streetwear",
       "description": "High-top proportions, worn canvas texture, raw flash photography and informal street-level framing.",
       "visualDNA": "High-top proportions, worn canvas texture, raw flash photography and informal street-level framing.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Converse. High-top proportions, worn canvas texture, raw flash photography and informal street-level framing. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Converse, not a generic brand-inspired artwork. Positioning: Creative self-expression rooted in iconic everyday footwear culture. Hero products: canvas sneakers, high-top and low-top footwear, customisable footwear. Campaign territories: Make the everyday your own; Creative community portrait; Worn-in objects with personal history. Audience: Music, art and youth-culture communities. Preserve the brand's advertising identity through this visual DNA: High-top proportions, worn canvas texture, raw flash photography and informal street-level framing.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Expressive, informal, independent and youthful. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "converse",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "apparel-footwear"
+      "industry": "apparel-footwear",
+      "advertisingDNA": {
+        "positioning": "Creative self-expression rooted in iconic everyday footwear culture",
+        "heroProducts": [
+          "canvas sneakers",
+          "high-top and low-top footwear",
+          "customisable footwear"
+        ],
+        "campaignTerritories": [
+          "Make the everyday your own",
+          "Creative community portrait",
+          "Worn-in objects with personal history"
+        ],
+        "audience": "Music, art and youth-culture communities",
+        "copyTone": "Expressive, informal, independent and youthful"
+      }
     },
     {
       "id": "vans",
@@ -2726,14 +2947,31 @@
       "subtitle": "Skate culture editorial",
       "description": "Low-angle skate photography, tactile canvas and rubber, gritty concrete textures and direct youth-culture composition.",
       "visualDNA": "Low-angle skate photography, tactile canvas and rubber, gritty concrete textures and direct youth-culture composition.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Vans. Low-angle skate photography, tactile canvas and rubber, gritty concrete textures and direct youth-culture composition. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Vans, not a generic brand-inspired artwork. Positioning: Skateboarding culture, creative freedom and durable everyday footwear. Hero products: skate shoes, canvas footwear, skate apparel and accessories. Campaign territories: A line through the city; Skate session documentary; Creative spaces and local scenes. Audience: Skaters, artists and street-culture audiences. Preserve the brand's advertising identity through this visual DNA: Low-angle skate photography, tactile canvas and rubber, gritty concrete textures and direct youth-culture composition.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Unpolished, energetic, authentic and community-led. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "vans",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "apparel-footwear"
+      "industry": "apparel-footwear",
+      "advertisingDNA": {
+        "positioning": "Skateboarding culture, creative freedom and durable everyday footwear",
+        "heroProducts": [
+          "skate shoes",
+          "canvas footwear",
+          "skate apparel and accessories"
+        ],
+        "campaignTerritories": [
+          "A line through the city",
+          "Skate session documentary",
+          "Creative spaces and local scenes"
+        ],
+        "audience": "Skaters, artists and street-culture audiences",
+        "copyTone": "Unpolished, energetic, authentic and community-led"
+      }
     },
     {
       "id": "stussy",
@@ -2742,14 +2980,31 @@
       "subtitle": "Surf-skate streetwear",
       "description": "Relaxed coastal street styling, sun-faded colour, expressive graphic marks and candid editorial framing.",
       "visualDNA": "Relaxed coastal street styling, sun-faded colour, expressive graphic marks and candid editorial framing.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Stüssy. Relaxed coastal street styling, sun-faded colour, expressive graphic marks and candid editorial framing. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Stüssy, not a generic brand-inspired artwork. Positioning: Relaxed surf, skate and street culture with independent creative identity. Hero products: streetwear apparel, graphic tees and outerwear, seasonal accessories. Campaign territories: Coastal street uniform; Independent creative scene; Sun-faded everyday culture. Audience: Streetwear consumers and creative communities. Preserve the brand's advertising identity through this visual DNA: Relaxed coastal street styling, sun-faded colour, expressive graphic marks and candid editorial framing.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Relaxed, knowing, understated and culturally fluent. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "st-ssy",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "apparel-footwear"
+      "industry": "apparel-footwear",
+      "advertisingDNA": {
+        "positioning": "Relaxed surf, skate and street culture with independent creative identity",
+        "heroProducts": [
+          "streetwear apparel",
+          "graphic tees and outerwear",
+          "seasonal accessories"
+        ],
+        "campaignTerritories": [
+          "Coastal street uniform",
+          "Independent creative scene",
+          "Sun-faded everyday culture"
+        ],
+        "audience": "Streetwear consumers and creative communities",
+        "copyTone": "Relaxed, knowing, understated and culturally fluent"
+      }
     },
     {
       "id": "off-white",
@@ -2758,14 +3013,31 @@
       "subtitle": "Conceptual luxury streetwear",
       "description": "Industrial graphic devices, utilitarian straps, architectural product staging and high-contrast editorial typography.",
       "visualDNA": "Industrial graphic devices, utilitarian straps, architectural product staging and high-contrast editorial typography.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Off-White. Industrial graphic devices, utilitarian straps, architectural product staging and high-contrast editorial typography. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Off-White, not a generic brand-inspired artwork. Positioning: Conceptual luxury streetwear connecting fashion, industrial codes and art. Hero products: designer apparel, footwear and accessories, limited fashion collaborations. Campaign territories: Object recontextualised; Industrial detail meets luxury; Fashion as visual proposition. Audience: Fashion-forward luxury and streetwear audiences. Preserve the brand's advertising identity through this visual DNA: Industrial graphic devices, utilitarian straps, architectural product staging and high-contrast editorial typography.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Conceptual, editorial, provocative and precise. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "off-white",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "apparel-footwear"
+      "industry": "apparel-footwear",
+      "advertisingDNA": {
+        "positioning": "Conceptual luxury streetwear connecting fashion, industrial codes and art",
+        "heroProducts": [
+          "designer apparel",
+          "footwear and accessories",
+          "limited fashion collaborations"
+        ],
+        "campaignTerritories": [
+          "Object recontextualised",
+          "Industrial detail meets luxury",
+          "Fashion as visual proposition"
+        ],
+        "audience": "Fashion-forward luxury and streetwear audiences",
+        "copyTone": "Conceptual, editorial, provocative and precise"
+      }
     },
     {
       "id": "bape",
@@ -2774,14 +3046,31 @@
       "subtitle": "Graphic Japanese streetwear",
       "description": "Bold camouflage patterning, playful colour blocking, collectible product staging and dense streetwear layering.",
       "visualDNA": "Bold camouflage patterning, playful colour blocking, collectible product staging and dense streetwear layering.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with BAPE. Bold camouflage patterning, playful colour blocking, collectible product staging and dense streetwear layering. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for BAPE, not a generic brand-inspired artwork. Positioning: Collectible streetwear driven by bold graphics, pattern and playful identity. Hero products: graphic hoodies and tees, sneakers and accessories, limited collectible apparel. Campaign territories: Pattern as instant identity; Collectible drop presentation; Playful streetwear worldbuilding. Audience: Streetwear collectors and graphic-fashion audiences. Preserve the brand's advertising identity through this visual DNA: Bold camouflage patterning, playful colour blocking, collectible product staging and dense streetwear layering.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Bold, playful, graphic and collectible. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "bape",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "apparel-footwear"
+      "industry": "apparel-footwear",
+      "advertisingDNA": {
+        "positioning": "Collectible streetwear driven by bold graphics, pattern and playful identity",
+        "heroProducts": [
+          "graphic hoodies and tees",
+          "sneakers and accessories",
+          "limited collectible apparel"
+        ],
+        "campaignTerritories": [
+          "Pattern as instant identity",
+          "Collectible drop presentation",
+          "Playful streetwear worldbuilding"
+        ],
+        "audience": "Streetwear collectors and graphic-fashion audiences",
+        "copyTone": "Bold, playful, graphic and collectible"
+      }
     },
     {
       "id": "louis-vuitton",
@@ -2790,14 +3079,31 @@
       "subtitle": "Travel-led luxury craft",
       "description": "Structured luggage forms, refined leather texture, heritage travel cues and controlled luxury editorial lighting.",
       "visualDNA": "Structured luggage forms, refined leather texture, heritage travel cues and controlled luxury editorial lighting.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Louis Vuitton. Structured luggage forms, refined leather texture, heritage travel cues and controlled luxury editorial lighting. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Louis Vuitton, not a generic brand-inspired artwork. Positioning: Travel, craftsmanship and luxury objects presented as enduring design. Hero products: leather travel goods, handbags and small leather goods, fashion accessories. Campaign territories: The art of the journey; Atelier craftsmanship close-up; A travel object as heirloom. Audience: Global luxury consumers and design collectors. Preserve the brand's advertising identity through this visual DNA: Structured luggage forms, refined leather texture, heritage travel cues and controlled luxury editorial lighting.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Elegant, aspirational, crafted and quietly authoritative. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "louis-vuitton",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "luxury-fashion"
+      "industry": "luxury-fashion",
+      "advertisingDNA": {
+        "positioning": "Travel, craftsmanship and luxury objects presented as enduring design",
+        "heroProducts": [
+          "leather travel goods",
+          "handbags and small leather goods",
+          "fashion accessories"
+        ],
+        "campaignTerritories": [
+          "The art of the journey",
+          "Atelier craftsmanship close-up",
+          "A travel object as heirloom"
+        ],
+        "audience": "Global luxury consumers and design collectors",
+        "copyTone": "Elegant, aspirational, crafted and quietly authoritative"
+      }
     },
     {
       "id": "gucci",
@@ -2806,14 +3112,31 @@
       "subtitle": "Maximalist fashion eclecticism",
       "description": "Rich ornamental layering, expressive colour clashes, tactile textiles and theatrical fashion composition.",
       "visualDNA": "Rich ornamental layering, expressive colour clashes, tactile textiles and theatrical fashion composition.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Gucci. Rich ornamental layering, expressive colour clashes, tactile textiles and theatrical fashion composition. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Gucci, not a generic brand-inspired artwork. Positioning: Expressive Italian luxury combining eclectic fashion, craft and cultural imagination. Hero products: fashion collection, leather goods and accessories, footwear and eyewear. Campaign territories: A maximalist fashion portrait; Craft and eccentric detail; A vivid world of personal expression. Audience: Luxury fashion audiences and expressive style leaders. Preserve the brand's advertising identity through this visual DNA: Rich ornamental layering, expressive colour clashes, tactile textiles and theatrical fashion composition.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Theatrical, expressive, cultured and playful. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "gucci",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "luxury-fashion"
+      "industry": "luxury-fashion",
+      "advertisingDNA": {
+        "positioning": "Expressive Italian luxury combining eclectic fashion, craft and cultural imagination",
+        "heroProducts": [
+          "fashion collection",
+          "leather goods and accessories",
+          "footwear and eyewear"
+        ],
+        "campaignTerritories": [
+          "A maximalist fashion portrait",
+          "Craft and eccentric detail",
+          "A vivid world of personal expression"
+        ],
+        "audience": "Luxury fashion audiences and expressive style leaders",
+        "copyTone": "Theatrical, expressive, cultured and playful"
+      }
     },
     {
       "id": "prada",
@@ -2822,14 +3145,31 @@
       "subtitle": "Intellectual minimal fashion",
       "description": "Precise silhouettes, unexpected material contrast, restrained colour and cool editorial spatial composition.",
       "visualDNA": "Precise silhouettes, unexpected material contrast, restrained colour and cool editorial spatial composition.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Prada. Precise silhouettes, unexpected material contrast, restrained colour and cool editorial spatial composition. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Prada, not a generic brand-inspired artwork. Positioning: Intellectual luxury where material experimentation meets precise modern design. Hero products: ready-to-wear fashion, leather accessories, technical luxury pieces. Campaign territories: Unexpected material encounter; Modern uniform study; Intelligent restraint and contrast. Audience: Design-literate luxury fashion consumers. Preserve the brand's advertising identity through this visual DNA: Precise silhouettes, unexpected material contrast, restrained colour and cool editorial spatial composition.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Cool, cerebral, concise and editorial. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "prada",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "luxury-fashion"
+      "industry": "luxury-fashion",
+      "advertisingDNA": {
+        "positioning": "Intellectual luxury where material experimentation meets precise modern design",
+        "heroProducts": [
+          "ready-to-wear fashion",
+          "leather accessories",
+          "technical luxury pieces"
+        ],
+        "campaignTerritories": [
+          "Unexpected material encounter",
+          "Modern uniform study",
+          "Intelligent restraint and contrast"
+        ],
+        "audience": "Design-literate luxury fashion consumers",
+        "copyTone": "Cool, cerebral, concise and editorial"
+      }
     },
     {
       "id": "balenciaga",
@@ -2838,14 +3178,31 @@
       "subtitle": "Architectural avant-garde fashion",
       "description": "Overscaled silhouettes, severe urban framing, sculptural garment volume and stark contemporary colour.",
       "visualDNA": "Overscaled silhouettes, severe urban framing, sculptural garment volume and stark contemporary colour.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Balenciaga. Overscaled silhouettes, severe urban framing, sculptural garment volume and stark contemporary colour. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Balenciaga, not a generic brand-inspired artwork. Positioning: Avant-garde fashion defined by scale, silhouette and contemporary provocation. Hero products: architectural outerwear, statement footwear, fashion accessories. Campaign territories: Silhouette dominates the city; Scale and proportion campaign; A severe contemporary fashion image. Audience: Avant-garde fashion audiences and luxury trend leaders. Preserve the brand's advertising identity through this visual DNA: Overscaled silhouettes, severe urban framing, sculptural garment volume and stark contemporary colour.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Provocative, stark, confident and minimal. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "balenciaga",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "luxury-fashion"
+      "industry": "luxury-fashion",
+      "advertisingDNA": {
+        "positioning": "Avant-garde fashion defined by scale, silhouette and contemporary provocation",
+        "heroProducts": [
+          "architectural outerwear",
+          "statement footwear",
+          "fashion accessories"
+        ],
+        "campaignTerritories": [
+          "Silhouette dominates the city",
+          "Scale and proportion campaign",
+          "A severe contemporary fashion image"
+        ],
+        "audience": "Avant-garde fashion audiences and luxury trend leaders",
+        "copyTone": "Provocative, stark, confident and minimal"
+      }
     },
     {
       "id": "dior",
@@ -2854,14 +3211,31 @@
       "subtitle": "Couture craftsmanship editorial",
       "description": "Elegant tailoring, controlled drape, refined surface detail and soft directional light with balanced negative space.",
       "visualDNA": "Elegant tailoring, controlled drape, refined surface detail and soft directional light with balanced negative space.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Dior. Elegant tailoring, controlled drape, refined surface detail and soft directional light with balanced negative space. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Dior, not a generic brand-inspired artwork. Positioning: Couture artistry, beauty and refined French luxury storytelling. Hero products: couture and ready-to-wear, handbags and accessories, beauty and fragrance. Campaign territories: Atelier craft in motion; Couture silhouette portrait; A refined beauty ritual. Audience: Luxury fashion and beauty consumers. Preserve the brand's advertising identity through this visual DNA: Elegant tailoring, controlled drape, refined surface detail and soft directional light with balanced negative space.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Poetic, refined, graceful and aspirational. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "dior",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "luxury-fashion"
+      "industry": "luxury-fashion",
+      "advertisingDNA": {
+        "positioning": "Couture artistry, beauty and refined French luxury storytelling",
+        "heroProducts": [
+          "couture and ready-to-wear",
+          "handbags and accessories",
+          "beauty and fragrance"
+        ],
+        "campaignTerritories": [
+          "Atelier craft in motion",
+          "Couture silhouette portrait",
+          "A refined beauty ritual"
+        ],
+        "audience": "Luxury fashion and beauty consumers",
+        "copyTone": "Poetic, refined, graceful and aspirational"
+      }
     },
     {
       "id": "chanel",
@@ -2870,14 +3244,31 @@
       "subtitle": "Timeless luxury fashion",
       "description": "Tweed and quilted material cues, restrained monochrome palette, refined styling and composed editorial portraiture.",
       "visualDNA": "Tweed and quilted material cues, restrained monochrome palette, refined styling and composed editorial portraiture.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Chanel. Tweed and quilted material cues, restrained monochrome palette, refined styling and composed editorial portraiture. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Chanel, not a generic brand-inspired artwork. Positioning: Timeless French luxury expressed through couture, fragrance and house codes. Hero products: tweed and ready-to-wear, handbags and accessories, fragrance and beauty. Campaign territories: A timeless fashion portrait; Material and atelier detail; An intimate fragrance campaign. Audience: Luxury fashion, fragrance and beauty audiences. Preserve the brand's advertising identity through this visual DNA: Tweed and quilted material cues, restrained monochrome palette, refined styling and composed editorial portraiture.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Elegant, assured, iconic and restrained. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "chanel",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "luxury-fashion"
+      "industry": "luxury-fashion",
+      "advertisingDNA": {
+        "positioning": "Timeless French luxury expressed through couture, fragrance and house codes",
+        "heroProducts": [
+          "tweed and ready-to-wear",
+          "handbags and accessories",
+          "fragrance and beauty"
+        ],
+        "campaignTerritories": [
+          "A timeless fashion portrait",
+          "Material and atelier detail",
+          "An intimate fragrance campaign"
+        ],
+        "audience": "Luxury fashion, fragrance and beauty audiences",
+        "copyTone": "Elegant, assured, iconic and restrained"
+      }
     },
     {
       "id": "hermes",
@@ -2886,14 +3277,31 @@
       "subtitle": "Artisanal leather luxury",
       "description": "Close material studies, hand-finished leather, warm natural tones and quiet precision in object composition.",
       "visualDNA": "Close material studies, hand-finished leather, warm natural tones and quiet precision in object composition.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Hermès. Close material studies, hand-finished leather, warm natural tones and quiet precision in object composition. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Hermès, not a generic brand-inspired artwork. Positioning: Exceptional artisanal craft and material excellence in everyday luxury objects. Hero products: leather goods and silk accessories, equestrian-inspired products, crafted lifestyle objects. Campaign territories: The hand of the maker; Leather as a tactile landscape; Colour and craft in quiet luxury. Audience: Craft-conscious luxury buyers and collectors. Preserve the brand's advertising identity through this visual DNA: Close material studies, hand-finished leather, warm natural tones and quiet precision in object composition.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Artisanal, tactile, precise and quietly confident. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "herm-s",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "luxury-fashion"
+      "industry": "luxury-fashion",
+      "advertisingDNA": {
+        "positioning": "Exceptional artisanal craft and material excellence in everyday luxury objects",
+        "heroProducts": [
+          "leather goods and silk accessories",
+          "equestrian-inspired products",
+          "crafted lifestyle objects"
+        ],
+        "campaignTerritories": [
+          "The hand of the maker",
+          "Leather as a tactile landscape",
+          "Colour and craft in quiet luxury"
+        ],
+        "audience": "Craft-conscious luxury buyers and collectors",
+        "copyTone": "Artisanal, tactile, precise and quietly confident"
+      }
     },
     {
       "id": "rolex",
@@ -2902,14 +3310,31 @@
       "subtitle": "Precision horology",
       "description": "Macro watchmaking detail, polished metal transitions, controlled reflections and authoritative understated luxury staging.",
       "visualDNA": "Macro watchmaking detail, polished metal transitions, controlled reflections and authoritative understated luxury staging.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Rolex. Macro watchmaking detail, polished metal transitions, controlled reflections and authoritative understated luxury staging. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Rolex, not a generic brand-inspired artwork. Positioning: Precision watchmaking associated with achievement, endurance and lasting value. Hero products: precision wristwatches, watchmaking details, heritage and professional watch collections. Campaign territories: Precision over time; An achievement worth marking; Craft, endurance and legacy. Audience: Watch collectors and achievement-oriented premium buyers. Preserve the brand's advertising identity through this visual DNA: Macro watchmaking detail, polished metal transitions, controlled reflections and authoritative understated luxury staging.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Authoritative, timeless, composed and exact. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "rolex",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "watches-accessories"
+      "industry": "watches-accessories",
+      "advertisingDNA": {
+        "positioning": "Precision watchmaking associated with achievement, endurance and lasting value",
+        "heroProducts": [
+          "precision wristwatches",
+          "watchmaking details",
+          "heritage and professional watch collections"
+        ],
+        "campaignTerritories": [
+          "Precision over time",
+          "An achievement worth marking",
+          "Craft, endurance and legacy"
+        ],
+        "audience": "Watch collectors and achievement-oriented premium buyers",
+        "copyTone": "Authoritative, timeless, composed and exact"
+      }
     },
     {
       "id": "casio",
@@ -2918,14 +3343,31 @@
       "subtitle": "Functional digital product design",
       "description": "Clear utilitarian geometry, legible digital interfaces, durable resin and metal surfaces and direct technical framing.",
       "visualDNA": "Clear utilitarian geometry, legible digital interfaces, durable resin and metal surfaces and direct technical framing.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Casio. Clear utilitarian geometry, legible digital interfaces, durable resin and metal surfaces and direct technical framing. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Casio, not a generic brand-inspired artwork. Positioning: Reliable functional timekeeping and accessible technical design. Hero products: digital watches, G-Shock durable watches, calculator and electronic products. Campaign territories: Utility built for everyday life; Durability under real conditions; Digital design with purpose. Audience: Practical users, enthusiasts and design-conscious value buyers. Preserve the brand's advertising identity through this visual DNA: Clear utilitarian geometry, legible digital interfaces, durable resin and metal surfaces and direct technical framing.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Clear, direct, functional and confident. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "casio",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "watches-accessories"
+      "industry": "watches-accessories",
+      "advertisingDNA": {
+        "positioning": "Reliable functional timekeeping and accessible technical design",
+        "heroProducts": [
+          "digital watches",
+          "G-Shock durable watches",
+          "calculator and electronic products"
+        ],
+        "campaignTerritories": [
+          "Utility built for everyday life",
+          "Durability under real conditions",
+          "Digital design with purpose"
+        ],
+        "audience": "Practical users, enthusiasts and design-conscious value buyers",
+        "copyTone": "Clear, direct, functional and confident"
+      }
     },
     {
       "id": "swatch",
@@ -2934,14 +3376,31 @@
       "subtitle": "Playful colour-led horology",
       "description": "Bright graphic colour, transparent material cues, expressive watch silhouettes and accessible pop-product staging.",
       "visualDNA": "Bright graphic colour, transparent material cues, expressive watch silhouettes and accessible pop-product staging.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Swatch. Bright graphic colour, transparent material cues, expressive watch silhouettes and accessible pop-product staging. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Swatch, not a generic brand-inspired artwork. Positioning: Accessible Swiss watch design with colour, art and playful self-expression. Hero products: colourful wristwatches, artist collaborations, seasonal watch collections. Campaign territories: Colour becomes an accessory; Art on the wrist; Playful everyday self-expression. Audience: Design-aware, youthful and expressive consumers. Preserve the brand's advertising identity through this visual DNA: Bright graphic colour, transparent material cues, expressive watch silhouettes and accessible pop-product staging.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Bright, playful, creative and approachable. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "swatch",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "watches-accessories"
+      "industry": "watches-accessories",
+      "advertisingDNA": {
+        "positioning": "Accessible Swiss watch design with colour, art and playful self-expression",
+        "heroProducts": [
+          "colourful wristwatches",
+          "artist collaborations",
+          "seasonal watch collections"
+        ],
+        "campaignTerritories": [
+          "Colour becomes an accessory",
+          "Art on the wrist",
+          "Playful everyday self-expression"
+        ],
+        "audience": "Design-aware, youthful and expressive consumers",
+        "copyTone": "Bright, playful, creative and approachable"
+      }
     },
     {
       "id": "sony",
@@ -2950,14 +3409,31 @@
       "subtitle": "Precision consumer technology",
       "description": "Minimal device geometry, cinematic low-key lighting, precise material transitions and restrained interface details.",
       "visualDNA": "Minimal device geometry, cinematic low-key lighting, precise material transitions and restrained interface details.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Sony. Minimal device geometry, cinematic low-key lighting, precise material transitions and restrained interface details. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Sony, not a generic brand-inspired artwork. Positioning: Precision entertainment and imaging technology shaped around experience. Hero products: cameras and lenses, headphones and audio, television and entertainment devices. Campaign territories: Capture the moment with clarity; Sound as an immersive environment; Technology that disappears into experience. Audience: Creators, entertainment enthusiasts and premium tech users. Preserve the brand's advertising identity through this visual DNA: Minimal device geometry, cinematic low-key lighting, precise material transitions and restrained interface details.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Precise, immersive, confident and human. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "sony",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "consumer-technology"
+      "industry": "consumer-technology",
+      "advertisingDNA": {
+        "positioning": "Precision entertainment and imaging technology shaped around experience",
+        "heroProducts": [
+          "cameras and lenses",
+          "headphones and audio",
+          "television and entertainment devices"
+        ],
+        "campaignTerritories": [
+          "Capture the moment with clarity",
+          "Sound as an immersive environment",
+          "Technology that disappears into experience"
+        ],
+        "audience": "Creators, entertainment enthusiasts and premium tech users",
+        "copyTone": "Precise, immersive, confident and human"
+      }
     },
     {
       "id": "samsung",
@@ -2966,14 +3442,31 @@
       "subtitle": "Contemporary connected technology",
       "description": "Sculpted device surfaces, crisp glass reflections, vivid display colour and clean future-facing product staging.",
       "visualDNA": "Sculpted device surfaces, crisp glass reflections, vivid display colour and clean future-facing product staging.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Samsung. Sculpted device surfaces, crisp glass reflections, vivid display colour and clean future-facing product staging. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Samsung, not a generic brand-inspired artwork. Positioning: Connected technology combining display innovation, design and daily utility. Hero products: Galaxy smartphones, televisions and displays, connected home devices. Campaign territories: A screen opens a new possibility; Connected everyday ecosystem; Display innovation as spectacle. Audience: Connected households, creators and technology adopters. Preserve the brand's advertising identity through this visual DNA: Sculpted device surfaces, crisp glass reflections, vivid display colour and clean future-facing product staging.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Modern, vivid, benefit-led and forward-looking. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "samsung",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "consumer-technology"
+      "industry": "consumer-technology",
+      "advertisingDNA": {
+        "positioning": "Connected technology combining display innovation, design and daily utility",
+        "heroProducts": [
+          "Galaxy smartphones",
+          "televisions and displays",
+          "connected home devices"
+        ],
+        "campaignTerritories": [
+          "A screen opens a new possibility",
+          "Connected everyday ecosystem",
+          "Display innovation as spectacle"
+        ],
+        "audience": "Connected households, creators and technology adopters",
+        "copyTone": "Modern, vivid, benefit-led and forward-looking"
+      }
     },
     {
       "id": "microsoft",
@@ -2982,14 +3475,31 @@
       "subtitle": "Productivity and technology clarity",
       "description": "Modular geometric composition, clean interface hierarchy, balanced colour accents and functional product storytelling.",
       "visualDNA": "Modular geometric composition, clean interface hierarchy, balanced colour accents and functional product storytelling.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Microsoft. Modular geometric composition, clean interface hierarchy, balanced colour accents and functional product storytelling. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Microsoft, not a generic brand-inspired artwork. Positioning: Productivity and computing tools that help people create and work together. Hero products: Surface devices, Microsoft 365 productivity tools, Xbox and connected services. Campaign territories: Ideas move from thought to work; A more fluid creative workflow; Teams connected through technology. Audience: Professionals, students, creators and organisations. Preserve the brand's advertising identity through this visual DNA: Modular geometric composition, clean interface hierarchy, balanced colour accents and functional product storytelling.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Clear, capable, optimistic and utility-led. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "microsoft",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "consumer-technology"
+      "industry": "consumer-technology",
+      "advertisingDNA": {
+        "positioning": "Productivity and computing tools that help people create and work together",
+        "heroProducts": [
+          "Surface devices",
+          "Microsoft 365 productivity tools",
+          "Xbox and connected services"
+        ],
+        "campaignTerritories": [
+          "Ideas move from thought to work",
+          "A more fluid creative workflow",
+          "Teams connected through technology"
+        ],
+        "audience": "Professionals, students, creators and organisations",
+        "copyTone": "Clear, capable, optimistic and utility-led"
+      }
     },
     {
       "id": "nothing",
@@ -2998,14 +3508,31 @@
       "subtitle": "Transparent industrial minimalism",
       "description": "Exposed component-inspired geometry, monochrome surfaces, precise light glyphs and restrained technical product photography.",
       "visualDNA": "Exposed component-inspired geometry, monochrome surfaces, precise light glyphs and restrained technical product photography.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Nothing. Exposed component-inspired geometry, monochrome surfaces, precise light glyphs and restrained technical product photography. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Nothing, not a generic brand-inspired artwork. Positioning: Distinctive consumer technology with transparent design and purposeful simplicity. Hero products: smartphones, wireless audio products, transparent design accessories. Campaign territories: Technology made visually honest; A new perspective on everyday devices; Distinctive design without noise. Audience: Design-conscious technology adopters and early adopters. Preserve the brand's advertising identity through this visual DNA: Exposed component-inspired geometry, monochrome surfaces, precise light glyphs and restrained technical product photography.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Minimal, direct, unconventional and design-led. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "nothing",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "consumer-technology"
+      "industry": "consumer-technology",
+      "advertisingDNA": {
+        "positioning": "Distinctive consumer technology with transparent design and purposeful simplicity",
+        "heroProducts": [
+          "smartphones",
+          "wireless audio products",
+          "transparent design accessories"
+        ],
+        "campaignTerritories": [
+          "Technology made visually honest",
+          "A new perspective on everyday devices",
+          "Distinctive design without noise"
+        ],
+        "audience": "Design-conscious technology adopters and early adopters",
+        "copyTone": "Minimal, direct, unconventional and design-led"
+      }
     },
     {
       "id": "teenage-engineering",
@@ -3014,14 +3541,31 @@
       "subtitle": "Playful experimental hardware",
       "description": "Compact modular devices, vivid interface accents, tactile controls and eccentric industrial-design compositions.",
       "visualDNA": "Compact modular devices, vivid interface accents, tactile controls and eccentric industrial-design compositions.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Teenage Engineering. Compact modular devices, vivid interface accents, tactile controls and eccentric industrial-design compositions. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Teenage Engineering, not a generic brand-inspired artwork. Positioning: Experimental audio hardware combining playful industrial design and creative utility. Hero products: portable synthesizers, music production hardware, modular audio devices. Campaign territories: Make sound tangible; A playful instrument in the studio; Industrial design for creative exploration. Audience: Musicians, producers, designers and hardware enthusiasts. Preserve the brand's advertising identity through this visual DNA: Compact modular devices, vivid interface accents, tactile controls and eccentric industrial-design compositions.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Witty, inventive, compact and creatively curious. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "teenage-engineering",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "consumer-technology"
+      "industry": "consumer-technology",
+      "advertisingDNA": {
+        "positioning": "Experimental audio hardware combining playful industrial design and creative utility",
+        "heroProducts": [
+          "portable synthesizers",
+          "music production hardware",
+          "modular audio devices"
+        ],
+        "campaignTerritories": [
+          "Make sound tangible",
+          "A playful instrument in the studio",
+          "Industrial design for creative exploration"
+        ],
+        "audience": "Musicians, producers, designers and hardware enthusiasts",
+        "copyTone": "Witty, inventive, compact and creatively curious"
+      }
     },
     {
       "id": "playstation",
@@ -3030,14 +3574,31 @@
       "subtitle": "Cinematic gaming culture",
       "description": "Sculptural console forms, dramatic blue-violet light, immersive screen glow and confident entertainment staging.",
       "visualDNA": "Sculptural console forms, dramatic blue-violet light, immersive screen glow and confident entertainment staging.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with PlayStation. Sculptural console forms, dramatic blue-violet light, immersive screen glow and confident entertainment staging. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for PlayStation, not a generic brand-inspired artwork. Positioning: Immersive entertainment hardware and experiences presented with cinematic scale. Hero products: PlayStation console hardware, controllers and accessories, exclusive gaming experiences. Campaign territories: Enter another world; The console as a portal; Shared intensity of play. Audience: Console gamers and entertainment enthusiasts. Preserve the brand's advertising identity through this visual DNA: Sculptural console forms, dramatic blue-violet light, immersive screen glow and confident entertainment staging.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Cinematic, immersive, dramatic and confident. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "playstation",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "gaming-entertainment"
+      "industry": "gaming-entertainment",
+      "advertisingDNA": {
+        "positioning": "Immersive entertainment hardware and experiences presented with cinematic scale",
+        "heroProducts": [
+          "PlayStation console hardware",
+          "controllers and accessories",
+          "exclusive gaming experiences"
+        ],
+        "campaignTerritories": [
+          "Enter another world",
+          "The console as a portal",
+          "Shared intensity of play"
+        ],
+        "audience": "Console gamers and entertainment enthusiasts",
+        "copyTone": "Cinematic, immersive, dramatic and confident"
+      }
     },
     {
       "id": "nintendo",
@@ -3046,14 +3607,31 @@
       "subtitle": "Playful accessible game design",
       "description": "Friendly rounded product geometry, vivid primary accents, clear interaction cues and optimistic family-oriented composition.",
       "visualDNA": "Friendly rounded product geometry, vivid primary accents, clear interaction cues and optimistic family-oriented composition.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Nintendo. Friendly rounded product geometry, vivid primary accents, clear interaction cues and optimistic family-oriented composition. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Nintendo, not a generic brand-inspired artwork. Positioning: Accessible play, imagination and social gaming for a broad audience. Hero products: Nintendo Switch hardware, family and multiplayer games, game accessories. Campaign territories: Play travels with you; Shared play across generations; Simple interaction, memorable moments. Audience: Families, casual players and lifelong gaming fans. Preserve the brand's advertising identity through this visual DNA: Friendly rounded product geometry, vivid primary accents, clear interaction cues and optimistic family-oriented composition.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Warm, playful, welcoming and imaginative. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "nintendo",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "gaming-entertainment"
+      "industry": "gaming-entertainment",
+      "advertisingDNA": {
+        "positioning": "Accessible play, imagination and social gaming for a broad audience",
+        "heroProducts": [
+          "Nintendo Switch hardware",
+          "family and multiplayer games",
+          "game accessories"
+        ],
+        "campaignTerritories": [
+          "Play travels with you",
+          "Shared play across generations",
+          "Simple interaction, memorable moments"
+        ],
+        "audience": "Families, casual players and lifelong gaming fans",
+        "copyTone": "Warm, playful, welcoming and imaginative"
+      }
     },
     {
       "id": "xbox",
@@ -3062,14 +3640,31 @@
       "subtitle": "Performance gaming technology",
       "description": "Monolithic hardware geometry, dark green accents, precise ventilation patterns and high-contrast technical lighting.",
       "visualDNA": "Monolithic hardware geometry, dark green accents, precise ventilation patterns and high-contrast technical lighting.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Xbox. Monolithic hardware geometry, dark green accents, precise ventilation patterns and high-contrast technical lighting. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Xbox, not a generic brand-inspired artwork. Positioning: High-performance gaming hardware and connected play experiences. Hero products: Xbox consoles, Game Pass service, controllers and gaming accessories. Campaign territories: Power for the next session; A connected world of play; Performance and community. Audience: Dedicated gamers and connected entertainment households. Preserve the brand's advertising identity through this visual DNA: Monolithic hardware geometry, dark green accents, precise ventilation patterns and high-contrast technical lighting.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Bold, technical, energetic and community-minded. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "xbox",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "gaming-entertainment"
+      "industry": "gaming-entertainment",
+      "advertisingDNA": {
+        "positioning": "High-performance gaming hardware and connected play experiences",
+        "heroProducts": [
+          "Xbox consoles",
+          "Game Pass service",
+          "controllers and gaming accessories"
+        ],
+        "campaignTerritories": [
+          "Power for the next session",
+          "A connected world of play",
+          "Performance and community"
+        ],
+        "audience": "Dedicated gamers and connected entertainment households",
+        "copyTone": "Bold, technical, energetic and community-minded"
+      }
     },
     {
       "id": "red-bull",
@@ -3078,14 +3673,31 @@
       "subtitle": "Extreme-sport energy campaign",
       "description": "High-speed athlete framing, airborne movement, expansive environments and concentrated energetic colour.",
       "visualDNA": "High-speed athlete framing, airborne movement, expansive environments and concentrated energetic colour.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Red Bull. High-speed athlete framing, airborne movement, expansive environments and concentrated energetic colour. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Red Bull, not a generic brand-inspired artwork. Positioning: Energy and performance culture expressed through extraordinary human achievement. Hero products: energy drink, extreme-sport athlete stories, live events and performance culture. Campaign territories: Human achievement at the edge; A moment suspended in mid-air; Energy behind an extraordinary feat. Audience: Action-sport audiences and high-energy lifestyle consumers. Preserve the brand's advertising identity through this visual DNA: High-speed athlete framing, airborne movement, expansive environments and concentrated energetic colour.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Fearless, kinetic, concise and event-driven. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "red-bull",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "energy-drinks"
+      "industry": "energy-drinks",
+      "advertisingDNA": {
+        "positioning": "Energy and performance culture expressed through extraordinary human achievement",
+        "heroProducts": [
+          "energy drink",
+          "extreme-sport athlete stories",
+          "live events and performance culture"
+        ],
+        "campaignTerritories": [
+          "Human achievement at the edge",
+          "A moment suspended in mid-air",
+          "Energy behind an extraordinary feat"
+        ],
+        "audience": "Action-sport audiences and high-energy lifestyle consumers",
+        "copyTone": "Fearless, kinetic, concise and event-driven"
+      }
     },
     {
       "id": "pepsi",
@@ -3094,14 +3706,31 @@
       "subtitle": "Pop-culture beverage campaign",
       "description": "Bold blue-red contrast, glossy liquid motion, youthful styling and high-energy commercial composition.",
       "visualDNA": "Bold blue-red contrast, glossy liquid motion, youthful styling and high-energy commercial composition.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Pepsi. Bold blue-red contrast, glossy liquid motion, youthful styling and high-energy commercial composition. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Pepsi, not a generic brand-inspired artwork. Positioning: Contemporary refreshment with bold pop-culture energy and youthful confidence. Hero products: cola beverage, zero-sugar beverage, seasonal beverage packaging. Campaign territories: Refreshment meets pop culture; A bold flavour moment; Music, movement and shared energy. Audience: Youthful beverage consumers and pop-culture audiences. Preserve the brand's advertising identity through this visual DNA: Bold blue-red contrast, glossy liquid motion, youthful styling and high-energy commercial composition.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Playful, punchy, confident and contemporary. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "pepsi",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "food-beverage"
+      "industry": "food-beverage",
+      "advertisingDNA": {
+        "positioning": "Contemporary refreshment with bold pop-culture energy and youthful confidence",
+        "heroProducts": [
+          "cola beverage",
+          "zero-sugar beverage",
+          "seasonal beverage packaging"
+        ],
+        "campaignTerritories": [
+          "Refreshment meets pop culture",
+          "A bold flavour moment",
+          "Music, movement and shared energy"
+        ],
+        "audience": "Youthful beverage consumers and pop-culture audiences",
+        "copyTone": "Playful, punchy, confident and contemporary"
+      }
     },
     {
       "id": "mcdonald-s",
@@ -3110,14 +3739,31 @@
       "subtitle": "Fast casual food campaign",
       "description": "Clear appetising product framing, warm colour accents, bright accessible lighting and simple graphic hierarchy.",
       "visualDNA": "Clear appetising product framing, warm colour accents, bright accessible lighting and simple graphic hierarchy.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with McDonald's. Clear appetising product framing, warm colour accents, bright accessible lighting and simple graphic hierarchy. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for McDonald's, not a generic brand-inspired artwork. Positioning: Accessible food moments built around appetite, familiarity and everyday convenience. Hero products: signature burgers, fries and sides, breakfast and seasonal menu items. Campaign territories: A craveable product close-up; A familiar everyday food ritual; A quick moment made satisfying. Audience: Everyday diners, families and convenience-led customers. Preserve the brand's advertising identity through this visual DNA: Clear appetising product framing, warm colour accents, bright accessible lighting and simple graphic hierarchy.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Friendly, appetising, simple and immediate. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "mcdonald-s",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "food-beverage"
+      "industry": "food-beverage",
+      "advertisingDNA": {
+        "positioning": "Accessible food moments built around appetite, familiarity and everyday convenience",
+        "heroProducts": [
+          "signature burgers",
+          "fries and sides",
+          "breakfast and seasonal menu items"
+        ],
+        "campaignTerritories": [
+          "A craveable product close-up",
+          "A familiar everyday food ritual",
+          "A quick moment made satisfying"
+        ],
+        "audience": "Everyday diners, families and convenience-led customers",
+        "copyTone": "Friendly, appetising, simple and immediate"
+      }
     },
     {
       "id": "starbucks",
@@ -3126,14 +3772,31 @@
       "subtitle": "Coffeehouse lifestyle identity",
       "description": "Warm natural materials, calm social interiors, tactile packaging and relaxed documentary lifestyle framing.",
       "visualDNA": "Warm natural materials, calm social interiors, tactile packaging and relaxed documentary lifestyle framing.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Starbucks. Warm natural materials, calm social interiors, tactile packaging and relaxed documentary lifestyle framing. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Starbucks, not a generic brand-inspired artwork. Positioning: Coffeehouse ritual and personal pause presented through warm lifestyle storytelling. Hero products: coffee and espresso drinks, seasonal beverages, coffeehouse food and merchandise. Campaign territories: A personal pause in the day; The craft of a favourite drink; A familiar place to reconnect. Audience: Coffeehouse regulars and lifestyle-led beverage customers. Preserve the brand's advertising identity through this visual DNA: Warm natural materials, calm social interiors, tactile packaging and relaxed documentary lifestyle framing.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Warm, personal, inviting and calm. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "starbucks",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "food-beverage"
+      "industry": "food-beverage",
+      "advertisingDNA": {
+        "positioning": "Coffeehouse ritual and personal pause presented through warm lifestyle storytelling",
+        "heroProducts": [
+          "coffee and espresso drinks",
+          "seasonal beverages",
+          "coffeehouse food and merchandise"
+        ],
+        "campaignTerritories": [
+          "A personal pause in the day",
+          "The craft of a favourite drink",
+          "A familiar place to reconnect"
+        ],
+        "audience": "Coffeehouse regulars and lifestyle-led beverage customers",
+        "copyTone": "Warm, personal, inviting and calm"
+      }
     },
     {
       "id": "ferrari",
@@ -3142,14 +3805,31 @@
       "subtitle": "Italian performance automotive",
       "description": "Sculpted bodywork, racing heritage cues, dramatic red accents and precise studio reflections.",
       "visualDNA": "Sculpted bodywork, racing heritage cues, dramatic red accents and precise studio reflections.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Ferrari. Sculpted bodywork, racing heritage cues, dramatic red accents and precise studio reflections. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Ferrari, not a generic brand-inspired artwork. Positioning: Italian motorsport heritage and sculptural performance engineering. Hero products: performance sports cars, racing heritage and motorsport, bespoke automotive craftsmanship. Campaign territories: The machine in motion; Racing heritage translated to road; Sculpture shaped by speed. Audience: Performance-car enthusiasts and premium automotive buyers. Preserve the brand's advertising identity through this visual DNA: Sculpted bodywork, racing heritage cues, dramatic red accents and precise studio reflections.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Passionate, exacting, dramatic and performance-led. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "ferrari",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "automotive-mobility"
+      "industry": "automotive-mobility",
+      "advertisingDNA": {
+        "positioning": "Italian motorsport heritage and sculptural performance engineering",
+        "heroProducts": [
+          "performance sports cars",
+          "racing heritage and motorsport",
+          "bespoke automotive craftsmanship"
+        ],
+        "campaignTerritories": [
+          "The machine in motion",
+          "Racing heritage translated to road",
+          "Sculpture shaped by speed"
+        ],
+        "audience": "Performance-car enthusiasts and premium automotive buyers",
+        "copyTone": "Passionate, exacting, dramatic and performance-led"
+      }
     },
     {
       "id": "lamborghini",
@@ -3158,14 +3838,31 @@
       "subtitle": "Aggressive supercar design",
       "description": "Angular vehicle geometry, low camera perspective, sharp light cuts and dramatic high-contrast staging.",
       "visualDNA": "Angular vehicle geometry, low camera perspective, sharp light cuts and dramatic high-contrast staging.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Lamborghini. Angular vehicle geometry, low camera perspective, sharp light cuts and dramatic high-contrast staging. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Lamborghini, not a generic brand-inspired artwork. Positioning: Extreme automotive design with theatrical geometry and uncompromising presence. Hero products: supercars, automotive design details, performance driving experiences. Campaign territories: A silhouette that commands space; Extreme design under hard light; Power expressed through geometry. Audience: Supercar enthusiasts and high-end performance buyers. Preserve the brand's advertising identity through this visual DNA: Angular vehicle geometry, low camera perspective, sharp light cuts and dramatic high-contrast staging.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Dramatic, assertive, uncompromising and visceral. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "lamborghini",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "automotive-mobility"
+      "industry": "automotive-mobility",
+      "advertisingDNA": {
+        "positioning": "Extreme automotive design with theatrical geometry and uncompromising presence",
+        "heroProducts": [
+          "supercars",
+          "automotive design details",
+          "performance driving experiences"
+        ],
+        "campaignTerritories": [
+          "A silhouette that commands space",
+          "Extreme design under hard light",
+          "Power expressed through geometry"
+        ],
+        "audience": "Supercar enthusiasts and high-end performance buyers",
+        "copyTone": "Dramatic, assertive, uncompromising and visceral"
+      }
     },
     {
       "id": "mercedes-benz",
@@ -3174,14 +3871,31 @@
       "subtitle": "Precision luxury automotive",
       "description": "Elegant vehicle proportions, refined metallic surfaces, architectural settings and controlled premium lighting.",
       "visualDNA": "Elegant vehicle proportions, refined metallic surfaces, architectural settings and controlled premium lighting.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Mercedes-Benz. Elegant vehicle proportions, refined metallic surfaces, architectural settings and controlled premium lighting. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Mercedes-Benz, not a generic brand-inspired artwork. Positioning: Progressive luxury mobility combining comfort, engineering and refined design. Hero products: luxury vehicles, electric mobility range, interior design and comfort features. Campaign territories: Arrival as an experience; Luxury through considered detail; A refined journey forward. Audience: Premium mobility buyers and design-conscious drivers. Preserve the brand's advertising identity through this visual DNA: Elegant vehicle proportions, refined metallic surfaces, architectural settings and controlled premium lighting.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Composed, sophisticated, reassuring and aspirational. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "mercedes-benz",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "automotive-mobility"
+      "industry": "automotive-mobility",
+      "advertisingDNA": {
+        "positioning": "Progressive luxury mobility combining comfort, engineering and refined design",
+        "heroProducts": [
+          "luxury vehicles",
+          "electric mobility range",
+          "interior design and comfort features"
+        ],
+        "campaignTerritories": [
+          "Arrival as an experience",
+          "Luxury through considered detail",
+          "A refined journey forward"
+        ],
+        "audience": "Premium mobility buyers and design-conscious drivers",
+        "copyTone": "Composed, sophisticated, reassuring and aspirational"
+      }
     },
     {
       "id": "bmw",
@@ -3190,14 +3904,31 @@
       "subtitle": "Driver-focused automotive engineering",
       "description": "Dynamic three-quarter vehicle framing, sculpted mechanical detail and confident cool-toned performance photography.",
       "visualDNA": "Dynamic three-quarter vehicle framing, sculpted mechanical detail and confident cool-toned performance photography.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with BMW. Dynamic three-quarter vehicle framing, sculpted mechanical detail and confident cool-toned performance photography. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for BMW, not a generic brand-inspired artwork. Positioning: Driver-focused engineering and dynamic premium mobility. Hero products: performance vehicles, electric BMW models, driver cockpit and engineering details. Campaign territories: The driver's point of view; Dynamic form in motion; Engineering made tangible. Audience: Driving enthusiasts and premium automotive buyers. Preserve the brand's advertising identity through this visual DNA: Dynamic three-quarter vehicle framing, sculpted mechanical detail and confident cool-toned performance photography.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Confident, technical, dynamic and precise. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "bmw",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "automotive-mobility"
+      "industry": "automotive-mobility",
+      "advertisingDNA": {
+        "positioning": "Driver-focused engineering and dynamic premium mobility",
+        "heroProducts": [
+          "performance vehicles",
+          "electric BMW models",
+          "driver cockpit and engineering details"
+        ],
+        "campaignTerritories": [
+          "The driver's point of view",
+          "Dynamic form in motion",
+          "Engineering made tangible"
+        ],
+        "audience": "Driving enthusiasts and premium automotive buyers",
+        "copyTone": "Confident, technical, dynamic and precise"
+      }
     },
     {
       "id": "audi",
@@ -3206,14 +3937,31 @@
       "subtitle": "Technical progressive automotive",
       "description": "Crisp lighting signatures, restrained geometry, engineered surfaces and minimal architectural product environments.",
       "visualDNA": "Crisp lighting signatures, restrained geometry, engineered surfaces and minimal architectural product environments.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Audi. Crisp lighting signatures, restrained geometry, engineered surfaces and minimal architectural product environments. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Audi, not a generic brand-inspired artwork. Positioning: Progressive automotive technology expressed through clean design and precision. Hero products: premium vehicles, lighting and driver technology, electric mobility range. Campaign territories: Light as a design signature; Precision in every surface; Technology with a clear purpose. Audience: Technology-minded premium drivers. Preserve the brand's advertising identity through this visual DNA: Crisp lighting signatures, restrained geometry, engineered surfaces and minimal architectural product environments.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Minimal, technical, assured and modern. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "audi",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "automotive-mobility"
+      "industry": "automotive-mobility",
+      "advertisingDNA": {
+        "positioning": "Progressive automotive technology expressed through clean design and precision",
+        "heroProducts": [
+          "premium vehicles",
+          "lighting and driver technology",
+          "electric mobility range"
+        ],
+        "campaignTerritories": [
+          "Light as a design signature",
+          "Precision in every surface",
+          "Technology with a clear purpose"
+        ],
+        "audience": "Technology-minded premium drivers",
+        "copyTone": "Minimal, technical, assured and modern"
+      }
     },
     {
       "id": "tesla",
@@ -3222,14 +3970,31 @@
       "subtitle": "Minimal electric mobility",
       "description": "Clean vehicle surfacing, uncluttered modern environments, restrained reflections and technology-led simplicity.",
       "visualDNA": "Clean vehicle surfacing, uncluttered modern environments, restrained reflections and technology-led simplicity.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Tesla. Clean vehicle surfacing, uncluttered modern environments, restrained reflections and technology-led simplicity. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Tesla, not a generic brand-inspired artwork. Positioning: Electric mobility and software-led vehicle design presented with modern simplicity. Hero products: electric vehicles, charging and energy ecosystem, vehicle interface and technology. Campaign territories: Electric mobility in everyday life; A clean view of the future; Technology integrated into the journey. Audience: EV adopters and technology-oriented drivers. Preserve the brand's advertising identity through this visual DNA: Clean vehicle surfacing, uncluttered modern environments, restrained reflections and technology-led simplicity.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Direct, modern, optimistic and uncluttered. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "tesla",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "automotive-mobility"
+      "industry": "automotive-mobility",
+      "advertisingDNA": {
+        "positioning": "Electric mobility and software-led vehicle design presented with modern simplicity",
+        "heroProducts": [
+          "electric vehicles",
+          "charging and energy ecosystem",
+          "vehicle interface and technology"
+        ],
+        "campaignTerritories": [
+          "Electric mobility in everyday life",
+          "A clean view of the future",
+          "Technology integrated into the journey"
+        ],
+        "audience": "EV adopters and technology-oriented drivers",
+        "copyTone": "Direct, modern, optimistic and uncluttered"
+      }
     },
     {
       "id": "toyota",
@@ -3238,14 +4003,31 @@
       "subtitle": "Reliable engineered mobility",
       "description": "Functional vehicle proportions, natural lifestyle environments, honest material detail and balanced commercial clarity.",
       "visualDNA": "Functional vehicle proportions, natural lifestyle environments, honest material detail and balanced commercial clarity.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Toyota. Functional vehicle proportions, natural lifestyle environments, honest material detail and balanced commercial clarity. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Toyota, not a generic brand-inspired artwork. Positioning: Dependable engineering and practical mobility designed for real-world journeys. Hero products: hybrid and electric vehicles, family and utility vehicles, vehicle safety and engineering. Campaign territories: Ready for the everyday journey; Reliability through real use; Practical mobility for changing lives. Audience: Families, commuters and practical vehicle buyers. Preserve the brand's advertising identity through this visual DNA: Functional vehicle proportions, natural lifestyle environments, honest material detail and balanced commercial clarity.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Trustworthy, clear, grounded and reassuring. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "toyota",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "automotive-mobility"
+      "industry": "automotive-mobility",
+      "advertisingDNA": {
+        "positioning": "Dependable engineering and practical mobility designed for real-world journeys",
+        "heroProducts": [
+          "hybrid and electric vehicles",
+          "family and utility vehicles",
+          "vehicle safety and engineering"
+        ],
+        "campaignTerritories": [
+          "Ready for the everyday journey",
+          "Reliability through real use",
+          "Practical mobility for changing lives"
+        ],
+        "audience": "Families, commuters and practical vehicle buyers",
+        "copyTone": "Trustworthy, clear, grounded and reassuring"
+      }
     },
     {
       "id": "honda",
@@ -3254,14 +4036,31 @@
       "subtitle": "Human-centred engineering",
       "description": "Mechanical precision, compact functional forms, purposeful motion and bright accessible technical storytelling.",
       "visualDNA": "Mechanical precision, compact functional forms, purposeful motion and bright accessible technical storytelling.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Honda. Mechanical precision, compact functional forms, purposeful motion and bright accessible technical storytelling. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Honda, not a generic brand-inspired artwork. Positioning: Human-centred engineering across mobility, performance and everyday utility. Hero products: motorcycles and mobility products, cars and hybrid vehicles, engineering and power equipment. Campaign territories: Engineering that moves people; A machine built around its rider; Everyday utility with purposeful design. Audience: Drivers, riders and practical engineering enthusiasts. Preserve the brand's advertising identity through this visual DNA: Mechanical precision, compact functional forms, purposeful motion and bright accessible technical storytelling.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Optimistic, accessible, purposeful and human. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "honda",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "automotive-mobility"
+      "industry": "automotive-mobility",
+      "advertisingDNA": {
+        "positioning": "Human-centred engineering across mobility, performance and everyday utility",
+        "heroProducts": [
+          "motorcycles and mobility products",
+          "cars and hybrid vehicles",
+          "engineering and power equipment"
+        ],
+        "campaignTerritories": [
+          "Engineering that moves people",
+          "A machine built around its rider",
+          "Everyday utility with purposeful design"
+        ],
+        "audience": "Drivers, riders and practical engineering enthusiasts",
+        "copyTone": "Optimistic, accessible, purposeful and human"
+      }
     },
     {
       "id": "polestar",
@@ -3270,14 +4069,31 @@
       "subtitle": "Scandinavian electric minimalism",
       "description": "Monolithic vehicle forms, cool neutral palette, precise surface transitions and architectural negative space.",
       "visualDNA": "Monolithic vehicle forms, cool neutral palette, precise surface transitions and architectural negative space.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with Polestar. Monolithic vehicle forms, cool neutral palette, precise surface transitions and architectural negative space. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for Polestar, not a generic brand-inspired artwork. Positioning: Scandinavian electric performance with restrained design and material clarity. Hero products: electric performance vehicles, sustainable material interiors, charging and mobility ecosystem. Campaign territories: Electric performance in quiet form; Material innovation and responsibility; A considered journey forward. Audience: Design-conscious EV buyers and sustainability-minded drivers. Preserve the brand's advertising identity through this visual DNA: Monolithic vehicle forms, cool neutral palette, precise surface transitions and architectural negative space.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Restrained, progressive, precise and thoughtful. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "polestar",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "automotive-mobility"
+      "industry": "automotive-mobility",
+      "advertisingDNA": {
+        "positioning": "Scandinavian electric performance with restrained design and material clarity",
+        "heroProducts": [
+          "electric performance vehicles",
+          "sustainable material interiors",
+          "charging and mobility ecosystem"
+        ],
+        "campaignTerritories": [
+          "Electric performance in quiet form",
+          "Material innovation and responsibility",
+          "A considered journey forward"
+        ],
+        "audience": "Design-conscious EV buyers and sustainability-minded drivers",
+        "copyTone": "Restrained, progressive, precise and thoughtful"
+      }
     },
     {
       "id": "nasa",
@@ -3286,14 +4102,31 @@
       "subtitle": "Scientific exploration identity",
       "description": "Technical diagram language, mission hardware, orbital geometry and documentary lighting grounded in real engineering.",
       "visualDNA": "Technical diagram language, mission hardware, orbital geometry and documentary lighting grounded in real engineering.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with NASA. Technical diagram language, mission hardware, orbital geometry and documentary lighting grounded in real engineering. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for NASA, not a generic brand-inspired artwork. Positioning: Scientific exploration communicated through real mission hardware and human discovery. Hero products: space exploration missions, launch and spacecraft systems, Earth and planetary science. Campaign territories: A mission milestone; Engineering behind exploration; The human perspective on discovery. Audience: Science-curious audiences, educators and space enthusiasts. Preserve the brand's advertising identity through this visual DNA: Technical diagram language, mission hardware, orbital geometry and documentary lighting grounded in real engineering.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Evidence-led, inspiring, precise and documentary. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "nasa",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "aerospace-space-research"
+      "industry": "aerospace-space-research",
+      "advertisingDNA": {
+        "positioning": "Scientific exploration communicated through real mission hardware and human discovery",
+        "heroProducts": [
+          "space exploration missions",
+          "launch and spacecraft systems",
+          "Earth and planetary science"
+        ],
+        "campaignTerritories": [
+          "A mission milestone",
+          "Engineering behind exploration",
+          "The human perspective on discovery"
+        ],
+        "audience": "Science-curious audiences, educators and space enthusiasts",
+        "copyTone": "Evidence-led, inspiring, precise and documentary"
+      }
     },
     {
       "id": "national-geographic",
@@ -3302,14 +4135,31 @@
       "subtitle": "Documentary visual storytelling",
       "description": "Naturalistic light, immersive environmental framing, tactile detail and a clear observational focal point.",
       "visualDNA": "Naturalistic light, immersive environmental framing, tactile detail and a clear observational focal point.",
-      "stylePrompt": "Create an original brand-led visual guided by the high-level visual language associated with National Geographic. Naturalistic light, immersive environmental framing, tactile detail and a clear observational focal point. Translate these cues into a coherent original composition with a deliberate focal hierarchy, readable silhouette design and controlled visual rhythm. Make the materials, lighting, camera position and environment reinforce the reference's identity without relying on copied intellectual property. Use official marks only when authorised assets are supplied; otherwise keep the artwork logo-free and use original graphic devices. Keep the direction specific to this reference rather than generic genre styling. Deliver a resolved image with purposeful detail, balanced negative space and no unrelated decoration.",
+      "stylePrompt": "Create an original, polished advertising campaign visual for National Geographic, not a generic brand-inspired artwork. Positioning: Documentary storytelling that brings the natural world and human discovery into focus. Hero products: wildlife and nature stories, expedition and field reporting, science and exploration features. Campaign territories: A field encounter; A world rarely seen; The story behind the image. Audience: Curious readers and documentary-minded audiences. Preserve the brand's advertising identity through this visual DNA: Naturalistic light, immersive environmental framing, tactile detail and a clear observational focal point.. Build a clear commercial proposition around one hero product or service, with intentional product readability, a memorable campaign image and a dedicated headline or copy zone. The image should feel like a coherent commissioned brand advertisement, with deliberate art direction, production value, controlled colour, purposeful composition and an audience-appropriate emotional hook. Copy tone: Observational, vivid, credible and story-first. Do not imitate an existing campaign, reproduce proprietary layouts or invent official claims. Use official marks only when authorised assets are supplied; otherwise keep the visual logo-free and use original graphic devices.",
       "tags": [
         "brand",
         "national-geographic",
         "style-reference",
-        "franchise-reference"
+        "franchise-reference",
+        "advertising",
+        "campaign-prompt"
       ],
-      "industry": "media-publishing"
+      "industry": "media-publishing",
+      "advertisingDNA": {
+        "positioning": "Documentary storytelling that brings the natural world and human discovery into focus",
+        "heroProducts": [
+          "wildlife and nature stories",
+          "expedition and field reporting",
+          "science and exploration features"
+        ],
+        "campaignTerritories": [
+          "A field encounter",
+          "A world rarely seen",
+          "The story behind the image"
+        ],
+        "audience": "Curious readers and documentary-minded audiences",
+        "copyTone": "Observational, vivid, credible and story-first"
+      }
     }
   ]
 }
