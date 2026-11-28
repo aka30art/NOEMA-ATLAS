@@ -15,7 +15,7 @@
 .style-intro{max-width:850px;color:var(--muted);margin:14px 0}
 .style-tools{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0;align-items:center}
 .style-tools input,.style-tools select{background:#151A16;border:1px solid #4A524B;color:var(--text);padding:10px;min-width:200px}
-.style-tools input{flex:1}
+.style-tools input{flex:1}.style-tools select[hidden]{display:none}.style-tools select{max-width:270px}
 .style-reference-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
 .style-card{background:linear-gradient(145deg,#202720,#111512);border:1px solid #465047;padding:15px;display:flex;flex-direction:column;min-height:220px}
 .style-card:hover{border-color:var(--lime);transform:translateY(-2px)}
