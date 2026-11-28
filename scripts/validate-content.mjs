@@ -215,8 +215,12 @@ for (const brand of brandProfiles) {
 }
 if (brandProfiles.length !== 50) errors.push(`brand advertising studio: expected 50 brand profiles, found ${brandProfiles.length}`);
 const advertisingApp = fs.readFileSync(path.join(root, "app.js"), "utf8");
-for (const marker of ["brand-ad-studio", "generateBrandAd", "RANDOM BRAND AD", "RANDOMISE THIS BRAND", "NEW CAMPAIGN CONCEPT", "useGeneratedBrandAd"]) {
+for (const marker of ["#brand-ad-studio", "generateBrandAd", "useGeneratedBrandAd"]) {
   if (!advertisingApp.includes(marker)) errors.push(`app.js: missing Brand Advertising Studio feature ${marker}`);
+}
+const advertisingHtml = fs.readFileSync(path.join(root, "index.html"), "utf8");
+for (const marker of ["brand-ad-studio", "RANDOM BRAND AD", "RANDOMISE THIS BRAND", "NEW CAMPAIGN CONCEPT"]) {
+  if (!advertisingHtml.includes(marker)) errors.push(`index.html: missing Brand Advertising Studio control ${marker}`);
 }
 
 if (errors.length) {
