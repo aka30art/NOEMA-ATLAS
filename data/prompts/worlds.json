@@ -71,7 +71,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "aquatic-underwater"
     },
     {
       "id": "worlds-005",
@@ -107,7 +107,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-007",
@@ -233,7 +233,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-014",
@@ -269,7 +269,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "post-apocalyptic"
     },
     {
       "id": "worlds-016",
@@ -431,7 +431,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "aquatic-underwater"
     },
     {
       "id": "worlds-025",
@@ -467,7 +467,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-027",
@@ -593,7 +593,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-034",
@@ -629,7 +629,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "post-apocalyptic"
     },
     {
       "id": "worlds-036",
@@ -791,7 +791,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "game-film-environments"
+      "subcategoryId": "aquatic-underwater"
     },
     {
       "id": "worlds-045",
@@ -827,7 +827,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "game-film-environments"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-047",
@@ -953,7 +953,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "game-film-environments"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-054",
@@ -989,7 +989,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "game-film-environments"
+      "subcategoryId": "post-apocalyptic"
     },
     {
       "id": "worlds-056",
@@ -1151,7 +1151,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "natural-landscape"
+      "subcategoryId": "aquatic-underwater"
     },
     {
       "id": "worlds-065",
@@ -1187,7 +1187,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "natural-landscape"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-067",
@@ -1313,7 +1313,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "natural-landscape"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-074",
@@ -1349,7 +1349,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "natural-landscape"
+      "subcategoryId": "post-apocalyptic"
     },
     {
       "id": "worlds-076",
@@ -1511,7 +1511,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "aquatic-underwater"
     },
     {
       "id": "worlds-085",
@@ -1547,7 +1547,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-087",
@@ -1673,7 +1673,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-094",
@@ -1709,7 +1709,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "post-apocalyptic"
     },
     {
       "id": "worlds-096",
@@ -1871,7 +1871,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "aquatic-underwater"
     },
     {
       "id": "worlds-105",
@@ -1907,7 +1907,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-107",
@@ -2033,7 +2033,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-114",
@@ -2069,7 +2069,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "post-apocalyptic"
     },
     {
       "id": "worlds-116",
@@ -2231,7 +2231,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "natural-landscape"
+      "subcategoryId": "aquatic-underwater"
     },
     {
       "id": "worlds-125",
@@ -2267,7 +2267,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "natural-landscape"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-127",
@@ -2393,7 +2393,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "natural-landscape"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-134",
@@ -2429,7 +2429,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "natural-landscape"
+      "subcategoryId": "post-apocalyptic"
     },
     {
       "id": "worlds-136",
@@ -2591,7 +2591,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fantasy-mythic"
+      "subcategoryId": "aquatic-underwater"
     },
     {
       "id": "worlds-145",
@@ -2627,7 +2627,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fantasy-mythic"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-147",
@@ -2753,7 +2753,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fantasy-mythic"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-154",
@@ -2789,7 +2789,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "fantasy-mythic"
+      "subcategoryId": "post-apocalyptic"
     },
     {
       "id": "worlds-156",
@@ -2951,7 +2951,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "game-film-environments"
+      "subcategoryId": "aquatic-underwater"
     },
     {
       "id": "worlds-165",
@@ -2987,7 +2987,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "game-film-environments"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-167",
@@ -3113,7 +3113,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "game-film-environments"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-174",
@@ -3149,7 +3149,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "game-film-environments"
+      "subcategoryId": "post-apocalyptic"
     },
     {
       "id": "worlds-176",
@@ -3311,7 +3311,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "historical-cultures"
+      "subcategoryId": "aquatic-underwater"
     },
     {
       "id": "worlds-185",
@@ -3347,7 +3347,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "historical-cultures"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-187",
@@ -3473,7 +3473,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "historical-cultures"
+      "subcategoryId": "sci-fi-space"
     },
     {
       "id": "worlds-194",
@@ -3509,7 +3509,7 @@
       "visibility": "public",
       "version": 1,
       "collectionIds": [],
-      "subcategoryId": "historical-cultures"
+      "subcategoryId": "post-apocalyptic"
     },
     {
       "id": "worlds-196",
