@@ -47,14 +47,14 @@ init();
 function promptCard(p){return `<article class="card"><div class="art">NOEMA / ${safe(p.id.toUpperCase())}</div><div class="card-body"><small>${safe(p.domain)} / ${safe(p.subcategory||"CUSTOM")}</small><h3>${safe(p.title)}</h3><p>${safe(p.desc)}</p><div>${(p.tags||[]).slice(0,3).map(t=>`<span class="tag">${safe(t)}</span>`).join("")}</div></div><div class="card-actions"><button data-open="${safe(p.id)}">OPEN ↗</button><button data-save="${safe(p.id)}">${saved.includes(p.id)?"SAVED ✓":"♡ SAVE"}</button><button data-copy="${safe(p.id)}">COPY</button></div></article>`}
 
 function renderDomains(){
- $("#domains").innerHTML=domains.map(d=>{const count=prompts.filter(p=>p.domain===d.name).length;const countCats=subcategories.filter(s=>s.domainId===d.id).length;return `<article class="domain" data-domain="${safe(d.name)}"><span>${String(d.order).padStart(2,"0")} / DOMAIN · ${count} PROMPTS</span><b>${safe(d.name)}</b><p>${safe(d.description)}</p><small class="domain-meta">${countCats} SPECIALISMS</small></article>`}).join("");
+ $("#domains").innerHTML=domains.map(d=>{const count=prompts.filter(p=>p.domain===d.name).length;const countCats=subcategories.filter(s=>s.domainId===d.id&&prompts.some(p=>p.subcategoryId===s.id)).length;return `<article class="domain" data-domain="${safe(d.name)}"><span>${String(d.order).padStart(2,"0")} / DOMAIN · ${count} PROMPTS</span><b>${safe(d.name)}</b><p>${safe(d.description)}</p><small class="domain-meta">${countCats} SPECIALISMS</small></article>`}).join("");
  $$("[data-domain]").forEach(c=>c.onclick=()=>{view("library");$("#domain").value=c.dataset.domain;$("#subcategory").value="all";renderSubcategoryControls();filters()});
 }
 
 function renderSubcategoryControls(){
  const domainName=$("#domain").value||"all";
  const domain=domains.find(d=>d.name===domainName);
- const choices=domain?subcategories.filter(s=>s.domainId===domain.id):[];
+ const choices=domain?subcategories.filter(s=>s.domainId===domain.id&&prompts.some(p=>p.subcategoryId===s.id)):[];
  const select=$("#subcategory");
  select.innerHTML=domain?'<option value="all">ALL SPECIALISMS</option>'+choices.map(s=>`<option value="${safe(s.id)}">${safe(s.name)}</option>`).join(""):'<option value="all">SELECT A DOMAIN FIRST</option>';
  select.disabled=!domain;
