@@ -3,7 +3,7 @@ let domains=[],collections=[],subcategories=[],styleReferences=[],prompts=[],lab
 let workflows=[],saved=[],custom=[],tagFilter="all",activePrompt=null;
 let currentBrandAd=null, selectedBrandId="random";
 const fields=[
- {id:"subject",label:"SUBJECT / OUTPUT",value:"A cinematic editorial visual featuring a lone traveller in a vast transit hall"},
+ {id:"subject",label:"SUBJECT / OUTPUT (OPTIONAL)",value:""},
  {id:"visual",label:"VISUAL DIRECTION",value:"Industrial minimalism, restrained geometry and tactile realism"},
  {id:"reference",label:"STYLE REFERENCE",value:"Original visual language"},
  {id:"styleDna",label:"STYLE DNA / VISUAL GRAMMAR",value:"Use a coherent silhouette language, controlled colour relationships and material-specific rendering."},
@@ -188,7 +188,7 @@ function initLibrary(){
 }
 
 const builderRandom={
- subject:["A monumental glass sculpture suspended above a flooded city plaza","A lone figure crossing an immense brutalist interior","A precision-engineered object presented as an archaeological artefact","A quiet domestic scene interrupted by impossible geometry","A futuristic transport vessel resting in a stark salt landscape"],
+ subject:["An abstract form or concept","A visual communication system","A product or object form","A user-defined subject or output","A creative direction without a fixed subject"],
  visual:["Monumental minimalism with restrained surrealism","Industrial editorial language and tactile material truth","Neo-futurist geometry with documentary restraint","Soft brutalism interrupted by vivid colour","Dreamlike scale shifts with precise spatial logic"],
  reference:["Original visual language","Swiss editorial design principles","Contemporary cinematic concept art","Modern product campaign language","Architectural photography grammar"],
  styleDna:["Clear silhouette hierarchy, deliberate negative space and controlled tonal separation.","Material-led detail, restrained contrast and disciplined colour relationships.","Geometric reduction, precise edges and a single disruptive visual event.","Atmospheric depth with a legible focal structure and coherent visual grammar."],
@@ -212,11 +212,14 @@ function renderCompatibility(value){
 function build(){
  const value=fieldValues(),mode=builderState.mode,parts=[];
  if(mode==="purpose"&&$("#purpose-brief").value.trim())parts.push("Creative brief: "+$("#purpose-brief").value.trim()+".");
+ const disciplineSelect=$("#builder-domain");
+ const disciplines=disciplineSelect?[...disciplineSelect.selectedOptions].map(option=>option.text.trim()):[];
+ if(disciplines.length)parts.push("Creative disciplines: "+disciplines.join(" + ")+". Blend compatible principles across these disciplines while preserving a coherent hierarchy; do not force unrelated conventions together.");
  if(mode==="build"){
-  parts.push("Creative domain: "+$("#builder-domain").selectedOptions[0].text+".","Output medium: "+$("#builder-medium").value+".","Creative intent: "+$("#builder-intent").value+".");
+  parts.push("Output medium: "+$("#builder-medium").value+".","Creative intent: "+$("#builder-intent").value+".");
   const priority=$("#builder-priority").value;if(priority==="subject")parts.push("Priority: preserve subject clarity and focal hierarchy.");if(priority==="style")parts.push("Priority: maintain a coherent and distinctive visual language.");if(priority==="technical")parts.push("Priority: enforce technical accuracy and production constraints.");
  }
- parts.push(value.subject?"Create "+value.subject+".":null,value.visual?"Visual direction: "+value.visual+".":null,value.reference&&value.reference!=="Original visual language"?"Reference: "+value.reference+".":null,value.styleDna?"Style DNA: "+value.styleDna:null,value.materials?"Materials and surface response: "+value.materials+".":null,value.lighting?"Lighting and atmosphere: "+value.lighting+".":null,value.composition?"Composition and camera: "+value.composition+".":null,value.delivery?"Delivery: "+value.delivery+".":null,"Keep the focal hierarchy clear; make every detail serve the brief.");
+ parts.push(value.subject?"Create "+value.subject+".":null,value.visual?"Visual direction: "+value.visual+".":null,value.reference&&value.reference!=="Original visual language"?"Reference: "+value.reference+".":null,value.styleDna?"Style DNA: "+value.styleDna:null,value.materials?"Materials and surface response: "+value.materials+".":null,value.lighting?"Lighting and atmosphere: "+value.lighting+".":null,value.composition?"Composition and camera: "+value.composition+".":null,value.delivery?"Delivery: "+value.delivery+".":null,"Keep the direction adaptable to the brief; make every detail serve a clear purpose.");
  $("#output").value=parts.filter(Boolean).join("\n\n");
  const words=$("#output").value.trim().split(/\s+/).filter(Boolean).length;$("#output-words").textContent=words+" WORDS";renderCompatibility(value);
 }
