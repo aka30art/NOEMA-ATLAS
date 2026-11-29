@@ -50,7 +50,7 @@ for (const item of subcategories.items) {
   if (subcategoryIds.has(item.id)) errors.push(`duplicate subcategory id "${item.id}"`);
   subcategoryIds.add(item.id);
   if (!domainIds.has(item.domainId)) errors.push(`subcategory ${item.id}: unknown domain "${item.domainId}"`);
-  if (!item.name || !item.description || !item.promptRule || !Array.isArray(item.keywords)) errors.push(`subcategory ${item.id}: missing taxonomy or prompt-quality fields`);
+  if (!item.name || !item.description || !item.promptRule || !Array.isArray(item.keywords) || !item.focus) errors.push(`subcategory ${item.id}: missing taxonomy or prompt-quality fields`);
 }
 for (const domain of domains.items) {
   if (!subcategories.items.some(item => item.domainId === domain.id)) errors.push(`domain ${domain.id}: missing subcategories`);
@@ -107,16 +107,34 @@ for (const [domainId, set] of domainPromptSets) {
     if (!Array.isArray(prompt.tags) || prompt.tags.length < 3) errors.push(`prompt ${prompt.id}: expected at least three descriptive tags`);
   }
 }
+const complexFamilyMap = {
+  "Wood & Timber": "complex-wood-timber",
+  "Metals & Alloys": "complex-metals-alloys",
+  "Fibres & Textiles": "complex-fibres-textiles",
+  "Stone & Minerals": "complex-stone-minerals",
+  "Glass & Ceramics": "glass-ceramics",
+  "Polymers & Rubber": "complex-polymers-rubber",
+  "Paper, Board & Leather": "complex-paper-leather",
+  "Composites & Finishes": "complex-detail-general"
+};
+for (const prompt of domainPromptSets.get("complex-detail")?.items || []) {
+  const family = String(prompt.title || "").split(" — ")[0];
+  if (!complexFamilyMap[family]) errors.push("prompt " + prompt.id + ": unknown COMPLEX & DETAIL material family " + family);
+  else if (prompt.subcategoryId !== complexFamilyMap[family]) errors.push("prompt " + prompt.id + ": wrong COMPLEX & DETAIL specialism for " + family);
+}
 for (const item of subcategories.items) {
   const count = subcategoryCounts.get(item.id) || 0;
   if (count < 1) errors.push(`subcategory ${item.id}: requires at least one published prompt`);
 }
 for (const domain of domains.items) {
   const categoryCount = subcategories.items.filter(item => item.domainId === domain.id).length;
-  const expectedCategoryCount = domain.id === "design" ? 14 : domain.id === "3d-objects" ? 11 : domain.id === "materials" ? 23 : domain.id === "complex-detail" ? 2 : 8;
+  const expectedCategoryCounts = { art: 8, design: 14, photo: 8, video: 8, agents: 8, materials: 23, textures: 8, effects: 8, "3d-objects": 11, worlds: 8, audio: 8, "generative-systems": 8, toys: 8, collectibles: 8, "complex-detail": 8 };
+  const expectedCategoryCount = expectedCategoryCounts[domain.id];
   if (categoryCount !== expectedCategoryCount) errors.push(`domain ${domain.id}: expected ${expectedCategoryCount} specialist subcategories; found ${categoryCount}`);
   if (typeof domain.name !== "string" || !domain.name.trim()) errors.push(`domain ${domain.id}: missing name`);
   if (typeof domain.description !== "string" || !domain.description.trim()) errors.push(`domain ${domain.id}: missing description`);
+  if (typeof domain.scope !== "string" || !domain.scope.trim()) errors.push(`domain ${domain.id}: missing scope definition`);
+  if (typeof domain.boundary !== "string" || !domain.boundary.trim()) errors.push(`domain ${domain.id}: missing routing boundary`);
   if (!Number.isInteger(domain.order) || domain.order < 1) errors.push(`domain ${domain.id}: order must be a positive integer`);
   else if (domainOrders.has(domain.order)) errors.push(`domain ${domain.id}: duplicate order ${domain.order}`);
   else domainOrders.add(domain.order);
