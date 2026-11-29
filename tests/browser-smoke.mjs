@@ -66,6 +66,7 @@ try {
   assert.equal(await page.locator("#style-reference-list .style-card").count(), 220, "expanded named style reference index renders");
   assert.equal(await page.locator("#style-reference-count").innerText(), "220 REFERENCES", "all specific style references are counted");
   assert.equal(await page.locator("#cards .card").count(), 36, "library renders one page of prompts");
+  assert.equal(await page.locator("#tags").count(), 0, "the global tag-chip bank is removed from the library UI");
   assert.equal(await page.locator("#count").innerText(), "3,043 MATCHING RECORDS", "all published universal prompts and style references are indexed");
   assert.equal(await page.locator("#lab-list .lab").count(), 30, "all creative lab references render");
   assert.equal(await page.locator("#workflow-list .lab").count(), 4, "all workflows render");
@@ -168,8 +169,11 @@ try {
   await page.locator("#chaos-reroll").click();
   assert.notEqual(await page.locator('#fields input[data-field="subject"]').inputValue(), lockedSubject, "unlocked components are rerolled");
 
-  await page.locator("#search").fill("cinematic");
   await page.locator('nav button[data-view="library"]').click();
+  await page.locator("#filter").fill("samurai-champloo");
+  assert.ok(Number((await page.locator("#count").innerText()).split(" ")[0].replace(/,/g, "")) > 0, "hidden tag metadata remains searchable in the library");
+  await page.locator("#filter").fill("");
+  await page.locator("#search").fill("cinematic");
   const filteredCount = Number((await page.locator("#count").innerText()).split(" ")[0].replace(/,/g, ""));
   assert.ok(filteredCount > 0 && filteredCount < 2440, "global search narrows the indexed prompt set");
 
