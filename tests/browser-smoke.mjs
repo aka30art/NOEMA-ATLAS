@@ -80,7 +80,7 @@ try {
     await page.locator("#domain").selectOption(domain);
     assert.equal(await page.locator("#count").innerText(), "200 MATCHING RECORDS", `${domain} has at least 200 published prompts`);
     assert.equal(await page.locator("#cards .card").count(), 36, `${domain} first page is paginated`);
-    const expectedSpecialisms = domain === "design" ? 14 : domain === "3d-objects" ? 11 : 8;
+    const expectedSpecialisms = domain === "DESIGN" ? 14 : domain === "3D & OBJECTS" ? 11 : 8;
     assert.equal(await page.locator("#subcategory option").count(), expectedSpecialisms + 1, `${domain} has the expected populated specialist categories`);
     await page.locator("#subcategory").selectOption({ index: 1 });
     assert.ok(Number((await page.locator("#count").innerText()).split(" ")[0].replace(/,/g, "")) > 0, `${domain} subcategory filter returns prompts`);
