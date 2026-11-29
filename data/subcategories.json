@@ -5,35 +5,35 @@
       "id": "key-illustration",
       "domainId": "art",
       "name": "Key Illustration",
-      "description": "Narrative hero images and editorial illustration.",
+      "description": "Universal key illustration principles for visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "keywords": [
         "key illustration",
         "narrative",
         "story",
         "hero art"
       ],
-      "focus": "a clear focal action, readable silhouettes and a deliberate depth hierarchy",
-      "promptRule": "Resolve a clear focal action, readable silhouettes and a deliberate depth hierarchy; remove decorative detail that does not help the brief."
+      "focus": "visual hierarchy, formal language, mark-making, value structure and expressive control",
+      "promptRule": "Develop a reusable key illustration direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "concept-visual-development",
       "domainId": "art",
       "name": "Concept Art & Visual Development",
-      "description": "Environment, prop and production concept development.",
+      "description": "Universal concept art & visual development principles for visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "keywords": [
         "concept art",
         "visual development",
         "environment concept",
         "production design"
       ],
-      "focus": "design decisions that communicate scale, function and visual continuity",
-      "promptRule": "Resolve design decisions that communicate scale, function and visual continuity; remove decorative detail that does not help the brief."
+      "focus": "visual hierarchy, formal language, mark-making, value structure and expressive control",
+      "promptRule": "Develop a reusable concept art & visual development direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "character-creature",
       "domainId": "art",
       "name": "Character & Creature Design",
-      "description": "Character studies, anatomy, costume and creature development.",
+      "description": "Universal character & creature design principles for visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "keywords": [
         "character",
         "creature",
@@ -41,28 +41,28 @@
         "costume",
         "turnaround"
       ],
-      "focus": "a memorable silhouette, believable anatomy and repeatable construction details",
-      "promptRule": "Resolve a memorable silhouette, believable anatomy and repeatable construction details; remove decorative detail that does not help the brief."
+      "focus": "visual hierarchy, formal language, mark-making, value structure and expressive control",
+      "promptRule": "Develop a reusable character & creature design direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "editorial-poster",
       "domainId": "art",
       "name": "Editorial & Poster Art",
-      "description": "Editorial graphics, poster illustration and campaign artwork.",
+      "description": "Universal editorial & poster art principles for visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "keywords": [
         "poster",
         "editorial",
         "campaign",
         "cover art"
       ],
-      "focus": "a strong headline zone, controlled graphic hierarchy and thumbnail legibility",
-      "promptRule": "Resolve a strong headline zone, controlled graphic hierarchy and thumbnail legibility; remove decorative detail that does not help the brief."
+      "focus": "visual hierarchy, formal language, mark-making, value structure and expressive control",
+      "promptRule": "Develop a reusable editorial & poster art direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "fine-art-painting",
       "domainId": "art",
       "name": "Fine Art & Painting",
-      "description": "Painterly studies, still life and traditional art direction.",
+      "description": "Universal fine art & painting principles for visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "keywords": [
         "painting",
         "painted",
@@ -72,28 +72,28 @@
         "watercolour",
         "oil"
       ],
-      "focus": "a considered value structure, material-specific mark-making and restrained edge variation",
-      "promptRule": "Resolve a considered value structure, material-specific mark-making and restrained edge variation; remove decorative detail that does not help the brief."
+      "focus": "visual hierarchy, formal language, mark-making, value structure and expressive control",
+      "promptRule": "Develop a reusable fine art & painting direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "abstract-geometric",
       "domainId": "art",
       "name": "Abstract & Geometric Art",
-      "description": "Non-representational, geometric and form-led image making.",
+      "description": "Universal abstract & geometric art principles for visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "keywords": [
         "abstract",
         "geometric",
         "modular",
         "minimal"
       ],
-      "focus": "a clear system of proportion, repetition, contrast and negative space",
-      "promptRule": "Resolve a clear system of proportion, repetition, contrast and negative space; remove decorative detail that does not help the brief."
+      "focus": "visual hierarchy, formal language, mark-making, value structure and expressive control",
+      "promptRule": "Develop a reusable abstract & geometric art direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "manga-comics",
       "domainId": "art",
       "name": "Manga & Sequential Art",
-      "description": "Manga panels, comics and sequential storytelling.",
+      "description": "Universal manga & sequential art principles for visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "keywords": [
         "manga",
         "comic",
@@ -101,56 +101,232 @@
         "sequential",
         "inked"
       ],
-      "focus": "panel continuity, expressive line weight and a readable action path",
-      "promptRule": "Resolve panel continuity, expressive line weight and a readable action path; remove decorative detail that does not help the brief."
+      "focus": "visual hierarchy, formal language, mark-making, value structure and expressive control",
+      "promptRule": "Develop a reusable manga & sequential art direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "generative-visuals",
       "domainId": "art",
       "name": "Generative & Experimental Art",
-      "description": "Procedural, hybrid and experimental visual artwork.",
+      "description": "Universal generative & experimental art principles for visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "keywords": [
         "generative",
         "procedural",
         "experimental",
         "algorithmic"
       ],
-      "focus": "repeatable visual rules, controlled variation and a distinct visual hierarchy",
-      "promptRule": "Resolve repeatable visual rules, controlled variation and a distinct visual hierarchy; remove decorative detail that does not help the brief."
+      "focus": "visual hierarchy, formal language, mark-making, value structure and expressive control",
+      "promptRule": "Develop a reusable generative & experimental art direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
+    },
+    {
+      "id": "graphic-design",
+      "domainId": "design",
+      "name": "Graphic Design",
+      "description": "Visual communication, hierarchy, grids, image-text relationships and reproducible systems.",
+      "keywords": [
+        "graphic",
+        "design"
+      ],
+      "focus": "visual communication, hierarchy, grids, image-text relationships and reproducible systems.",
+      "promptRule": "Apply visual communication, hierarchy, grids, image-text relationships and reproducible systems. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "brand-identity",
+      "domainId": "design",
+      "name": "Brand & Identity Design",
+      "description": "Identity architecture, distinctive visual assets, consistency, recognition and scalable brand systems.",
+      "keywords": [
+        "brand",
+        "identity",
+        "design"
+      ],
+      "focus": "identity architecture, distinctive visual assets, consistency, recognition and scalable brand systems.",
+      "promptRule": "Apply identity architecture, distinctive visual assets, consistency, recognition and scalable brand systems. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "typography-lettering",
+      "domainId": "design",
+      "name": "Typography & Lettering",
+      "description": "Type anatomy, hierarchy, spacing, rhythm, legibility and expressive letterform systems.",
+      "keywords": [
+        "typography",
+        "lettering"
+      ],
+      "focus": "type anatomy, hierarchy, spacing, rhythm, legibility and expressive letterform systems.",
+      "promptRule": "Apply type anatomy, hierarchy, spacing, rhythm, legibility and expressive letterform systems. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "editorial-publication",
+      "domainId": "design",
+      "name": "Editorial & Publication Design",
+      "description": "Information hierarchy, page architecture, pacing, grids and long-form reading systems.",
+      "keywords": [
+        "editorial",
+        "publication",
+        "design"
+      ],
+      "focus": "information hierarchy, page architecture, pacing, grids and long-form reading systems.",
+      "promptRule": "Apply information hierarchy, page architecture, pacing, grids and long-form reading systems. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "packaging-design",
+      "domainId": "design",
+      "name": "Packaging Design",
+      "description": "Structural packaging logic, information hierarchy, material constraints and shelf recognition.",
+      "keywords": [
+        "packaging",
+        "design"
+      ],
+      "focus": "structural packaging logic, information hierarchy, material constraints and shelf recognition.",
+      "promptRule": "Apply structural packaging logic, information hierarchy, material constraints and shelf recognition. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "product-design",
+      "domainId": "design",
+      "name": "Product Design",
+      "description": "User needs, form language, usability, ergonomics, interfaces and product-system coherence.",
+      "keywords": [
+        "product",
+        "design"
+      ],
+      "focus": "user needs, form language, usability, ergonomics, interfaces and product-system coherence.",
+      "promptRule": "Apply user needs, form language, usability, ergonomics, interfaces and product-system coherence. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "web-digital-design",
+      "domainId": "design",
+      "name": "Web & Digital Design",
+      "description": "Responsive composition, navigation, information architecture and digital interaction patterns.",
+      "keywords": [
+        "web",
+        "digital",
+        "design"
+      ],
+      "focus": "responsive composition, navigation, information architecture and digital interaction patterns.",
+      "promptRule": "Apply responsive composition, navigation, information architecture and digital interaction patterns. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "ui-ux-design",
+      "domainId": "design",
+      "name": "UI / UX Design",
+      "description": "User journeys, interaction states, accessibility, feedback and interface consistency.",
+      "keywords": [
+        "design"
+      ],
+      "focus": "user journeys, interaction states, accessibility, feedback and interface consistency.",
+      "promptRule": "Apply user journeys, interaction states, accessibility, feedback and interface consistency. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "advertising-campaign",
+      "domainId": "design",
+      "name": "Advertising & Campaign Design",
+      "description": "Message hierarchy, campaign systems, audience relevance and cross-format consistency.",
+      "keywords": [
+        "advertising",
+        "campaign",
+        "design"
+      ],
+      "focus": "message hierarchy, campaign systems, audience relevance and cross-format consistency.",
+      "promptRule": "Apply message hierarchy, campaign systems, audience relevance and cross-format consistency. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "poster-print-design",
+      "domainId": "design",
+      "name": "Poster & Print Design",
+      "description": "Print hierarchy, typographic impact, composition, reproduction and physical production constraints.",
+      "keywords": [
+        "poster",
+        "print",
+        "design"
+      ],
+      "focus": "print hierarchy, typographic impact, composition, reproduction and physical production constraints.",
+      "promptRule": "Apply print hierarchy, typographic impact, composition, reproduction and physical production constraints. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "information-data-design",
+      "domainId": "design",
+      "name": "Information & Data Design",
+      "description": "Data hierarchy, visual encoding, chart clarity, annotation and evidence-led communication.",
+      "keywords": [
+        "information",
+        "data",
+        "design"
+      ],
+      "focus": "data hierarchy, visual encoding, chart clarity, annotation and evidence-led communication.",
+      "promptRule": "Apply data hierarchy, visual encoding, chart clarity, annotation and evidence-led communication. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "environmental-spatial-design",
+      "domainId": "design",
+      "name": "Environmental & Spatial Design",
+      "description": "Wayfinding, spatial communication, environmental graphics and human-scale legibility.",
+      "keywords": [
+        "environmental",
+        "spatial",
+        "design"
+      ],
+      "focus": "wayfinding, spatial communication, environmental graphics and human-scale legibility.",
+      "promptRule": "Apply wayfinding, spatial communication, environmental graphics and human-scale legibility. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "fashion-apparel-design",
+      "domainId": "design",
+      "name": "Fashion & Apparel Design",
+      "description": "Silhouette, proportion, garment construction, material behaviour and collection coherence.",
+      "keywords": [
+        "fashion",
+        "apparel",
+        "design"
+      ],
+      "focus": "silhouette, proportion, garment construction, material behaviour and collection coherence.",
+      "promptRule": "Apply silhouette, proportion, garment construction, material behaviour and collection coherence. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "experimental-conceptual-design",
+      "domainId": "design",
+      "name": "Experimental & Conceptual Design",
+      "description": "Visual research, constraint-led exploration, abstraction and original design systems.",
+      "keywords": [
+        "experimental",
+        "conceptual",
+        "design"
+      ],
+      "focus": "visual research, constraint-led exploration, abstraction and original design systems.",
+      "promptRule": "Apply visual research, constraint-led exploration, abstraction and original design systems. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
     },
     {
       "id": "portrait-fashion",
       "domainId": "photo",
       "name": "Portrait & Fashion",
-      "description": "Portraiture, fashion editorials and character-led photography.",
+      "description": "Universal portrait & fashion principles for optical behaviour, exposure, focus, lighting ratios and photographic intent.",
       "keywords": [
         "portrait",
         "fashion",
         "model",
         "beauty"
       ],
-      "focus": "lens perspective, pose, skin rendering and background separation",
-      "promptRule": "Resolve lens perspective, pose, skin rendering and background separation; remove decorative detail that does not help the brief."
+      "focus": "optical behaviour, exposure, focus, lighting ratios and photographic intent",
+      "promptRule": "Develop a reusable portrait & fashion direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "product-still-life",
       "domainId": "photo",
       "name": "Product & Still Life",
-      "description": "Product campaigns, object studies and still-life lighting.",
+      "description": "Universal product & still life principles for optical behaviour, exposure, focus, lighting ratios and photographic intent.",
       "keywords": [
         "product",
         "still life",
         "packshot",
         "object"
       ],
-      "focus": "shape-defining reflections, edge separation and accurate material response",
-      "promptRule": "Resolve shape-defining reflections, edge separation and accurate material response; remove decorative detail that does not help the brief."
+      "focus": "optical behaviour, exposure, focus, lighting ratios and photographic intent",
+      "promptRule": "Develop a reusable product & still life direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "architecture-interiors",
       "domainId": "photo",
       "name": "Architecture & Interiors",
-      "description": "Architectural records, interior photography and spatial studies.",
+      "description": "Universal architecture & interiors principles for optical behaviour, exposure, focus, lighting ratios and photographic intent.",
       "keywords": [
         "architecture",
         "architectural",
@@ -158,14 +334,14 @@
         "building",
         "room"
       ],
-      "focus": "vertical control, spatial depth and plausible ambient-to-practical light balance",
-      "promptRule": "Resolve vertical control, spatial depth and plausible ambient-to-practical light balance; remove decorative detail that does not help the brief."
+      "focus": "optical behaviour, exposure, focus, lighting ratios and photographic intent",
+      "promptRule": "Develop a reusable architecture & interiors direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "automotive-transport",
       "domainId": "photo",
       "name": "Automotive & Transport",
-      "description": "Vehicle photography and mobility imagery.",
+      "description": "Universal automotive & transport principles for optical behaviour, exposure, focus, lighting ratios and photographic intent.",
       "keywords": [
         "vehicle",
         "automotive",
@@ -174,14 +350,14 @@
         "train",
         "aircraft"
       ],
-      "focus": "body-line reflections, motion cues and precise perspective",
-      "promptRule": "Resolve body-line reflections, motion cues and precise perspective; remove decorative detail that does not help the brief."
+      "focus": "optical behaviour, exposure, focus, lighting ratios and photographic intent",
+      "promptRule": "Develop a reusable automotive & transport direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "landscape-nature",
       "domainId": "photo",
       "name": "Landscape & Nature",
-      "description": "Landscape, wildlife and environmental photography.",
+      "description": "Universal landscape & nature principles for optical behaviour, exposure, focus, lighting ratios and photographic intent.",
       "keywords": [
         "landscape",
         "nature",
@@ -190,28 +366,28 @@
         "mountain",
         "forest"
       ],
-      "focus": "atmospheric depth, natural light direction and credible environmental scale",
-      "promptRule": "Resolve atmospheric depth, natural light direction and credible environmental scale; remove decorative detail that does not help the brief."
+      "focus": "optical behaviour, exposure, focus, lighting ratios and photographic intent",
+      "promptRule": "Develop a reusable landscape & nature direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "documentary-street",
       "domainId": "photo",
       "name": "Documentary & Street",
-      "description": "Observational, street and documentary image making.",
+      "description": "Universal documentary & street principles for optical behaviour, exposure, focus, lighting ratios and photographic intent.",
       "keywords": [
         "documentary",
         "street",
         "observational",
         "candid"
       ],
-      "focus": "authentic moment timing, contextual detail and unobtrusive framing",
-      "promptRule": "Resolve authentic moment timing, contextual detail and unobtrusive framing; remove decorative detail that does not help the brief."
+      "focus": "optical behaviour, exposure, focus, lighting ratios and photographic intent",
+      "promptRule": "Develop a reusable documentary & street direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "macro-material",
       "domainId": "photo",
       "name": "Macro & Material Studies",
-      "description": "Close-up studies of surfaces, objects and fine detail.",
+      "description": "Universal macro & material studies principles for optical behaviour, exposure, focus, lighting ratios and photographic intent.",
       "keywords": [
         "macro",
         "material",
@@ -219,14 +395,14 @@
         "surface",
         "close-up"
       ],
-      "focus": "magnification scale, focus depth and visible microstructure",
-      "promptRule": "Resolve magnification scale, focus depth and visible microstructure; remove decorative detail that does not help the brief."
+      "focus": "optical behaviour, exposure, focus, lighting ratios and photographic intent",
+      "promptRule": "Develop a reusable macro & material studies direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "commercial-campaign",
       "domainId": "photo",
       "name": "Commercial & Campaign",
-      "description": "Brand, food, hospitality and commercial campaign photography.",
+      "description": "Universal commercial & campaign principles for optical behaviour, exposure, focus, lighting ratios and photographic intent.",
       "keywords": [
         "commercial",
         "campaign",
@@ -234,14 +410,14 @@
         "food",
         "beverage"
       ],
-      "focus": "message hierarchy, purposeful subject placement and campaign-ready negative space",
-      "promptRule": "Resolve message hierarchy, purposeful subject placement and campaign-ready negative space; remove decorative detail that does not help the brief."
+      "focus": "optical behaviour, exposure, focus, lighting ratios and photographic intent",
+      "promptRule": "Develop a reusable commercial & campaign direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "cinematic-coverage",
       "domainId": "video",
       "name": "Cinematic Shots & Coverage",
-      "description": "Shot design, camera movement and narrative coverage.",
+      "description": "Universal cinematic shots & coverage principles for temporal rhythm, shot grammar, movement continuity and editorial clarity.",
       "keywords": [
         "opening",
         "tracking shot",
@@ -249,28 +425,28 @@
         "coverage",
         "establishing"
       ],
-      "focus": "shot duration, motivated movement, screen direction and a clean edit point",
-      "promptRule": "Resolve shot duration, motivated movement, screen direction and a clean edit point; remove decorative detail that does not help the brief."
+      "focus": "temporal rhythm, shot grammar, movement continuity and editorial clarity",
+      "promptRule": "Develop a reusable cinematic shots & coverage direction using temporal rhythm, shot grammar, movement continuity and editorial clarity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "brand-commercial",
       "domainId": "video",
       "name": "Brand & Commercial Film",
-      "description": "Commercials, brand films and product-led stories.",
+      "description": "Universal brand & commercial film principles for temporal rhythm, shot grammar, movement continuity and editorial clarity.",
       "keywords": [
         "brand film",
         "commercial",
         "advert",
         "campaign film"
       ],
-      "focus": "message clarity, product visibility and coherent visual progression",
-      "promptRule": "Resolve message clarity, product visibility and coherent visual progression; remove decorative detail that does not help the brief."
+      "focus": "temporal rhythm, shot grammar, movement continuity and editorial clarity",
+      "promptRule": "Develop a reusable brand & commercial film direction using temporal rhythm, shot grammar, movement continuity and editorial clarity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "music-video",
       "domainId": "video",
       "name": "Music Videos & Performance",
-      "description": "Performance films, music-led visuals and artist imagery.",
+      "description": "Universal music videos & performance principles for temporal rhythm, shot grammar, movement continuity and editorial clarity.",
       "keywords": [
         "music video",
         "performance",
@@ -278,14 +454,14 @@
         "artist",
         "dance"
       ],
-      "focus": "rhythmic movement, performance continuity and image changes that support the music",
-      "promptRule": "Resolve rhythmic movement, performance continuity and image changes that support the music; remove decorative detail that does not help the brief."
+      "focus": "temporal rhythm, shot grammar, movement continuity and editorial clarity",
+      "promptRule": "Develop a reusable music videos & performance direction using temporal rhythm, shot grammar, movement continuity and editorial clarity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "animation-motion",
       "domainId": "video",
       "name": "Animation & Motion Design",
-      "description": "2D/3D animation, titles and motion graphics.",
+      "description": "Universal animation & motion design principles for temporal rhythm, shot grammar, movement continuity and editorial clarity.",
       "keywords": [
         "animation",
         "motion graphics",
@@ -293,14 +469,14 @@
         "title sequence",
         "kinetic type"
       ],
-      "focus": "timing curves, consistent design states and legible transitions",
-      "promptRule": "Resolve timing curves, consistent design states and legible transitions; remove decorative detail that does not help the brief."
+      "focus": "temporal rhythm, shot grammar, movement continuity and editorial clarity",
+      "promptRule": "Develop a reusable animation & motion design direction using temporal rhythm, shot grammar, movement continuity and editorial clarity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "vfx-compositing",
       "domainId": "video",
       "name": "VFX & Compositing",
-      "description": "Visual effects, plates, compositing and integration.",
+      "description": "Universal vfx & compositing principles for temporal rhythm, shot grammar, movement continuity and editorial clarity.",
       "keywords": [
         "vfx",
         "composit",
@@ -308,14 +484,14 @@
         "green screen",
         "plate"
       ],
-      "focus": "perspective, lens response, light wrap and matching grain",
-      "promptRule": "Resolve perspective, lens response, light wrap and matching grain; remove decorative detail that does not help the brief."
+      "focus": "temporal rhythm, shot grammar, movement continuity and editorial clarity",
+      "promptRule": "Develop a reusable vfx & compositing direction using temporal rhythm, shot grammar, movement continuity and editorial clarity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "documentary-film",
       "domainId": "video",
       "name": "Short-Form Narrative & Documentary",
-      "description": "Compact narrative sequences, short-form visual stories and documentary-style coverage.",
+      "description": "Universal short-form narrative & documentary principles for temporal rhythm, shot grammar, movement continuity and editorial clarity.",
       "keywords": [
         "documentary",
         "interview",
@@ -326,28 +502,28 @@
         "short film",
         "documentary coverage"
       ],
-      "focus": "factual continuity, purposeful coverage and unobtrusive camera behaviour",
-      "promptRule": "Resolve factual continuity, purposeful coverage and unobtrusive camera behaviour; remove decorative detail that does not help the brief."
+      "focus": "temporal rhythm, shot grammar, movement continuity and editorial clarity",
+      "promptRule": "Develop a reusable short-form narrative & documentary direction using temporal rhythm, shot grammar, movement continuity and editorial clarity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "product-film",
       "domainId": "video",
       "name": "Product & Object Film",
-      "description": "Product reveals, close-ups and functional demonstrations.",
+      "description": "Universal product & object film principles for temporal rhythm, shot grammar, movement continuity and editorial clarity.",
       "keywords": [
         "product film",
         "product reveal",
         "device",
         "unboxing"
       ],
-      "focus": "feature legibility, controlled reflections and camera movement that explains form",
-      "promptRule": "Resolve feature legibility, controlled reflections and camera movement that explains form; remove decorative detail that does not help the brief."
+      "focus": "temporal rhythm, shot grammar, movement continuity and editorial clarity",
+      "promptRule": "Develop a reusable product & object film direction using temporal rhythm, shot grammar, movement continuity and editorial clarity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "short-form-social",
       "domainId": "video",
       "name": "Short-form Loops & Social Video",
-      "description": "Platform-native vertical clips, compact social stories and looping motion assets.",
+      "description": "Universal short-form loops & social video principles for temporal rhythm, shot grammar, movement continuity and editorial clarity.",
       "keywords": [
         "short-form",
         "social",
@@ -361,14 +537,14 @@
         "reel",
         "short"
       ],
-      "focus": "a fast opening hook, safe text zones and one clear visual idea per beat",
-      "promptRule": "Resolve a fast opening hook, safe text zones and one clear visual idea per beat; remove decorative detail that does not help the brief."
+      "focus": "temporal rhythm, shot grammar, movement continuity and editorial clarity",
+      "promptRule": "Develop a reusable short-form loops & social video direction using temporal rhythm, shot grammar, movement continuity and editorial clarity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "briefing-planning",
       "domainId": "agents",
       "name": "Briefing & Planning",
-      "description": "Intake, scoping and conversion of requests into briefs.",
+      "description": "Universal briefing & planning principles for role boundaries, explicit instructions, input validation, decision logic and measurable outputs.",
       "keywords": [
         "brief",
         "intake",
@@ -376,14 +552,14 @@
         "scope",
         "requirements"
       ],
-      "focus": "confirmed inputs, assumptions, deliverables and decision points",
-      "promptRule": "Resolve confirmed inputs, assumptions, deliverables and decision points; remove decorative detail that does not help the brief."
+      "focus": "role boundaries, explicit instructions, input validation, decision logic and measurable outputs",
+      "promptRule": "Develop a reusable briefing & planning direction using role boundaries, explicit instructions, input validation, decision logic and measurable outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "research-synthesis",
       "domainId": "agents",
       "name": "Research & Synthesis",
-      "description": "Structured research, evidence synthesis and insight extraction.",
+      "description": "Universal research & synthesis principles for role boundaries, explicit instructions, input validation, decision logic and measurable outputs.",
       "keywords": [
         "research",
         "synthesis",
@@ -391,28 +567,28 @@
         "evidence",
         "analysis"
       ],
-      "focus": "source traceability, uncertainty labels and concise findings",
-      "promptRule": "Resolve source traceability, uncertainty labels and concise findings; remove decorative detail that does not help the brief."
+      "focus": "role boundaries, explicit instructions, input validation, decision logic and measurable outputs",
+      "promptRule": "Develop a reusable research & synthesis direction using role boundaries, explicit instructions, input validation, decision logic and measurable outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "creative-direction",
       "domainId": "agents",
       "name": "Creative Direction",
-      "description": "Art direction, ideation and concept development agents.",
+      "description": "Universal creative direction principles for role boundaries, explicit instructions, input validation, decision logic and measurable outputs.",
       "keywords": [
         "creative direction",
         "art direction",
         "concept",
         "ideation"
       ],
-      "focus": "a clear creative objective, reference boundaries and selection criteria",
-      "promptRule": "Resolve a clear creative objective, reference boundaries and selection criteria; remove decorative detail that does not help the brief."
+      "focus": "role boundaries, explicit instructions, input validation, decision logic and measurable outputs",
+      "promptRule": "Develop a reusable creative direction direction using role boundaries, explicit instructions, input validation, decision logic and measurable outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "production-operations",
       "domainId": "agents",
       "name": "Production & Operations",
-      "description": "Production planning, coordination and repeatable workflows.",
+      "description": "Universal production & operations principles for role boundaries, explicit instructions, input validation, decision logic and measurable outputs.",
       "keywords": [
         "production",
         "operations",
@@ -420,14 +596,14 @@
         "handoff",
         "project"
       ],
-      "focus": "owners, dependencies, checkpoints and handoff outputs",
-      "promptRule": "Resolve owners, dependencies, checkpoints and handoff outputs; remove decorative detail that does not help the brief."
+      "focus": "role boundaries, explicit instructions, input validation, decision logic and measurable outputs",
+      "promptRule": "Develop a reusable production & operations direction using role boundaries, explicit instructions, input validation, decision logic and measurable outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "prompt-engineering",
       "domainId": "agents",
       "name": "Prompt Engineering",
-      "description": "Prompt design, testing and model-aware instruction sets.",
+      "description": "Universal prompt engineering principles for role boundaries, explicit instructions, input validation, decision logic and measurable outputs.",
       "keywords": [
         "prompt",
         "instruction",
@@ -435,14 +611,14 @@
         "template",
         "model"
       ],
-      "focus": "explicit variables, precedence rules and testable output criteria",
-      "promptRule": "Resolve explicit variables, precedence rules and testable output criteria; remove decorative detail that does not help the brief."
+      "focus": "role boundaries, explicit instructions, input validation, decision logic and measurable outputs",
+      "promptRule": "Develop a reusable prompt engineering direction using role boundaries, explicit instructions, input validation, decision logic and measurable outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "evaluation-qa",
       "domainId": "agents",
       "name": "Evaluation & Quality Assurance",
-      "description": "Review, evaluation, validation and quality-control agents.",
+      "description": "Universal evaluation & quality assurance principles for role boundaries, explicit instructions, input validation, decision logic and measurable outputs.",
       "keywords": [
         "evaluation",
         "quality",
@@ -451,14 +627,14 @@
         "validation",
         "audit"
       ],
-      "focus": "measurable acceptance criteria, failure cases and revision actions",
-      "promptRule": "Resolve measurable acceptance criteria, failure cases and revision actions; remove decorative detail that does not help the brief."
+      "focus": "role boundaries, explicit instructions, input validation, decision logic and measurable outputs",
+      "promptRule": "Develop a reusable evaluation & quality assurance direction using role boundaries, explicit instructions, input validation, decision logic and measurable outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "automation-tool-use",
       "domainId": "agents",
       "name": "Automation & Tool Use",
-      "description": "Tool-enabled workflows and safe action orchestration.",
+      "description": "Universal automation & tool use principles for role boundaries, explicit instructions, input validation, decision logic and measurable outputs.",
       "keywords": [
         "automation",
         "tool",
@@ -466,28 +642,28 @@
         "action",
         "integration"
       ],
-      "focus": "permitted actions, required confirmations and recovery behaviour",
-      "promptRule": "Resolve permitted actions, required confirmations and recovery behaviour; remove decorative detail that does not help the brief."
+      "focus": "role boundaries, explicit instructions, input validation, decision logic and measurable outputs",
+      "promptRule": "Develop a reusable automation & tool use direction using role boundaries, explicit instructions, input validation, decision logic and measurable outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "multi-agent-systems",
       "domainId": "agents",
       "name": "Multi-agent Systems",
-      "description": "Role orchestration, delegation and coordinated agent teams.",
+      "description": "Universal multi-agent systems principles for role boundaries, explicit instructions, input validation, decision logic and measurable outputs.",
       "keywords": [
         "multi-agent",
         "orchestration",
         "delegation",
         "agent team"
       ],
-      "focus": "non-overlapping responsibilities, shared state and escalation rules",
-      "promptRule": "Resolve non-overlapping responsibilities, shared state and escalation rules; remove decorative detail that does not help the brief."
+      "focus": "role boundaries, explicit instructions, input validation, decision logic and measurable outputs",
+      "promptRule": "Develop a reusable multi-agent systems direction using role boundaries, explicit instructions, input validation, decision logic and measurable outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "wood-timber",
       "domainId": "materials",
       "name": "Wood & Timber",
-      "description": "Solid timber, veneer, plywood, grain and engineered wood.",
+      "description": "Universal wood & timber principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
       "keywords": [
         "wood",
         "timber",
@@ -499,14 +675,14 @@
         "veneer",
         "woodgrain"
       ],
-      "focus": "grain direction, pores, end-grain behaviour and finish absorption must agree with the material",
-      "promptRule": "Resolve grain direction, pores, end-grain behaviour and finish absorption must agree with the material; remove decorative detail that does not help the brief."
+      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
+      "promptRule": "Develop a reusable wood & timber direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "metals-alloys",
       "domainId": "materials",
       "name": "Metals & Alloys",
-      "description": "Ferrous and non-ferrous metals, alloys and finishes.",
+      "description": "Universal metals & alloys principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
       "keywords": [
         "metal",
         "steel",
@@ -522,14 +698,14 @@
         "anodised",
         "anodized"
       ],
-      "focus": "separate metallic reflectance from surface colour and keep machining or oxidation direction coherent",
-      "promptRule": "Resolve separate metallic reflectance from surface colour and keep machining or oxidation direction coherent; remove decorative detail that does not help the brief."
+      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
+      "promptRule": "Develop a reusable metals & alloys direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "fibres-textiles",
       "domainId": "materials",
       "name": "Fibres & Textiles",
-      "description": "Woven, knitted and non-woven fabrics, yarns and technical fibres.",
+      "description": "Universal fibres & textiles principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
       "keywords": [
         "fibre",
         "fiber",
@@ -543,14 +719,14 @@
         "silk",
         "carbon fibre"
       ],
-      "focus": "show thread scale, weave structure, fibre tension and directional sheen",
-      "promptRule": "Resolve show thread scale, weave structure, fibre tension and directional sheen; remove decorative detail that does not help the brief."
+      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
+      "promptRule": "Develop a reusable fibres & textiles direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "stone-mineral",
       "domainId": "materials",
       "name": "Stone & Minerals",
-      "description": "Stone, concrete, mineral surfaces and geological materials.",
+      "description": "Universal stone & minerals principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
       "keywords": [
         "stone",
         "marble",
@@ -563,14 +739,14 @@
         "sediment",
         "quartz"
       ],
-      "focus": "keep grain size, strata, inclusions and fracture logic consistent with the source material",
-      "promptRule": "Resolve keep grain size, strata, inclusions and fracture logic consistent with the source material; remove decorative detail that does not help the brief."
+      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
+      "promptRule": "Develop a reusable stone & minerals direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "glass-ceramics",
       "domainId": "materials",
       "name": "Glass & Ceramics",
-      "description": "Glass, glaze, porcelain, clay and fired ceramic surfaces.",
+      "description": "Universal glass & ceramics principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
       "keywords": [
         "glass",
         "ceramic",
@@ -581,14 +757,14 @@
         "clay",
         "borosilicate"
       ],
-      "focus": "distinguish transmission, refraction, glaze thickness and surface reflection",
-      "promptRule": "Resolve distinguish transmission, refraction, glaze thickness and surface reflection; remove decorative detail that does not help the brief."
+      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
+      "promptRule": "Develop a reusable glass & ceramics direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "polymers-rubber",
       "domainId": "materials",
       "name": "Polymers & Rubber",
-      "description": "Plastics, resins, elastomers, silicone and moulded polymers.",
+      "description": "Universal polymers & rubber principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
       "keywords": [
         "polymer",
         "plastic",
@@ -601,14 +777,14 @@
         "moulded",
         "molded"
       ],
-      "focus": "account for mould seams, specular width, elasticity and translucency only where physically appropriate",
-      "promptRule": "Resolve account for mould seams, specular width, elasticity and translucency only where physically appropriate; remove decorative detail that does not help the brief."
+      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
+      "promptRule": "Develop a reusable polymers & rubber direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "paper-leather",
       "domainId": "materials",
       "name": "Paper, Board & Leather",
-      "description": "Paper, card, board, hide and leather surfaces.",
+      "description": "Universal paper, board & leather principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
       "keywords": [
         "paper",
         "card",
@@ -619,14 +795,14 @@
         "pulp",
         "cardboard"
       ],
-      "focus": "show fibre direction, edge behaviour, grain, compression and coating response",
-      "promptRule": "Resolve show fibre direction, edge behaviour, grain, compression and coating response; remove decorative detail that does not help the brief."
+      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
+      "promptRule": "Develop a reusable paper, board & leather direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "composites-finishes",
       "domainId": "materials",
       "name": "Composites & Finishes",
-      "description": "Composite laminates, coatings, sealers and applied finishes.",
+      "description": "Universal composites & finishes principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
       "keywords": [
         "composite",
         "carbon-fibre",
@@ -638,14 +814,14 @@
         "patina",
         "laminate"
       ],
-      "focus": "make layer order, substrate, finish thickness and wear transitions explicit",
-      "promptRule": "Resolve make layer order, substrate, finish thickness and wear transitions explicit; remove decorative detail that does not help the brief."
+      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
+      "promptRule": "Develop a reusable composites & finishes direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "wood-grain",
       "domainId": "textures",
       "name": "Wood Grain & Timber",
-      "description": "Procedural and scanned wood grain, pores and timber cuts.",
+      "description": "Universal wood grain & timber principles for pattern scale, repetition, directional structure, surface variation and seamless continuity.",
       "keywords": [
         "wood",
         "timber",
@@ -654,14 +830,14 @@
         "walnut",
         "veneer"
       ],
-      "focus": "maintain fibre direction, believable growth variation and seamless grain continuity",
-      "promptRule": "Resolve maintain fibre direction, believable growth variation and seamless grain continuity; remove decorative detail that does not help the brief."
+      "focus": "pattern scale, repetition, directional structure, surface variation and seamless continuity",
+      "promptRule": "Develop a reusable wood grain & timber direction using pattern scale, repetition, directional structure, surface variation and seamless continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "metal-surfaces",
       "domainId": "textures",
       "name": "Metal Surface Textures",
-      "description": "Brushed, cast, machined, oxidised and coated metals.",
+      "description": "Universal metal surface textures principles for pattern scale, repetition, directional structure, surface variation and seamless continuity.",
       "keywords": [
         "metal",
         "steel",
@@ -673,14 +849,14 @@
         "oxidized",
         "machined"
       ],
-      "focus": "keep directional marks, anisotropy and wear scale aligned with manufacturing process",
-      "promptRule": "Resolve keep directional marks, anisotropy and wear scale aligned with manufacturing process; remove decorative detail that does not help the brief."
+      "focus": "pattern scale, repetition, directional structure, surface variation and seamless continuity",
+      "promptRule": "Develop a reusable metal surface textures direction using pattern scale, repetition, directional structure, surface variation and seamless continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "stone-concrete",
       "domainId": "textures",
       "name": "Stone & Concrete",
-      "description": "Mineral, aggregate, concrete and geological textures.",
+      "description": "Universal stone & concrete principles for pattern scale, repetition, directional structure, surface variation and seamless continuity.",
       "keywords": [
         "stone",
         "concrete",
@@ -691,14 +867,14 @@
         "aggregate",
         "rock"
       ],
-      "focus": "preserve natural scale variation and avoid repeated clusters or baked lighting",
-      "promptRule": "Resolve preserve natural scale variation and avoid repeated clusters or baked lighting; remove decorative detail that does not help the brief."
+      "focus": "pattern scale, repetition, directional structure, surface variation and seamless continuity",
+      "promptRule": "Develop a reusable stone & concrete direction using pattern scale, repetition, directional structure, surface variation and seamless continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "textiles-fibres",
       "domainId": "textures",
       "name": "Textiles & Fibres",
-      "description": "Woven, knitted, felted and fibrous patterns.",
+      "description": "Universal textiles & fibres principles for pattern scale, repetition, directional structure, surface variation and seamless continuity.",
       "keywords": [
         "textile",
         "fabric",
@@ -710,14 +886,14 @@
         "felt",
         "weave"
       ],
-      "focus": "make yarn thickness, weave repeat, fibre direction and edge continuity consistent",
-      "promptRule": "Resolve make yarn thickness, weave repeat, fibre direction and edge continuity consistent; remove decorative detail that does not help the brief."
+      "focus": "pattern scale, repetition, directional structure, surface variation and seamless continuity",
+      "promptRule": "Develop a reusable textiles & fibres direction using pattern scale, repetition, directional structure, surface variation and seamless continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "organic-natural",
       "domainId": "textures",
       "name": "Organic & Natural Surfaces",
-      "description": "Bark, skin, foliage, soil and biological surfaces.",
+      "description": "Universal organic & natural surfaces principles for pattern scale, repetition, directional structure, surface variation and seamless continuity.",
       "keywords": [
         "organic",
         "natural",
@@ -729,14 +905,14 @@
         "biological",
         "plant"
       ],
-      "focus": "retain irregular microstructure and natural scale cues",
-      "promptRule": "Resolve retain irregular microstructure and natural scale cues; remove decorative detail that does not help the brief."
+      "focus": "pattern scale, repetition, directional structure, surface variation and seamless continuity",
+      "promptRule": "Develop a reusable organic & natural surfaces direction using pattern scale, repetition, directional structure, surface variation and seamless continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "pattern-ornament",
       "domainId": "textures",
       "name": "Pattern & Ornament",
-      "description": "Repeating decorative systems, motifs and surface graphics.",
+      "description": "Universal pattern & ornament principles for pattern scale, repetition, directional structure, surface variation and seamless continuity.",
       "keywords": [
         "pattern",
         "ornament",
@@ -746,14 +922,14 @@
         "tile",
         "geometric"
       ],
-      "focus": "define repeat unit, symmetry logic and edge registration before adding detail",
-      "promptRule": "Resolve define repeat unit, symmetry logic and edge registration before adding detail; remove decorative detail that does not help the brief."
+      "focus": "pattern scale, repetition, directional structure, surface variation and seamless continuity",
+      "promptRule": "Develop a reusable pattern & ornament direction using pattern scale, repetition, directional structure, surface variation and seamless continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "weathering-grunge",
       "domainId": "textures",
       "name": "Weathering & Imperfections",
-      "description": "Wear, abrasion, corrosion, dirt and distressed surfaces.",
+      "description": "Universal weathering & imperfections principles for pattern scale, repetition, directional structure, surface variation and seamless continuity.",
       "keywords": [
         "weather",
         "weathered",
@@ -765,14 +941,14 @@
         "worn",
         "patina"
       ],
-      "focus": "place wear according to contact, exposure and material weakness rather than random decoration",
-      "promptRule": "Resolve place wear according to contact, exposure and material weakness rather than random decoration; remove decorative detail that does not help the brief."
+      "focus": "pattern scale, repetition, directional structure, surface variation and seamless continuity",
+      "promptRule": "Develop a reusable weathering & imperfections direction using pattern scale, repetition, directional structure, surface variation and seamless continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "pbr-seamless",
       "domainId": "textures",
       "name": "PBR Maps & Seamless Sets",
-      "description": "Seamless tiles and physically based texture map families.",
+      "description": "Universal pbr maps & seamless sets principles for pattern scale, repetition, directional structure, surface variation and seamless continuity.",
       "keywords": [
         "pbr",
         "seamless",
@@ -784,14 +960,14 @@
         "texture set",
         "map"
       ],
-      "focus": "state map purpose, channel convention, texel scale and edge continuity",
-      "promptRule": "Resolve state map purpose, channel convention, texel scale and edge continuity; remove decorative detail that does not help the brief."
+      "focus": "pattern scale, repetition, directional structure, surface variation and seamless continuity",
+      "promptRule": "Develop a reusable pbr maps & seamless sets direction using pattern scale, repetition, directional structure, surface variation and seamless continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "lighting-illumination",
       "domainId": "effects",
       "name": "Lighting & Illumination",
-      "description": "Key, fill, rim, practical and stylised light behaviour.",
+      "description": "Universal lighting & illumination principles for light behaviour, optical coherence, atmospheric depth and controlled post-processing.",
       "keywords": [
         "lighting",
         "light",
@@ -801,14 +977,14 @@
         "shadow",
         "flare"
       ],
-      "focus": "define source size, direction, falloff and colour interaction",
-      "promptRule": "Resolve define source size, direction, falloff and colour interaction; remove decorative detail that does not help the brief."
+      "focus": "light behaviour, optical coherence, atmospheric depth and controlled post-processing",
+      "promptRule": "Develop a reusable lighting & illumination direction using light behaviour, optical coherence, atmospheric depth and controlled post-processing. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "atmosphere-volumetrics",
       "domainId": "effects",
       "name": "Atmosphere & Volumetrics",
-      "description": "Fog, mist, haze, smoke volume and light scattering.",
+      "description": "Universal atmosphere & volumetrics principles for light behaviour, optical coherence, atmospheric depth and controlled post-processing.",
       "keywords": [
         "volumetric",
         "atmosphere",
@@ -819,14 +995,14 @@
         "shaft",
         "god ray"
       ],
-      "focus": "control density, depth falloff and occlusion so atmosphere supports rather than obscures",
-      "promptRule": "Resolve control density, depth falloff and occlusion so atmosphere supports rather than obscures; remove decorative detail that does not help the brief."
+      "focus": "light behaviour, optical coherence, atmospheric depth and controlled post-processing",
+      "promptRule": "Develop a reusable atmosphere & volumetrics direction using light behaviour, optical coherence, atmospheric depth and controlled post-processing. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "particles-fluids",
       "domainId": "effects",
       "name": "Particles & Fluids",
-      "description": "Particle fields, sprays, splashes, fluid motion and simulations.",
+      "description": "Universal particles & fluids principles for light behaviour, optical coherence, atmospheric depth and controlled post-processing.",
       "keywords": [
         "particle",
         "fluid",
@@ -836,14 +1012,14 @@
         "simulation",
         "liquid"
       ],
-      "focus": "describe emitter behaviour, scale distribution, velocity and environmental interaction",
-      "promptRule": "Resolve describe emitter behaviour, scale distribution, velocity and environmental interaction; remove decorative detail that does not help the brief."
+      "focus": "light behaviour, optical coherence, atmospheric depth and controlled post-processing",
+      "promptRule": "Develop a reusable particles & fluids direction using light behaviour, optical coherence, atmospheric depth and controlled post-processing. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "fire-smoke-energy",
       "domainId": "effects",
       "name": "Fire, Smoke & Energy",
-      "description": "Fire, embers, electrical arcs, plasma and energetic phenomena.",
+      "description": "Universal fire, smoke & energy principles for light behaviour, optical coherence, atmospheric depth and controlled post-processing.",
       "keywords": [
         "fire",
         "smoke",
@@ -854,14 +1030,14 @@
         "plasma",
         "lightning"
       ],
-      "focus": "separate source, core, falloff and secondary illumination",
-      "promptRule": "Resolve separate source, core, falloff and secondary illumination; remove decorative detail that does not help the brief."
+      "focus": "light behaviour, optical coherence, atmospheric depth and controlled post-processing",
+      "promptRule": "Develop a reusable fire, smoke & energy direction using light behaviour, optical coherence, atmospheric depth and controlled post-processing. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "weather-environment",
       "domainId": "effects",
       "name": "Weather & Environmental FX",
-      "description": "Rain, snow, wind, storms and environmental motion.",
+      "description": "Universal weather & environmental fx principles for light behaviour, optical coherence, atmospheric depth and controlled post-processing.",
       "keywords": [
         "weather",
         "rain",
@@ -872,14 +1048,14 @@
         "cloud",
         "wave"
       ],
-      "focus": "make direction, scale, density and environmental response consistent",
-      "promptRule": "Resolve make direction, scale, density and environmental response consistent; remove decorative detail that does not help the brief."
+      "focus": "light behaviour, optical coherence, atmospheric depth and controlled post-processing",
+      "promptRule": "Develop a reusable weather & environmental fx direction using light behaviour, optical coherence, atmospheric depth and controlled post-processing. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "optics-lens",
       "domainId": "effects",
       "name": "Optical & Lens Effects",
-      "description": "Refraction, diffraction, lens response, distortion and bokeh.",
+      "description": "Universal optical & lens effects principles for light behaviour, optical coherence, atmospheric depth and controlled post-processing.",
       "keywords": [
         "optical",
         "lens",
@@ -890,14 +1066,14 @@
         "distortion",
         "prism"
       ],
-      "focus": "tie optical behaviour to lens position, focal depth and plausible light paths",
-      "promptRule": "Resolve tie optical behaviour to lens position, focal depth and plausible light paths; remove decorative detail that does not help the brief."
+      "focus": "light behaviour, optical coherence, atmospheric depth and controlled post-processing",
+      "promptRule": "Develop a reusable optical & lens effects direction using light behaviour, optical coherence, atmospheric depth and controlled post-processing. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "motion-glitch",
       "domainId": "effects",
       "name": "Motion, Speed & Digital Glitch",
-      "description": "Motion blur, time effects, scan errors and digital disruption.",
+      "description": "Universal motion, speed & digital glitch principles for light behaviour, optical coherence, atmospheric depth and controlled post-processing.",
       "keywords": [
         "motion blur",
         "speed",
@@ -907,14 +1083,14 @@
         "stutter",
         "temporal"
       ],
-      "focus": "define timing, direction and affected image regions while keeping the subject readable",
-      "promptRule": "Resolve define timing, direction and affected image regions while keeping the subject readable; remove decorative detail that does not help the brief."
+      "focus": "light behaviour, optical coherence, atmospheric depth and controlled post-processing",
+      "promptRule": "Develop a reusable motion, speed & digital glitch direction using light behaviour, optical coherence, atmospheric depth and controlled post-processing. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "compositing-stylised",
       "domainId": "effects",
       "name": "Compositing & Stylised FX",
-      "description": "Layered composites, transitions and designed visual treatments.",
+      "description": "Universal compositing & stylised fx principles for light behaviour, optical coherence, atmospheric depth and controlled post-processing.",
       "keywords": [
         "composit",
         "transition",
@@ -924,277 +1100,149 @@
         "screen blend",
         "matte"
       ],
-      "focus": "specify layer order, blend behaviour, edge integration and delivery context",
-      "promptRule": "Resolve specify layer order, blend behaviour, edge integration and delivery context; remove decorative detail that does not help the brief."
+      "focus": "light behaviour, optical coherence, atmospheric depth and controlled post-processing",
+      "promptRule": "Develop a reusable compositing & stylised fx direction using light behaviour, optical coherence, atmospheric depth and controlled post-processing. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
-      "id": "product-industrial",
+      "id": "industrial-design",
       "domainId": "3d-objects",
-      "name": "Product & Industrial Objects",
-      "description": "Designed products, functional objects and industrial components.",
+      "name": "Industrial Design",
+      "description": "Product architecture, user needs, function, ergonomics, manufacturability and assembly.",
+      "keywords": [
+        "industrial",
+        "design"
+      ],
+      "focus": "product architecture, user needs, function, ergonomics, manufacturability and assembly.",
+      "promptRule": "Apply product architecture, user needs, function, ergonomics, manufacturability and assembly. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "product-form-development",
+      "domainId": "3d-objects",
+      "name": "Product Form & Development",
+      "description": "Primary volumes, proportion, design iteration, interfaces and coherent product language.",
       "keywords": [
         "product",
-        "industrial",
-        "device",
-        "lamp",
-        "recorder",
-        "tool",
-        "equipment"
+        "form",
+        "development"
       ],
-      "focus": "define dimensions, functional interfaces, part boundaries and manufacturing logic",
-      "promptRule": "Resolve define dimensions, functional interfaces, part boundaries and manufacturing logic; remove decorative detail that does not help the brief."
+      "focus": "primary volumes, proportion, design iteration, interfaces and coherent product language.",
+      "promptRule": "Apply primary volumes, proportion, design iteration, interfaces and coherent product language. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
     },
     {
-      "id": "hard-surface-mechanical",
+      "id": "furniture-lighting",
       "domainId": "3d-objects",
-      "name": "Hard-surface & Mechanical",
-      "description": "Mechanical assemblies, engineered forms and hard-surface modelling.",
-      "keywords": [
-        "hard-surface",
-        "mechanical",
-        "assembly",
-        "engine",
-        "gear",
-        "robot",
-        "machine"
-      ],
-      "focus": "maintain bevel consistency, part hierarchy and plausible mechanical clearances",
-      "promptRule": "Resolve maintain bevel consistency, part hierarchy and plausible mechanical clearances; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "furniture-interiors",
-      "domainId": "3d-objects",
-      "name": "Furniture & Interior Objects",
-      "description": "Furniture, fixtures, lighting and interior objects.",
+      "name": "Furniture & Lighting",
+      "description": "Human scale, structural logic, ergonomics, stability, illumination and material construction.",
       "keywords": [
         "furniture",
-        "chair",
-        "table",
-        "lamp",
-        "interior",
-        "sofa",
-        "shelving"
+        "lighting"
       ],
-      "focus": "balance ergonomics, joinery, structural thickness and contact with the floor or wall",
-      "promptRule": "Resolve balance ergonomics, joinery, structural thickness and contact with the floor or wall; remove decorative detail that does not help the brief."
+      "focus": "human scale, structural logic, ergonomics, stability, illumination and material construction.",
+      "promptRule": "Apply human scale, structural logic, ergonomics, stability, illumination and material construction. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
     },
     {
-      "id": "vehicles-transport",
+      "id": "sculptural-forms",
       "domainId": "3d-objects",
-      "name": "Vehicles & Transport",
-      "description": "Automotive, rail, aviation and mobility assets.",
+      "name": "Sculptural Forms",
+      "description": "Mass, void, balance, silhouette, surface continuity and spatial presence.",
       "keywords": [
-        "vehicle",
-        "automotive",
-        "car",
-        "motorcycle",
-        "train",
-        "aircraft",
-        "transport"
-      ],
-      "focus": "preserve wheelbase, functional openings, scale cues and coherent panel construction",
-      "promptRule": "Resolve preserve wheelbase, functional openings, scale cues and coherent panel construction; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "3d-character-creature",
-      "domainId": "3d-objects",
-      "name": "Characters & Creatures",
-      "description": "Digital characters, anatomy, creatures and sculpted figures.",
-      "keywords": [
-        "character",
-        "creature",
-        "anatomy",
-        "figure",
-        "humanoid",
-        "beast"
-      ],
-      "focus": "prioritise silhouette, anatomical landmarks, deformation zones and surface transitions",
-      "promptRule": "Resolve prioritise silhouette, anatomical landmarks, deformation zones and surface transitions; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "props-collectibles",
-      "domainId": "3d-objects",
-      "name": "Props, Toys & Collectibles",
-      "description": "Hero props, toys, miniatures, figures and display pieces.",
-      "keywords": [
-        "prop",
-        "toy",
-        "collectible",
-        "figure",
-        "miniature",
-        "vinyl",
-        "plush"
-      ],
-      "focus": "make assembly seams, scale, display stance and tactile materials intentional",
-      "promptRule": "Resolve make assembly seams, scale, display stance and tactile materials intentional; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "architecture-structures",
-      "domainId": "3d-objects",
-      "name": "Architecture & Structures",
-      "description": "Architectural models, structural assemblies and spatial assets.",
-      "keywords": [
-        "architecture",
-        "building",
-        "structure",
-        "modular",
-        "facade",
-        "façade"
-      ],
-      "focus": "keep scale, structural logic, circulation and component alignment coherent",
-      "promptRule": "Resolve keep scale, structural logic, circulation and component alignment coherent; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "procedural-organic",
-      "domainId": "3d-objects",
-      "name": "Procedural & Organic Forms",
-      "description": "Parametric objects, abstract forms and organic sculptural assets.",
-      "keywords": [
-        "procedural",
-        "organic",
         "sculptural",
+        "forms"
+      ],
+      "focus": "mass, void, balance, silhouette, surface continuity and spatial presence.",
+      "promptRule": "Apply mass, void, balance, silhouette, surface continuity and spatial presence. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "architectural-objects",
+      "domainId": "3d-objects",
+      "name": "Architectural Objects",
+      "description": "Scale, structural expression, modular logic, spatial relationships and construction detail.",
+      "keywords": [
+        "architectural",
+        "objects"
+      ],
+      "focus": "scale, structural expression, modular logic, spatial relationships and construction detail.",
+      "promptRule": "Apply scale, structural expression, modular logic, spatial relationships and construction detail. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "material-surface-design",
+      "domainId": "3d-objects",
+      "name": "Material & Surface Design",
+      "description": "Surface response, finish transitions, edge treatment, wear logic and physical plausibility.",
+      "keywords": [
+        "material",
+        "surface",
+        "design"
+      ],
+      "focus": "surface response, finish transitions, edge treatment, wear logic and physical plausibility.",
+      "promptRule": "Apply surface response, finish transitions, edge treatment, wear logic and physical plausibility. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "3d-modelling-geometry",
+      "domainId": "3d-objects",
+      "name": "3D Modelling & Geometry",
+      "description": "Topology, subdivision, hard-surface control, edge flow and geometric efficiency.",
+      "keywords": [
+        "modelling",
+        "geometry"
+      ],
+      "focus": "topology, subdivision, hard-surface control, edge flow and geometric efficiency.",
+      "promptRule": "Apply topology, subdivision, hard-surface control, edge flow and geometric efficiency. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "3d-rendering-visualisation",
+      "domainId": "3d-objects",
+      "name": "3D Rendering & Visualisation",
+      "description": "Camera, lighting, physically based materials, staging and render optimisation.",
+      "keywords": [
+        "rendering",
+        "visualisation"
+      ],
+      "focus": "camera, lighting, physically based materials, staging and render optimisation.",
+      "promptRule": "Apply camera, lighting, physically based materials, staging and render optimisation. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "mechanical-functional-objects",
+      "domainId": "3d-objects",
+      "name": "Mechanical & Functional Objects",
+      "description": "Part hierarchy, tolerances, joints, motion, clearances and functional construction.",
+      "keywords": [
+        "mechanical",
+        "functional",
+        "objects"
+      ],
+      "focus": "part hierarchy, tolerances, joints, motion, clearances and functional construction.",
+      "promptRule": "Apply part hierarchy, tolerances, joints, motion, clearances and functional construction. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "abstract-3d-forms",
+      "domainId": "3d-objects",
+      "name": "Abstract 3D Forms",
+      "description": "Parametric geometry, repetition, deformation, proportion and formal experimentation.",
+      "keywords": [
         "abstract",
-        "parametric",
-        "generative"
+        "forms"
       ],
-      "focus": "preserve design rules, surface continuity and controlled variation through the form",
-      "promptRule": "Resolve preserve design rules, surface continuity and controlled variation through the form; remove decorative detail that does not help the brief."
+      "focus": "parametric geometry, repetition, deformation, proportion and formal experimentation.",
+      "promptRule": "Apply parametric geometry, repetition, deformation, proportion and formal experimentation. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
     },
     {
-      "id": "brand-identity",
-      "domainId": "design",
-      "name": "Brand Identity & Systems",
-      "description": "Identity systems, logo applications, brand assets and guidelines.",
+      "id": "digital-objects",
+      "domainId": "3d-objects",
+      "name": "Digital Objects",
+      "description": "Virtual asset structure, dimensional consistency, optimisation and presentation readiness.",
       "keywords": [
-        "brand identity",
-        "identity system",
-        "logo",
-        "brand",
-        "visual identity",
-        "lockup"
+        "digital",
+        "objects"
       ],
-      "focus": "define brand idea, hierarchy, typography, colour roles and scalable touchpoint rules",
-      "promptRule": "Resolve define brand idea, hierarchy, typography, colour roles and scalable touchpoint rules; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "graphic-editorial",
-      "domainId": "design",
-      "name": "Graphic & Editorial Design",
-      "description": "Editorial layouts, publications, grids and graphic systems.",
-      "keywords": [
-        "editorial",
-        "layout",
-        "publication",
-        "grid",
-        "magazine",
-        "brochure"
-      ],
-      "focus": "set a clear grid, reading sequence, contrast and typographic hierarchy",
-      "promptRule": "Resolve set a clear grid, reading sequence, contrast and typographic hierarchy; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "typography-lettering",
-      "domainId": "design",
-      "name": "Typography & Lettering",
-      "description": "Type systems, lettering, logotypes and typographic specimens.",
-      "keywords": [
-        "typography",
-        "type",
-        "lettering",
-        "font",
-        "wordmark",
-        "typeface"
-      ],
-      "focus": "treat letterform rhythm, spacing, scale and legibility as structural decisions",
-      "promptRule": "Resolve treat letterform rhythm, spacing, scale and legibility as structural decisions; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "packaging",
-      "domainId": "design",
-      "name": "Packaging & Product Graphics",
-      "description": "Packaging families, labels, retail systems and print production.",
-      "keywords": [
-        "packaging",
-        "label",
-        "carton",
-        "box",
-        "sleeve",
-        "bottle"
-      ],
-      "focus": "specify dieline logic, hierarchy, substrate, print finish and shelf readability",
-      "promptRule": "Resolve specify dieline logic, hierarchy, substrate, print finish and shelf readability; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "digital-ui",
-      "domainId": "design",
-      "name": "Digital & Interface Design",
-      "description": "Web layouts, UI systems, dashboards and interaction design.",
-      "keywords": [
-        "web",
-        "ui",
-        "interface",
-        "dashboard",
-        "app",
-        "screen",
-        "digital"
-      ],
-      "focus": "define states, responsive behaviour, component consistency and accessible contrast",
-      "promptRule": "Resolve define states, responsive behaviour, component consistency and accessible contrast; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "campaign-advertising",
-      "domainId": "design",
-      "name": "Campaigns & Advertising",
-      "description": "Campaign key visuals, advertising systems and launch materials.",
-      "keywords": [
-        "campaign",
-        "advertising",
-        "advert",
-        "launch",
-        "promotion"
-      ],
-      "focus": "make the proposition immediate and preserve a message-to-image hierarchy",
-      "promptRule": "Resolve make the proposition immediate and preserve a message-to-image hierarchy; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "apparel-merch",
-      "domainId": "design",
-      "name": "Fashion, Apparel & Merchandise",
-      "description": "Garment graphics, apparel systems and merchandise design.",
-      "keywords": [
-        "apparel",
-        "fashion",
-        "garment",
-        "streetwear",
-        "merch",
-        "t-shirt",
-        "textile"
-      ],
-      "focus": "respect garment construction, print placement, scale and production constraints",
-      "promptRule": "Resolve respect garment construction, print placement, scale and production constraints; remove decorative detail that does not help the brief."
-    },
-    {
-      "id": "data-signage",
-      "domainId": "design",
-      "name": "Information, Data & Signage",
-      "description": "Wayfinding, information graphics, charts and environmental graphics.",
-      "keywords": [
-        "wayfinding",
-        "signage",
-        "information",
-        "data",
-        "chart",
-        "infographic",
-        "map"
-      ],
-      "focus": "prioritise wayfinding clarity, viewing distance, contrast and consistent information encoding",
-      "promptRule": "Resolve prioritise wayfinding clarity, viewing distance, contrast and consistent information encoding; remove decorative detail that does not help the brief."
+      "focus": "virtual asset structure, dimensional consistency, optimisation and presentation readiness.",
+      "promptRule": "Apply virtual asset structure, dimensional consistency, optimisation and presentation readiness. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
     },
     {
       "id": "architecture-urban",
       "domainId": "worlds",
       "name": "Architecture & Urban Environments",
-      "description": "Buildings, infrastructure, streets and urban systems.",
+      "description": "Universal architecture & urban environments principles for spatial logic, scale relationships, environmental systems and visual continuity.",
       "keywords": [
         "architecture",
         "urban",
@@ -1204,14 +1252,14 @@
         "infrastructure",
         "station"
       ],
-      "focus": "show circulation, structural logic, scale references and relationships between built forms",
-      "promptRule": "Resolve show circulation, structural logic, scale references and relationships between built forms; remove decorative detail that does not help the brief."
+      "focus": "spatial logic, scale relationships, environmental systems and visual continuity",
+      "promptRule": "Develop a reusable architecture & urban environments direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "natural-landscape",
       "domainId": "worlds",
       "name": "Natural Landscapes & Biomes",
-      "description": "Terrain, ecosystems, weather and natural environments.",
+      "description": "Universal natural landscapes & biomes principles for spatial logic, scale relationships, environmental systems and visual continuity.",
       "keywords": [
         "landscape",
         "forest",
@@ -1222,14 +1270,14 @@
         "wetland",
         "nature"
       ],
-      "focus": "connect terrain, climate, vegetation and atmospheric conditions into one coherent ecology",
-      "promptRule": "Resolve connect terrain, climate, vegetation and atmospheric conditions into one coherent ecology; remove decorative detail that does not help the brief."
+      "focus": "spatial logic, scale relationships, environmental systems and visual continuity",
+      "promptRule": "Develop a reusable natural landscapes & biomes direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "sci-fi-space",
       "domainId": "worlds",
       "name": "Science Fiction & Space",
-      "description": "Futuristic settlements, spacecraft and speculative technology.",
+      "description": "Universal science fiction & space principles for spatial logic, scale relationships, environmental systems and visual continuity.",
       "keywords": [
         "sci-fi",
         "science fiction",
@@ -1240,14 +1288,14 @@
         "futuristic",
         "alien"
       ],
-      "focus": "make technology, scale and human use legible through construction and environmental cues",
-      "promptRule": "Resolve make technology, scale and human use legible through construction and environmental cues; remove decorative detail that does not help the brief."
+      "focus": "spatial logic, scale relationships, environmental systems and visual continuity",
+      "promptRule": "Develop a reusable science fiction & space direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "fantasy-mythic",
       "domainId": "worlds",
       "name": "Fantasy & Mythic Worlds",
-      "description": "Mythic landscapes, magical places and speculative cultures.",
+      "description": "Universal fantasy & mythic worlds principles for spatial logic, scale relationships, environmental systems and visual continuity.",
       "keywords": [
         "fantasy",
         "mythic",
@@ -1256,14 +1304,14 @@
         "enchanted",
         "folklore"
       ],
-      "focus": "define cultural logic, material language and environmental rules rather than relying on decoration",
-      "promptRule": "Resolve define cultural logic, material language and environmental rules rather than relying on decoration; remove decorative detail that does not help the brief."
+      "focus": "spatial logic, scale relationships, environmental systems and visual continuity",
+      "promptRule": "Develop a reusable fantasy & mythic worlds direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "historical-cultures",
       "domainId": "worlds",
       "name": "Historical & Cultural Settings",
-      "description": "Period environments, settlements and material culture.",
+      "description": "Universal historical & cultural settings principles for spatial logic, scale relationships, environmental systems and visual continuity.",
       "keywords": [
         "historical",
         "period",
@@ -1273,14 +1321,14 @@
         "civilization",
         "culture"
       ],
-      "focus": "keep architecture, tools, materials and settlement patterns consistent with the setting",
-      "promptRule": "Resolve keep architecture, tools, materials and settlement patterns consistent with the setting; remove decorative detail that does not help the brief."
+      "focus": "spatial logic, scale relationships, environmental systems and visual continuity",
+      "promptRule": "Develop a reusable historical & cultural settings direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "post-apocalyptic",
       "domainId": "worlds",
       "name": "Post-apocalyptic & Ruined Worlds",
-      "description": "Ruins, abandoned places and reclaimed infrastructure.",
+      "description": "Universal post-apocalyptic & ruined worlds principles for spatial logic, scale relationships, environmental systems and visual continuity.",
       "keywords": [
         "post-apocalyptic",
         "ruin",
@@ -1290,14 +1338,14 @@
         "derelict",
         "wasteland"
       ],
-      "focus": "show decay through erosion, repair, reuse and vegetation with a plausible timeline",
-      "promptRule": "Resolve show decay through erosion, repair, reuse and vegetation with a plausible timeline; remove decorative detail that does not help the brief."
+      "focus": "spatial logic, scale relationships, environmental systems and visual continuity",
+      "promptRule": "Develop a reusable post-apocalyptic & ruined worlds direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "aquatic-underwater",
       "domainId": "worlds",
       "name": "Aquatic & Underwater Environments",
-      "description": "Underwater habitats, oceans and submerged architecture.",
+      "description": "Universal aquatic & underwater environments principles for spatial logic, scale relationships, environmental systems and visual continuity.",
       "keywords": [
         "underwater",
         "aquatic",
@@ -1307,14 +1355,14 @@
         "coral",
         "marine"
       ],
-      "focus": "respect depth, pressure, visibility, light absorption and aquatic movement",
-      "promptRule": "Resolve respect depth, pressure, visibility, light absorption and aquatic movement; remove decorative detail that does not help the brief."
+      "focus": "spatial logic, scale relationships, environmental systems and visual continuity",
+      "promptRule": "Develop a reusable aquatic & underwater environments direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "game-film-environments",
       "domainId": "worlds",
       "name": "Game & Film Environments",
-      "description": "Playable spaces, narrative sets and production environments.",
+      "description": "Universal game & film environments principles for spatial logic, scale relationships, environmental systems and visual continuity.",
       "keywords": [
         "game environment",
         "film set",
@@ -1322,14 +1370,14 @@
         "set design",
         "location"
       ],
-      "focus": "create clear navigation, sightlines, playable spaces and narrative landmarks",
-      "promptRule": "Resolve create clear navigation, sightlines, playable spaces and narrative landmarks; remove decorative detail that does not help the brief."
+      "focus": "spatial logic, scale relationships, environmental systems and visual continuity",
+      "promptRule": "Develop a reusable game & film environments direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "composition-scoring",
       "domainId": "audio",
       "name": "Composition & Scoring",
-      "description": "Original music, themes, harmony and orchestration.",
+      "description": "Universal composition & scoring principles for frequency balance, rhythmic structure, timbre, dynamics and spatial placement.",
       "keywords": [
         "composition",
         "compose",
@@ -1339,14 +1387,14 @@
         "orchestration",
         "melody"
       ],
-      "focus": "state tempo, meter, tonal centre, motif development and structural arc",
-      "promptRule": "Resolve state tempo, meter, tonal centre, motif development and structural arc; remove decorative detail that does not help the brief."
+      "focus": "frequency balance, rhythmic structure, timbre, dynamics and spatial placement",
+      "promptRule": "Develop a reusable composition & scoring direction using frequency balance, rhythmic structure, timbre, dynamics and spatial placement. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "beatmaking-production",
       "domainId": "audio",
       "name": "Beatmaking & Music Production",
-      "description": "Beats, grooves, arrangement and production sound.",
+      "description": "Universal beatmaking & music production principles for frequency balance, rhythmic structure, timbre, dynamics and spatial placement.",
       "keywords": [
         "beat",
         "beatmaking",
@@ -1356,14 +1404,14 @@
         "hip-hop",
         "trap"
       ],
-      "focus": "define drum pocket, low-end relationship, transient shape and arrangement progression",
-      "promptRule": "Resolve define drum pocket, low-end relationship, transient shape and arrangement progression; remove decorative detail that does not help the brief."
+      "focus": "frequency balance, rhythmic structure, timbre, dynamics and spatial placement",
+      "promptRule": "Develop a reusable beatmaking & music production direction using frequency balance, rhythmic structure, timbre, dynamics and spatial placement. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "sound-design-fx",
       "domainId": "audio",
       "name": "Sound Design & Effects",
-      "description": "Designed sounds, transitions, impacts and sonic identities.",
+      "description": "Universal sound design & effects principles for frequency balance, rhythmic structure, timbre, dynamics and spatial placement.",
       "keywords": [
         "sound design",
         "sfx",
@@ -1373,14 +1421,14 @@
         "transition",
         "synth"
       ],
-      "focus": "specify source character, transient, tonal body, decay and mix position",
-      "promptRule": "Resolve specify source character, transient, tonal body, decay and mix position; remove decorative detail that does not help the brief."
+      "focus": "frequency balance, rhythmic structure, timbre, dynamics and spatial placement",
+      "promptRule": "Develop a reusable sound design & effects direction using frequency balance, rhythmic structure, timbre, dynamics and spatial placement. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "ambience-foley",
       "domainId": "audio",
       "name": "Ambience & Foley",
-      "description": "Environmental beds, foley, movement and tactile sound.",
+      "description": "Universal ambience & foley principles for frequency balance, rhythmic structure, timbre, dynamics and spatial placement.",
       "keywords": [
         "ambience",
         "ambiance",
@@ -1390,14 +1438,14 @@
         "footstep",
         "field recording"
       ],
-      "focus": "layer perspective, distance, movement and room response without masking foreground",
-      "promptRule": "Resolve layer perspective, distance, movement and room response without masking foreground; remove decorative detail that does not help the brief."
+      "focus": "frequency balance, rhythmic structure, timbre, dynamics and spatial placement",
+      "promptRule": "Develop a reusable ambience & foley direction using frequency balance, rhythmic structure, timbre, dynamics and spatial placement. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "voice-dialogue",
       "domainId": "audio",
       "name": "Voice & Dialogue",
-      "description": "Voice performance, dialogue, narration and character speech.",
+      "description": "Universal voice & dialogue principles for frequency balance, rhythmic structure, timbre, dynamics and spatial placement.",
       "keywords": [
         "voice",
         "dialogue",
@@ -1406,14 +1454,14 @@
         "vocal",
         "character voice"
       ],
-      "focus": "define delivery, proximity, articulation, emotional intent and intelligibility",
-      "promptRule": "Resolve define delivery, proximity, articulation, emotional intent and intelligibility; remove decorative detail that does not help the brief."
+      "focus": "frequency balance, rhythmic structure, timbre, dynamics and spatial placement",
+      "promptRule": "Develop a reusable voice & dialogue direction using frequency balance, rhythmic structure, timbre, dynamics and spatial placement. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "mixing-mastering",
       "domainId": "audio",
       "name": "Mixing & Mastering",
-      "description": "Mix balance, processing, loudness and final delivery.",
+      "description": "Universal mixing & mastering principles for frequency balance, rhythmic structure, timbre, dynamics and spatial placement.",
       "keywords": [
         "mix",
         "mixing",
@@ -1423,14 +1471,14 @@
         "compression",
         "loudness"
       ],
-      "focus": "set balance target, dynamic intent, translation checks and delivery format",
-      "promptRule": "Resolve set balance target, dynamic intent, translation checks and delivery format; remove decorative detail that does not help the brief."
+      "focus": "frequency balance, rhythmic structure, timbre, dynamics and spatial placement",
+      "promptRule": "Develop a reusable mixing & mastering direction using frequency balance, rhythmic structure, timbre, dynamics and spatial placement. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "audio-branding",
       "domainId": "audio",
       "name": "Audio Branding & Identity",
-      "description": "Sonic logos, brand sound and repeatable audio identity.",
+      "description": "Universal audio branding & identity principles for frequency balance, rhythmic structure, timbre, dynamics and spatial placement.",
       "keywords": [
         "audio brand",
         "sonic logo",
@@ -1438,14 +1486,14 @@
         "sonic identity",
         "brand sound"
       ],
-      "focus": "make the motif recognisable, short, repeatable and adaptable across playback contexts",
-      "promptRule": "Resolve make the motif recognisable, short, repeatable and adaptable across playback contexts; remove decorative detail that does not help the brief."
+      "focus": "frequency balance, rhythmic structure, timbre, dynamics and spatial placement",
+      "promptRule": "Develop a reusable audio branding & identity direction using frequency balance, rhythmic structure, timbre, dynamics and spatial placement. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "interactive-game-audio",
       "domainId": "audio",
       "name": "Interactive & Game Audio",
-      "description": "Adaptive music, game sound and spatial audio systems.",
+      "description": "Universal interactive & game audio principles for frequency balance, rhythmic structure, timbre, dynamics and spatial placement.",
       "keywords": [
         "interactive",
         "game audio",
@@ -1455,28 +1503,28 @@
         "trigger",
         "middleware"
       ],
-      "focus": "define event triggers, state transitions, spatial placement and variation rules",
-      "promptRule": "Resolve define event triggers, state transitions, spatial placement and variation rules; remove decorative detail that does not help the brief."
+      "focus": "frequency balance, rhythmic structure, timbre, dynamics and spatial placement",
+      "promptRule": "Develop a reusable interactive & game audio direction using frequency balance, rhythmic structure, timbre, dynamics and spatial placement. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "procedural-graphics",
       "domainId": "generative-systems",
       "name": "Procedural Graphics",
-      "description": "Rule-based graphic systems, layouts and pattern generation.",
+      "description": "Universal procedural graphics principles for parameter relationships, rule hierarchies, controlled variation and reproducible outputs.",
       "keywords": [
         "procedural graphics",
         "graphic generator",
         "poster generator",
         "pattern engine"
       ],
-      "focus": "define compositional rules, parameter ranges and layout response to inputs",
-      "promptRule": "Resolve define compositional rules, parameter ranges and layout response to inputs; remove decorative detail that does not help the brief."
+      "focus": "parameter relationships, rule hierarchies, controlled variation and reproducible outputs",
+      "promptRule": "Develop a reusable procedural graphics direction using parameter relationships, rule hierarchies, controlled variation and reproducible outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "algorithmic-art",
       "domainId": "generative-systems",
       "name": "Algorithmic & Generative Art",
-      "description": "Algorithmic images, visual variation and generative systems.",
+      "description": "Universal algorithmic & generative art principles for parameter relationships, rule hierarchies, controlled variation and reproducible outputs.",
       "keywords": [
         "algorithmic",
         "generative art",
@@ -1484,14 +1532,14 @@
         "stochastic",
         "random"
       ],
-      "focus": "expose the underlying rule, seed behaviour and bounded variation",
-      "promptRule": "Resolve expose the underlying rule, seed behaviour and bounded variation; remove decorative detail that does not help the brief."
+      "focus": "parameter relationships, rule hierarchies, controlled variation and reproducible outputs",
+      "promptRule": "Develop a reusable algorithmic & generative art direction using parameter relationships, rule hierarchies, controlled variation and reproducible outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "parametric-design",
       "domainId": "generative-systems",
       "name": "Parametric Design",
-      "description": "Parameter-driven objects, structures and design families.",
+      "description": "Universal parametric design principles for parameter relationships, rule hierarchies, controlled variation and reproducible outputs.",
       "keywords": [
         "parametric",
         "parameterised",
@@ -1499,14 +1547,14 @@
         "design family",
         "furniture family"
       ],
-      "focus": "name controllable dimensions, constraints and relationships between parameters",
-      "promptRule": "Resolve name controllable dimensions, constraints and relationships between parameters; remove decorative detail that does not help the brief."
+      "focus": "parameter relationships, rule hierarchies, controlled variation and reproducible outputs",
+      "promptRule": "Develop a reusable parametric design direction using parameter relationships, rule hierarchies, controlled variation and reproducible outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "creative-coding",
       "domainId": "generative-systems",
       "name": "Creative Coding & Graphics",
-      "description": "Code-driven visuals, sketches and interactive graphics.",
+      "description": "Universal creative coding & graphics principles for parameter relationships, rule hierarchies, controlled variation and reproducible outputs.",
       "keywords": [
         "creative coding",
         "code",
@@ -1514,14 +1562,14 @@
         "webgl",
         "javascript"
       ],
-      "focus": "define inputs, render loop, state handling and practical implementation target",
-      "promptRule": "Resolve define inputs, render loop, state handling and practical implementation target; remove decorative detail that does not help the brief."
+      "focus": "parameter relationships, rule hierarchies, controlled variation and reproducible outputs",
+      "promptRule": "Develop a reusable creative coding & graphics direction using parameter relationships, rule hierarchies, controlled variation and reproducible outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "shader-materials",
       "domainId": "generative-systems",
       "name": "Shaders & Material Systems",
-      "description": "Shader design, procedural materials and render treatments.",
+      "description": "Universal shaders & material systems principles for parameter relationships, rule hierarchies, controlled variation and reproducible outputs.",
       "keywords": [
         "shader",
         "material system",
@@ -1529,14 +1577,14 @@
         "surface shader",
         "fluid-like"
       ],
-      "focus": "specify coordinate space, uniforms, sampling, precision and expected visual response",
-      "promptRule": "Resolve specify coordinate space, uniforms, sampling, precision and expected visual response; remove decorative detail that does not help the brief."
+      "focus": "parameter relationships, rule hierarchies, controlled variation and reproducible outputs",
+      "promptRule": "Develop a reusable shaders & material systems direction using parameter relationships, rule hierarchies, controlled variation and reproducible outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "simulation-particles",
       "domainId": "generative-systems",
       "name": "Simulation & Particles",
-      "description": "Particle systems, physics, growth and environmental simulation.",
+      "description": "Universal simulation & particles principles for parameter relationships, rule hierarchies, controlled variation and reproducible outputs.",
       "keywords": [
         "simulation",
         "particle",
@@ -1545,14 +1593,14 @@
         "flocking",
         "fluid"
       ],
-      "focus": "define forces, integration order, boundaries, stability and performance limits",
-      "promptRule": "Resolve define forces, integration order, boundaries, stability and performance limits; remove decorative detail that does not help the brief."
+      "focus": "parameter relationships, rule hierarchies, controlled variation and reproducible outputs",
+      "promptRule": "Develop a reusable simulation & particles direction using parameter relationships, rule hierarchies, controlled variation and reproducible outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "data-visualisation",
       "domainId": "generative-systems",
       "name": "Data-driven Visualisation",
-      "description": "Information-led visual systems and data mapping.",
+      "description": "Universal data-driven visualisation principles for parameter relationships, rule hierarchies, controlled variation and reproducible outputs.",
       "keywords": [
         "data-driven",
         "data visualisation",
@@ -1562,14 +1610,14 @@
         "visualisation",
         "visualization"
       ],
-      "focus": "map variables to visible channels while preserving scale, labels and uncertainty",
-      "promptRule": "Resolve map variables to visible channels while preserving scale, labels and uncertainty; remove decorative detail that does not help the brief."
+      "focus": "parameter relationships, rule hierarchies, controlled variation and reproducible outputs",
+      "promptRule": "Develop a reusable data-driven visualisation direction using parameter relationships, rule hierarchies, controlled variation and reproducible outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
     },
     {
       "id": "interactive-systems",
       "domainId": "generative-systems",
       "name": "Interactive & Responsive Systems",
-      "description": "Reactive installations, interfaces and rule-based interaction.",
+      "description": "Universal interactive & responsive systems principles for parameter relationships, rule hierarchies, controlled variation and reproducible outputs.",
       "keywords": [
         "interactive",
         "installation",
@@ -1579,8 +1627,210 @@
         "sensor",
         "input"
       ],
-      "focus": "specify interaction states, feedback, reset behaviour and accessible user control",
-      "promptRule": "Resolve specify interaction states, feedback, reset behaviour and accessible user control; remove decorative detail that does not help the brief."
+      "focus": "parameter relationships, rule hierarchies, controlled variation and reproducible outputs",
+      "promptRule": "Develop a reusable interactive & responsive systems direction using parameter relationships, rule hierarchies, controlled variation and reproducible outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
+    },
+    {
+      "id": "designer-toys",
+      "domainId": "toys",
+      "name": "Designer Toys",
+      "description": "Original toy language, collectible identity, silhouette and repeatable design systems.",
+      "keywords": [
+        "designer",
+        "toys"
+      ],
+      "focus": "original toy language, collectible identity, silhouette and repeatable design systems.",
+      "promptRule": "Apply original toy language, collectible identity, silhouette and repeatable design systems. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "action-figures",
+      "domainId": "toys",
+      "name": "Action Figures",
+      "description": "Articulation, anatomy, pose range, part breakdown and durable construction.",
+      "keywords": [
+        "action",
+        "figures"
+      ],
+      "focus": "articulation, anatomy, pose range, part breakdown and durable construction.",
+      "promptRule": "Apply articulation, anatomy, pose range, part breakdown and durable construction. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "character-toys",
+      "domainId": "toys",
+      "name": "Character Toys",
+      "description": "Character translation, recognisable forms, expression and production consistency.",
+      "keywords": [
+        "character",
+        "toys"
+      ],
+      "focus": "character translation, recognisable forms, expression and production consistency.",
+      "promptRule": "Apply character translation, recognisable forms, expression and production consistency. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "educational-toys",
+      "domainId": "toys",
+      "name": "Educational Toys",
+      "description": "Learning objectives, interaction logic, age-appropriate usability and feedback.",
+      "keywords": [
+        "educational",
+        "toys"
+      ],
+      "focus": "learning objectives, interaction logic, age-appropriate usability and feedback.",
+      "promptRule": "Apply learning objectives, interaction logic, age-appropriate usability and feedback. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "construction-building-toys",
+      "domainId": "toys",
+      "name": "Construction & Building Toys",
+      "description": "Modular connections, repeatable components, structural stability and open-ended assembly.",
+      "keywords": [
+        "construction",
+        "building",
+        "toys"
+      ],
+      "focus": "modular connections, repeatable components, structural stability and open-ended assembly.",
+      "promptRule": "Apply modular connections, repeatable components, structural stability and open-ended assembly. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "plush-toys",
+      "domainId": "toys",
+      "name": "Plush Toys",
+      "description": "Soft-form construction, pattern pieces, proportions, seams and tactile material selection.",
+      "keywords": [
+        "plush",
+        "toys"
+      ],
+      "focus": "soft-form construction, pattern pieces, proportions, seams and tactile material selection.",
+      "promptRule": "Apply soft-form construction, pattern pieces, proportions, seams and tactile material selection. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "mechanical-interactive-toys",
+      "domainId": "toys",
+      "name": "Mechanical & Interactive Toys",
+      "description": "Cause-and-effect interaction, movement, mechanisms, safety and robust operation.",
+      "keywords": [
+        "mechanical",
+        "interactive",
+        "toys"
+      ],
+      "focus": "cause-and-effect interaction, movement, mechanisms, safety and robust operation.",
+      "promptRule": "Apply cause-and-effect interaction, movement, mechanisms, safety and robust operation. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "toy-product-design",
+      "domainId": "toys",
+      "name": "Toy Product Design",
+      "description": "Play value, ergonomics, safety constraints, packaging interfaces and manufacturable design.",
+      "keywords": [
+        "toy",
+        "product",
+        "design"
+      ],
+      "focus": "play value, ergonomics, safety constraints, packaging interfaces and manufacturable design.",
+      "promptRule": "Apply play value, ergonomics, safety constraints, packaging interfaces and manufacturable design. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "trading-card-games",
+      "domainId": "collectibles",
+      "name": "Trading Card Games (TCG)",
+      "description": "Card hierarchy, rarity systems, iconography, set identity and collection logic.",
+      "keywords": [
+        "trading",
+        "card",
+        "games",
+        "tcg"
+      ],
+      "focus": "card hierarchy, rarity systems, iconography, set identity and collection logic.",
+      "promptRule": "Apply card hierarchy, rarity systems, iconography, set identity and collection logic. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "collectible-card-design",
+      "domainId": "collectibles",
+      "name": "Collectible Card Design",
+      "description": "Front-and-back architecture, typography, information density, finish and print constraints.",
+      "keywords": [
+        "collectible",
+        "card",
+        "design"
+      ],
+      "focus": "front-and-back architecture, typography, information density, finish and print constraints.",
+      "promptRule": "Apply front-and-back architecture, typography, information density, finish and print constraints. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "vinyl-collectible-figures",
+      "domainId": "collectibles",
+      "name": "Vinyl Collectible Figures",
+      "description": "Stylised proportions, sculptural identity, material finish and production-ready part logic.",
+      "keywords": [
+        "vinyl",
+        "collectible",
+        "figures"
+      ],
+      "focus": "stylised proportions, sculptural identity, material finish and production-ready part logic.",
+      "promptRule": "Apply stylised proportions, sculptural identity, material finish and production-ready part logic. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "designer-collectibles",
+      "domainId": "collectibles",
+      "name": "Designer Collectibles",
+      "description": "Distinctive collectible language, edition identity, form coherence and display value.",
+      "keywords": [
+        "designer",
+        "collectibles"
+      ],
+      "focus": "distinctive collectible language, edition identity, form coherence and display value.",
+      "promptRule": "Apply distinctive collectible language, edition identity, form coherence and display value. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "blind-box-collectibles",
+      "domainId": "collectibles",
+      "name": "Blind Box Collectibles",
+      "description": "Series architecture, character variation, reveal logic, rarity communication and packaging.",
+      "keywords": [
+        "blind",
+        "box",
+        "collectibles"
+      ],
+      "focus": "series architecture, character variation, reveal logic, rarity communication and packaging.",
+      "promptRule": "Apply series architecture, character variation, reveal logic, rarity communication and packaging. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "limited-edition-figures",
+      "domainId": "collectibles",
+      "name": "Limited Edition Figures",
+      "description": "Edition control, sculptural detail, authenticity markers and premium presentation.",
+      "keywords": [
+        "limited",
+        "edition",
+        "figures"
+      ],
+      "focus": "edition control, sculptural detail, authenticity markers and premium presentation.",
+      "promptRule": "Apply edition control, sculptural detail, authenticity markers and premium presentation. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "character-collectibles",
+      "domainId": "collectibles",
+      "name": "Character Collectibles",
+      "description": "Recognisable character translation, silhouette consistency, expression and series continuity.",
+      "keywords": [
+        "character",
+        "collectibles"
+      ],
+      "focus": "recognisable character translation, silhouette consistency, expression and series continuity.",
+      "promptRule": "Apply recognisable character translation, silhouette consistency, expression and series continuity. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "collectible-packaging",
+      "domainId": "collectibles",
+      "name": "Collectible Packaging & Presentation",
+      "description": "Protective structure, unboxing sequence, display logic and collection information.",
+      "keywords": [
+        "collectible",
+        "packaging",
+        "presentation"
+      ],
+      "focus": "protective structure, unboxing sequence, display logic and collection information.",
+      "promptRule": "Apply protective structure, unboxing sequence, display logic and collection information. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
     }
   ]
 }

@@ -61,33 +61,34 @@ try {
 
   await page.waitForFunction(() => document.querySelectorAll("#cards .card").length > 0);
   assert.equal(await page.title(), "NOEMA ATLAS");
-  assert.equal(await page.locator("#domains .domain").count(), 12, "all domains render");
+  assert.equal(await page.locator("#domains .domain").count(), 14, "all universal creative domains render");
   assert.equal(await page.locator("#collections-home .collection").count(), 6, "all collections render");
   assert.equal(await page.locator("#style-reference-list .style-card").count(), 220, "expanded named style reference index renders");
   assert.equal(await page.locator("#style-reference-count").innerText(), "220 REFERENCES", "all specific style references are counted");
   assert.equal(await page.locator("#cards .card").count(), 36, "library renders one page of prompts");
-  assert.equal(await page.locator("#count").innerText(), "2,620 MATCHING RECORDS", "all published prompts are indexed");
+  assert.equal(await page.locator("#count").innerText(), "3,020 MATCHING RECORDS", "all published universal prompts and style references are indexed");
   assert.equal(await page.locator("#lab-list .lab").count(), 30, "all creative lab references render");
   assert.equal(await page.locator("#workflow-list .lab").count(), 4, "all workflows render");
-  assert.equal(datasetResponses.size, 21, "all nine base datasets and twelve domain prompt datasets load");
+  assert.equal(datasetResponses.size, 23, "all nine base datasets and fourteen domain prompt datasets load");
   assert.ok([...datasetResponses].every(([url, status]) => url.startsWith("/NOEMA-ATLAS/data/") && status === 200), "datasets load from the GitHub Pages project path");
   assert.match(await page.locator(".status").innerText(), /SYSTEM ONLINE/);
 
   await page.locator('nav button[data-view="library"]').click();
   const domainValues = await page.locator("#domain option").evaluateAll(options => options.map(option => option.value).filter(value => value !== "all"));
-  assert.equal(domainValues.length, 12, "all twelve domains are available");
+  assert.equal(domainValues.length, 14, "all fourteen domains are available");
   for (const domain of domainValues) {
     await page.locator("#domain").selectOption(domain);
     assert.equal(await page.locator("#count").innerText(), "200 MATCHING RECORDS", `${domain} has at least 200 published prompts`);
     assert.equal(await page.locator("#cards .card").count(), 36, `${domain} first page is paginated`);
-    assert.equal(await page.locator("#subcategory option").count(), 9, `${domain} has eight populated specialist categories`);
+    const expectedSpecialisms = domain === "DESIGN" ? 14 : domain === "3D & OBJECTS" ? 11 : 8;
+    assert.equal(await page.locator("#subcategory option").count(), expectedSpecialisms + 1, `${domain} has the expected populated specialist categories`);
     await page.locator("#subcategory").selectOption({ index: 1 });
     assert.ok(Number((await page.locator("#count").innerText()).split(" ")[0].replace(/,/g, "")) > 0, `${domain} subcategory filter returns prompts`);
     await page.locator("#subcategory").selectOption("all");
   }
   await page.locator("#domain").selectOption("all");
   await page.locator("#pagination [data-page=\"next\"]").click();
-  assert.match(await page.locator("#pagination .page-status").innerText(), /PAGE 2 \/ 73/);
+  assert.match(await page.locator("#pagination .page-status").innerText(), /PAGE 2 \/ 84/);
   await page.locator("#pagination [data-page=\"previous\"]").click();
   const firstCard = page.locator("#cards .card").first();
   const firstTitle = await firstCard.locator("h3").innerText();
@@ -109,6 +110,10 @@ try {
   assert.equal(await page.locator("#builder-mode-title").innerText(), "BUILD MODE");
   assert.ok(await page.locator("#mode-build").isVisible());
   await page.locator("#builder-medium").selectOption({ label: "PRODUCT CAMPAIGN" });
+  await page.locator("#builder-domain").selectOption(["design","3d-objects","collectibles"]);
+  assert.match(await page.locator("#output").inputValue(), /DESIGN \/ COMMUNICATION \+ 3D & OBJECTS \+ COLLECTIBLES \/ TCG/, "Build mode composes compatible directions across disciplines");
+  await page.locator('[data-builder-mode="chaotic"]').click();
+  assert.match(await page.locator("#output").inputValue(), /DESIGN \/ COMMUNICATION \+ 3D & OBJECTS \+ COLLECTIBLES \/ TCG/, "Chaotic mode preserves cross-discipline blending");
 
   await page.locator('[data-builder-mode="purpose"]').click();
   assert.equal(await page.locator("#builder-mode-title").innerText(), "PURPOSE MODE");
