@@ -49,9 +49,9 @@ jobs:
           test "$(find _site/data -maxdepth 1 -type f -name '*.json' | wc -l)" -eq 9
           test -s _site/data/subcategories.json
           test -s _site/data/style-references.json
-          test "$(find _site/data/prompts -maxdepth 1 -type f -name '*.json' | wc -l)" -eq 14
+          test "$(find _site/data/prompts -maxdepth 1 -type f -name '*.json' | wc -l)" -eq 15
           test -s _site/data/prompts/art.json
-          test "$(find _site -type f | wc -l)" -eq 26
+          test "$(find _site -type f | wc -l)" -eq 27
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v5

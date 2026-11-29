@@ -139,27 +139,6 @@
       "subcategoryId": "aquatic-underwater"
     },
     {
-      "id": "p08",
-      "title": "Composites & Finishes — Expressive Abstraction with disciplined proportion / LEGACY p08",
-      "domainId": "materials",
-      "description": "A reusable, subject-neutral composites & finishes direction focused on physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
-      "tags": [
-        "materials",
-        "composites-finishes",
-        "expressive-abstraction",
-        "universal",
-        "subject-neutral"
-      ],
-      "prompt": "Develop a universal composites & finishes direction based on expressive abstraction with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use physical properties, microstructure, reflectance, fabrication logic and finish behaviour as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable composites & finishes direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose. Variation key p08: use this key to set a distinct balance of proportion, rhythm, contrast and detail while preserving the underlying universal method.",
-      "status": "published",
-      "visibility": "public",
-      "version": 2,
-      "collectionIds": [
-        "material-atlas"
-      ],
-      "subcategoryId": "composites-finishes"
-    },
-    {
       "id": "p09",
       "title": "Advertising & Campaign Design — Precision Alignment with disciplined proportion / LEGACY p09",
       "domainId": "design",
@@ -677,27 +656,6 @@
         "material-atlas"
       ],
       "subcategoryId": "wood-grain"
-    },
-    {
-      "id": "p34",
-      "title": "Metals & Alloys — Minimal Intervention through deliberate negative space / LEGACY p34",
-      "domainId": "materials",
-      "description": "A reusable, subject-neutral metals & alloys direction focused on physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
-      "tags": [
-        "materials",
-        "metals-alloys",
-        "minimal-intervention",
-        "universal",
-        "subject-neutral"
-      ],
-      "prompt": "Develop a universal metals & alloys direction based on minimal intervention through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use physical properties, microstructure, reflectance, fabrication logic and finish behaviour as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable metals & alloys direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose. Variation key p34: use this key to set a distinct balance of proportion, rhythm, contrast and detail while preserving the underlying universal method.",
-      "status": "published",
-      "visibility": "public",
-      "version": 2,
-      "collectionIds": [
-        "material-atlas"
-      ],
-      "subcategoryId": "metals-alloys"
     },
     {
       "id": "p35",

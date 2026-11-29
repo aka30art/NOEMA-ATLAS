@@ -61,34 +61,49 @@ try {
 
   await page.waitForFunction(() => document.querySelectorAll("#cards .card").length > 0);
   assert.equal(await page.title(), "NOEMA ATLAS");
-  assert.equal(await page.locator("#domains .domain").count(), 14, "all universal creative domains render");
+  assert.equal(await page.locator("#domains .domain").count(), 15, "all creative domains render");
   assert.equal(await page.locator("#collections-home .collection").count(), 6, "all collections render");
   assert.equal(await page.locator("#style-reference-list .style-card").count(), 220, "expanded named style reference index renders");
   assert.equal(await page.locator("#style-reference-count").innerText(), "220 REFERENCES", "all specific style references are counted");
   assert.equal(await page.locator("#cards .card").count(), 36, "library renders one page of prompts");
-  assert.equal(await page.locator("#count").innerText(), "3,020 MATCHING RECORDS", "all published universal prompts and style references are indexed");
+  assert.equal(await page.locator("#count").innerText(), "3,043 MATCHING RECORDS", "all published universal prompts and style references are indexed");
   assert.equal(await page.locator("#lab-list .lab").count(), 30, "all creative lab references render");
   assert.equal(await page.locator("#workflow-list .lab").count(), 4, "all workflows render");
-  assert.equal(datasetResponses.size, 23, "all nine base datasets and fourteen domain prompt datasets load");
+  assert.equal(datasetResponses.size, 24, "all nine base datasets and fifteen domain prompt datasets load");
   assert.ok([...datasetResponses].every(([url, status]) => url.startsWith("/NOEMA-ATLAS/data/") && status === 200), "datasets load from the GitHub Pages project path");
   assert.match(await page.locator(".status").innerText(), /SYSTEM ONLINE/);
 
   await page.locator('nav button[data-view="library"]').click();
   const domainValues = await page.locator("#domain option").evaluateAll(options => options.map(option => option.value).filter(value => value !== "all"));
-  assert.equal(domainValues.length, 14, "all fourteen domains are available");
+  assert.equal(domainValues.length, 15, "all fifteen domains are available");
   for (const domain of domainValues) {
     await page.locator("#domain").selectOption(domain);
-    assert.equal(await page.locator("#count").innerText(), "200 MATCHING RECORDS", `${domain} has at least 200 published prompts`);
-    assert.equal(await page.locator("#cards .card").count(), 36, `${domain} first page is paginated`);
-    const expectedSpecialisms = domain === "DESIGN" ? 14 : domain === "3D & OBJECTS" ? 11 : 8;
+    const expectedPromptCount = domain === "MATERIALS" ? 23 : 200;
+    assert.equal(await page.locator("#count").innerText(), `${expectedPromptCount} MATCHING RECORDS`, `${domain} has its expected published prompt count`);
+    assert.equal(await page.locator("#cards .card").count(), Math.min(36, expectedPromptCount), `${domain} first page renders the expected number of prompts`);
+    const expectedSpecialisms = domain === "DESIGN" ? 14 : domain === "3D & OBJECTS" ? 11 : domain === "MATERIALS" ? 23 : domain === "COMPLEX & DETAIL" ? 2 : 8;
     assert.equal(await page.locator("#subcategory option").count(), expectedSpecialisms + 1, `${domain} has the expected populated specialist categories`);
     await page.locator("#subcategory").selectOption({ index: 1 });
     assert.ok(Number((await page.locator("#count").innerText()).split(" ")[0].replace(/,/g, "")) > 0, `${domain} subcategory filter returns prompts`);
     await page.locator("#subcategory").selectOption("all");
   }
+  await page.locator("#domain").selectOption("MATERIALS");
+  const materialTypes = ["glass-soda-lime","glass-borosilicate","glass-lead-crystal","glass-optical","glass-stained","glass-fused","glass-dichroic","glass-tempered","ceramic-porcelain","ceramic-bone-china","ceramic-stoneware","ceramic-earthenware","ceramic-terracotta","ceramic-raku","ceramic-celadon","ceramic-technical"];
+  for (const materialType of materialTypes) {
+    await page.locator("#subcategory").selectOption(materialType);
+    assert.equal(await page.locator("#count").innerText(), "1 MATCHING RECORDS", materialType + " has its own universal prompt");
+    await page.locator("#cards [data-open]").first().click();
+    const materialPrompt = await page.locator("#detail-prompt").innerText();
+    assert.ok(materialPrompt.length > 250, materialType + " prompt is substantive");
+    assert.doesNotMatch(materialPrompt, /material contrast|layered complexity|directional flow|variation key/i, materialType + " is free of the former complexity template");
+    await page.locator("#close").click();
+  }
+  await page.locator("#domain").selectOption("COMPLEX & DETAIL");
+  assert.equal(await page.locator("#count").innerText(), "200 MATCHING RECORDS", "all former advanced material prompts are preserved in Complex & Detail");
+  assert.equal(await page.locator("#subcategory option").count(), 3, "Complex & Detail exposes its two specialist categories");
   await page.locator("#domain").selectOption("all");
   await page.locator("#pagination [data-page=\"next\"]").click();
-  assert.match(await page.locator("#pagination .page-status").innerText(), /PAGE 2 \/ 84/);
+  assert.match(await page.locator("#pagination .page-status").innerText(), /PAGE 2 \/ 85/);
   await page.locator("#pagination [data-page=\"previous\"]").click();
   const firstCard = page.locator("#cards .card").first();
   const firstTitle = await firstCard.locator("h3").innerText();
