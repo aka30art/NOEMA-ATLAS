@@ -102,6 +102,35 @@ try {
   await page.locator('nav button[data-view="builder"]').click();
   assert.ok(await page.locator("#fields input").count() >= 5);
   assert.notEqual(await page.locator("#output").inputValue(), "");
+  assert.equal(await page.locator("#builder-mode-title").innerText(), "CHAOTIC MODE");
+  assert.ok(Number((await page.locator("#output-words").innerText()).split(" ")[0]) > 0);
+
+  await page.locator('[data-builder-mode="build"]').click();
+  assert.equal(await page.locator("#builder-mode-title").innerText(), "BUILD MODE");
+  assert.ok(await page.locator("#mode-build").isVisible());
+  await page.locator("#builder-medium").selectOption({ label: "PRODUCT CAMPAIGN" });
+
+  await page.locator('[data-builder-mode="purpose"]').click();
+  assert.equal(await page.locator("#builder-mode-title").innerText(), "PURPOSE MODE");
+  assert.ok(await page.locator("#fields").isHidden(), "purpose mode prioritises the brief input");
+  const purposeBrief = "A cinematic launch campaign for a next-generation electric performance car, with a bold silhouette and dramatic studio lighting";
+  await page.locator("#purpose-brief").fill(purposeBrief);
+  await page.locator("#purpose-deliverable").selectOption("campaign");
+  await page.locator("#purpose-interpret").click();
+  assert.equal(await page.locator("#builder-mode-title").innerText(), "BUILD MODE", "interpreting a brief returns to editable Build mode");
+  assert.equal(await page.locator("#builder-medium").inputValue(), "PRODUCT CAMPAIGN");
+  assert.equal(await page.locator('#fields input[data-field="subject"]').inputValue(), purposeBrief);
+  assert.match(await page.locator("#output").inputValue(), /Output medium: PRODUCT CAMPAIGN/);
+
+  await page.locator('[data-builder-mode="chaotic"]').click();
+  await page.locator("#chaos-level").selectOption("controlled");
+  const lockedSubject = await page.locator('#fields input[data-field="subject"]').inputValue();
+  await page.locator('#fields input[data-lock="subject"]').check();
+  await page.locator("#chaos-reroll").click();
+  assert.equal(await page.locator('#fields input[data-field="subject"]').inputValue(), lockedSubject, "locked components remain unchanged during reroll");
+  await page.locator('#fields input[data-lock="subject"]').uncheck();
+  await page.locator("#chaos-reroll").click();
+  assert.notEqual(await page.locator('#fields input[data-field="subject"]').inputValue(), lockedSubject, "unlocked components are rerolled");
 
   await page.locator("#search").fill("cinematic");
   await page.locator('nav button[data-view="library"]').click();
