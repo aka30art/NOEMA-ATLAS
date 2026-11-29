@@ -76,6 +76,8 @@ for (const [index, prompt] of allPrompts.entries()) {
   if (!subcategoryById.has(prompt.subcategoryId)) errors.push(`prompt ${prompt.id}: unknown or missing subcategory "${prompt.subcategoryId}"`);
   else if (subcategoryById.get(prompt.subcategoryId).domainId !== prompt.domainId) errors.push(`prompt ${prompt.id}: subcategory does not belong to its domain`);
   if (prompt.styleReferenceId && !styleReferenceIds.has(prompt.styleReferenceId)) errors.push(`prompt ${prompt.id}: unknown style reference "${prompt.styleReferenceId}"`);
+  if (!Array.isArray(prompt.tags) || !prompt.tags.includes("universal") || !prompt.tags.includes("subject-neutral")) errors.push(`prompt ${prompt.id}: missing universal subject-neutral classification`);
+  if (!String(prompt.prompt || "").includes("do not prescribe a particular subject")) errors.push(`prompt ${prompt.id}: prompt direction is not universal`);
   if (prompt.status === "published" && prompt.visibility === "public") {
     publishedCounts.set(prompt.domainId, (publishedCounts.get(prompt.domainId) || 0) + 1);
     subcategoryCounts.set(prompt.subcategoryId, (subcategoryCounts.get(prompt.subcategoryId) || 0) + 1);
@@ -107,7 +109,8 @@ for (const item of subcategories.items) {
 }
 for (const domain of domains.items) {
   const categoryCount = subcategories.items.filter(item => item.domainId === domain.id).length;
-  if (categoryCount !== 8) errors.push(`domain ${domain.id}: expected 8 specialist subcategories; found ${categoryCount}`);
+  const expectedCategoryCount = domain.id === "design" ? 14 : domain.id === "3d-objects" ? 11 : 8;
+  if (categoryCount !== expectedCategoryCount) errors.push(`domain ${domain.id}: expected ${expectedCategoryCount} specialist subcategories; found ${categoryCount}`);
   if (typeof domain.name !== "string" || !domain.name.trim()) errors.push(`domain ${domain.id}: missing name`);
   if (typeof domain.description !== "string" || !domain.description.trim()) errors.push(`domain ${domain.id}: missing description`);
   if (!Number.isInteger(domain.order) || domain.order < 1) errors.push(`domain ${domain.id}: order must be a positive integer`);
