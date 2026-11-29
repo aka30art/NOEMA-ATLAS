@@ -169,11 +169,11 @@ try {
   await page.locator("#chaos-reroll").click();
   assert.notEqual(await page.locator('#fields input[data-field="subject"]').inputValue(), lockedSubject, "unlocked components are rerolled");
 
+  await page.locator('nav button[data-view="library"]').click();
   await page.locator("#filter").fill("samurai-champloo");
   assert.ok(Number((await page.locator("#count").innerText()).split(" ")[0].replace(/,/g, "")) > 0, "hidden tag metadata remains searchable in the library");
   await page.locator("#filter").fill("");
   await page.locator("#search").fill("cinematic");
-  await page.locator('nav button[data-view="library"]').click();
   const filteredCount = Number((await page.locator("#count").innerText()).split(" ")[0].replace(/,/g, ""));
   assert.ok(filteredCount > 0 && filteredCount < 2440, "global search narrows the indexed prompt set");
 
