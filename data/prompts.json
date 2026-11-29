@@ -3,268 +3,298 @@
   "items": [
     {
       "id": "p01",
-      "title": "Brutalist Architecture",
+      "title": "Architecture & Urban Environments — Structural Reduction with disciplined proportion / LEGACY p01",
       "domainId": "worlds",
-      "description": "Monumental concrete architecture, strong geometry and raw material presence.",
+      "description": "A reusable, subject-neutral architecture & urban environments direction focused on spatial logic, scale relationships, environmental systems and visual continuity.",
       "tags": [
-        "architecture",
-        "brutalist",
-        "concrete"
+        "worlds",
+        "architecture-urban",
+        "structural-reduction",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "A monumental brutalist architectural structure, raw board-formed concrete surfaces, interlocking geometric volumes, dramatic directional lighting, deep architectural shadows, high material fidelity, precise perspective, restrained acid-lime accent, editorial architectural photography, ultra-detailed.",
+      "prompt": "Develop a universal architecture & urban environments direction based on structural reduction with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use spatial logic, scale relationships, environmental systems and visual continuity as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable architecture & urban environments direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [],
       "subcategoryId": "architecture-urban"
     },
     {
       "id": "p02",
-      "title": "Liquid Chrome Forms",
+      "title": "Concept Art & Visual Development — Rhythmic Hierarchy with disciplined proportion / LEGACY p02",
       "domainId": "art",
-      "description": "Abstract liquid metal sculpture with reflective flowing surfaces.",
+      "description": "A reusable, subject-neutral concept art & visual development direction focused on visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "tags": [
-        "material",
-        "chrome",
-        "abstract"
+        "art",
+        "concept-visual-development",
+        "rhythmic-hierarchy",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "An abstract sculptural form made from polished liquid chrome, fluid folds and tensioned reflective surfaces, controlled studio reflections, deep black environment, high contrast, macro material detail, sculptural composition, precision product-art photography.",
+      "prompt": "Develop a universal concept art & visual development direction based on rhythmic hierarchy with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual hierarchy, formal language, mark-making, value structure and expressive control as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable concept art & visual development direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "material-atlas"
+      ],
+      "subcategoryId": "concept-visual-development"
+    },
+    {
+      "id": "p03",
+      "title": "Architecture & Interiors — Controlled Asymmetry with disciplined proportion / LEGACY p03",
+      "domainId": "photo",
+      "description": "A reusable, subject-neutral architecture & interiors direction focused on optical behaviour, exposure, focus, lighting ratios and photographic intent.",
+      "tags": [
+        "photo",
+        "architecture-interiors",
+        "controlled-asymmetry",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal architecture & interiors direction based on controlled asymmetry with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use optical behaviour, exposure, focus, lighting ratios and photographic intent as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable architecture & interiors direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [],
+      "subcategoryId": "architecture-interiors"
+    },
+    {
+      "id": "p04",
+      "title": "Editorial & Publication Design — Tonal Compression with disciplined proportion / LEGACY p04",
+      "domainId": "design",
+      "description": "A reusable, subject-neutral editorial & publication design direction focused on information hierarchy, page architecture, pacing, grids and long-form reading systems..",
+      "tags": [
+        "design",
+        "editorial-publication",
+        "tonal-compression",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal editorial & publication design direction based on tonal compression with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use information hierarchy, page architecture, pacing, grids and long-form reading systems. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply information hierarchy, page architecture, pacing, grids and long-form reading systems. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [],
+      "subcategoryId": "editorial-publication"
+    },
+    {
+      "id": "p05",
+      "title": "Historical & Cultural Settings — Material Contrast with disciplined proportion / LEGACY p05",
+      "domainId": "worlds",
+      "description": "A reusable, subject-neutral historical & cultural settings direction focused on spatial logic, scale relationships, environmental systems and visual continuity.",
+      "tags": [
+        "worlds",
+        "historical-cultures",
+        "material-contrast",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal historical & cultural settings direction based on material contrast with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use spatial logic, scale relationships, environmental systems and visual continuity as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable historical & cultural settings direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [],
+      "subcategoryId": "historical-cultures"
+    },
+    {
+      "id": "p06",
+      "title": "Simulation & Particles — Modular Continuity with disciplined proportion / LEGACY p06",
+      "domainId": "generative-systems",
+      "description": "A reusable, subject-neutral simulation & particles direction focused on parameter relationships, rule hierarchies, controlled variation and reproducible outputs.",
+      "tags": [
+        "generative-systems",
+        "simulation-particles",
+        "modular-continuity",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal simulation & particles direction based on modular continuity with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use parameter relationships, rule hierarchies, controlled variation and reproducible outputs as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable simulation & particles direction using parameter relationships, rule hierarchies, controlled variation and reproducible outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [
+        "style-operators"
+      ],
+      "subcategoryId": "simulation-particles"
+    },
+    {
+      "id": "p07",
+      "title": "Aquatic & Underwater Environments — Spatial Restraint with disciplined proportion / LEGACY p07",
+      "domainId": "worlds",
+      "description": "A reusable, subject-neutral aquatic & underwater environments direction focused on spatial logic, scale relationships, environmental systems and visual continuity.",
+      "tags": [
+        "worlds",
+        "aquatic-underwater",
+        "spatial-restraint",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal aquatic & underwater environments direction based on spatial restraint with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use spatial logic, scale relationships, environmental systems and visual continuity as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable aquatic & underwater environments direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [],
+      "subcategoryId": "aquatic-underwater"
+    },
+    {
+      "id": "p08",
+      "title": "Composites & Finishes — Expressive Abstraction with disciplined proportion / LEGACY p08",
+      "domainId": "materials",
+      "description": "A reusable, subject-neutral composites & finishes direction focused on physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
+      "tags": [
+        "materials",
+        "composites-finishes",
+        "expressive-abstraction",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal composites & finishes direction based on expressive abstraction with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use physical properties, microstructure, reflectance, fabrication logic and finish behaviour as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable composites & finishes direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [
+        "material-atlas"
+      ],
+      "subcategoryId": "composites-finishes"
+    },
+    {
+      "id": "p09",
+      "title": "Advertising & Campaign Design — Precision Alignment with disciplined proportion / LEGACY p09",
+      "domainId": "design",
+      "description": "A reusable, subject-neutral advertising & campaign design direction focused on message hierarchy, campaign systems, audience relevance and cross-format consistency..",
+      "tags": [
+        "design",
+        "advertising-campaign",
+        "precision-alignment",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal advertising & campaign design direction based on precision alignment with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use message hierarchy, campaign systems, audience relevance and cross-format consistency. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply message hierarchy, campaign systems, audience relevance and cross-format consistency. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [
+        "chromatic-systems"
+      ],
+      "subcategoryId": "advertising-campaign"
+    },
+    {
+      "id": "p10",
+      "title": "Brand & Commercial Film — Organic Geometry with disciplined proportion / LEGACY p10",
+      "domainId": "video",
+      "description": "A reusable, subject-neutral brand & commercial film direction focused on temporal rhythm, shot grammar, movement continuity and editorial clarity.",
+      "tags": [
+        "video",
+        "brand-commercial",
+        "organic-geometry",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal brand & commercial film direction based on organic geometry with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use temporal rhythm, shot grammar, movement continuity and editorial clarity as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable brand & commercial film direction using temporal rhythm, shot grammar, movement continuity and editorial clarity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [],
+      "subcategoryId": "brand-commercial"
+    },
+    {
+      "id": "p11",
+      "title": "Sound Design & Effects — Functional Clarity with disciplined proportion / LEGACY p11",
+      "domainId": "audio",
+      "description": "A reusable, subject-neutral sound design & effects direction focused on frequency balance, rhythmic structure, timbre, dynamics and spatial placement.",
+      "tags": [
+        "audio",
+        "sound-design-fx",
+        "functional-clarity",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal sound design & effects direction based on functional clarity with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use frequency balance, rhythmic structure, timbre, dynamics and spatial placement as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable sound design & effects direction using frequency balance, rhythmic structure, timbre, dynamics and spatial placement. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [],
+      "subcategoryId": "sound-design-fx"
+    },
+    {
+      "id": "p12",
+      "title": "Automotive & Transport — Optical Balance with disciplined proportion / LEGACY p12",
+      "domainId": "photo",
+      "description": "A reusable, subject-neutral automotive & transport direction focused on optical behaviour, exposure, focus, lighting ratios and photographic intent.",
+      "tags": [
+        "photo",
+        "automotive-transport",
+        "optical-balance",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal automotive & transport direction based on optical balance with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use optical behaviour, exposure, focus, lighting ratios and photographic intent as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable automotive & transport direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [],
+      "subcategoryId": "automotive-transport"
+    },
+    {
+      "id": "p13",
+      "title": "Fine Art & Painting — Layered Complexity with disciplined proportion / LEGACY p13",
+      "domainId": "art",
+      "description": "A reusable, subject-neutral fine art & painting direction focused on visual hierarchy, formal language, mark-making, value structure and expressive control.",
+      "tags": [
+        "art",
+        "fine-art-painting",
+        "layered-complexity",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal fine art & painting direction based on layered complexity with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual hierarchy, formal language, mark-making, value structure and expressive control as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable fine art & painting direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [
+        "anime-cartoon"
+      ],
+      "subcategoryId": "fine-art-painting"
+    },
+    {
+      "id": "p14",
+      "title": "Abstract & Geometric Art — Minimal Intervention with disciplined proportion / LEGACY p14",
+      "domainId": "art",
+      "description": "A reusable, subject-neutral abstract & geometric art direction focused on visual hierarchy, formal language, mark-making, value structure and expressive control.",
+      "tags": [
+        "art",
+        "abstract-geometric",
+        "minimal-intervention",
+        "universal",
+        "subject-neutral"
+      ],
+      "prompt": "Develop a universal abstract & geometric art direction based on minimal intervention with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual hierarchy, formal language, mark-making, value structure and expressive control as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable abstract & geometric art direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
+      "status": "published",
+      "visibility": "public",
+      "version": 2,
+      "collectionIds": [
+        "anime-cartoon"
       ],
       "subcategoryId": "abstract-geometric"
     },
     {
-      "id": "p03",
-      "title": "Editorial Portrait",
-      "domainId": "photo",
-      "description": "Contemporary editorial portrait with cinematic directional lighting.",
-      "tags": [
-        "portrait",
-        "editorial",
-        "cinematic"
-      ],
-      "prompt": "Contemporary editorial portrait photograph, considered framing, tactile skin detail, sculptural directional light, restrained colour palette, authentic expression, subtle film grain, deep tonal separation, fashion publication art direction.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [],
-      "subcategoryId": "portrait-fashion"
-    },
-    {
-      "id": "p04",
-      "title": "Automotive Concept",
-      "domainId": "design",
-      "description": "Futuristic vehicle concept with sculpted surfaces and studio reflections.",
-      "tags": [
-        "automotive",
-        "industrial",
-        "design"
-      ],
-      "prompt": "A forward-looking performance vehicle concept, sculpted aerodynamic bodywork, precise graphic lighting, dark studio environment, reflective mineral floor, tight editorial framing, restrained high-visibility lime detail, photorealistic automotive design visualisation.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [],
-      "subcategoryId": "brand-identity"
-    },
-    {
-      "id": "p05",
-      "title": "Natural Forces",
-      "domainId": "worlds",
-      "description": "Dramatic natural energy captured with cinematic scale and atmosphere.",
-      "tags": [
-        "nature",
-        "motion",
-        "cinematic"
-      ],
-      "prompt": "A dramatic study of natural forces, immense ocean swell and turbulent atmosphere, precise texture in water and spray, cinematic scale, directional overcast light, strong negative space, high dynamic range photographic realism.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [],
-      "subcategoryId": "natural-landscape"
-    },
-    {
-      "id": "p06",
-      "title": "Geometric Abstraction",
-      "domainId": "generative-systems",
-      "description": "Modular geometric forms and strict abstract composition.",
-      "tags": [
-        "geometry",
-        "abstract",
-        "system"
-      ],
-      "prompt": "A rigorous geometric abstract composition built from modular planes, repeated structural units, deliberate asymmetry, precise alignment, black and mineral concrete surfaces with a single acid-lime intervention, architectural graphic design, fine grain.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [
-        "style-operators"
-      ],
-      "subcategoryId": "procedural-graphics"
-    },
-    {
-      "id": "p07",
-      "title": "Neo Industrial City",
-      "domainId": "worlds",
-      "description": "Atmospheric industrial architecture and layered urban environments.",
-      "tags": [
-        "environment",
-        "industrial",
-        "city"
-      ],
-      "prompt": "A neo-industrial urban environment, layered infrastructure, exposed concrete and dark metal, volumetric atmospheric light, deep perspective, subtle acid-lime signals, cinematic environment concept art, tactile realism and controlled visual density.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [],
-      "subcategoryId": "architecture-urban"
-    },
-    {
-      "id": "p08",
-      "title": "Mineral Texture Study",
-      "domainId": "materials",
-      "description": "Detailed mineral surface with layered strata and granular detail.",
-      "tags": [
-        "texture",
-        "mineral",
-        "surface"
-      ],
-      "prompt": "A high-resolution macro material study of fractured mineral concrete, layered sediment, granular inclusions, subtle tonal shifts, directional raking light, physically plausible surface response, neutral industrial palette, seamless texture reference presentation.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [
-        "material-atlas"
-      ],
-      "subcategoryId": "stone-mineral"
-    },
-    {
-      "id": "p09",
-      "title": "Chromatic Architecture",
-      "domainId": "design",
-      "description": "Architectural volumes used as a controlled colour composition.",
-      "tags": [
-        "colour",
-        "architecture",
-        "graphic"
-      ],
-      "prompt": "Architectural geometric volumes arranged as a bold colour study, deep graphite planes, mineral concrete, controlled acid-lime and off-white colour blocks, hard directional light, disciplined Swiss editorial layout, balanced negative space.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [
-        "chromatic-systems"
-      ],
-      "subcategoryId": "brand-identity"
-    },
-    {
-      "id": "p10",
-      "title": "Cinematic Motion Frame",
-      "domainId": "video",
-      "description": "A composed motion-design opening frame with directional movement.",
-      "tags": [
-        "motion",
-        "cinematic",
-        "video"
-      ],
-      "prompt": "A cinematic motion-design sequence concept, structural geometric elements moving through a dark architectural space, controlled directional blur, high-contrast lighting, restrained lime accents, deliberate camera movement, clean visual hierarchy.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [],
-      "subcategoryId": "cinematic-coverage"
-    },
-    {
-      "id": "p11",
-      "title": "Sound Atmosphere",
-      "domainId": "audio",
-      "description": "A layered atmospheric sound-design brief for an abstract environment.",
-      "tags": [
-        "sound",
-        "ambience",
-        "audio"
-      ],
-      "prompt": "Create an immersive industrial atmospheric soundscape with low mechanical drones, distant metallic resonance, granular textures, slow evolving spatial movement, restrained transient detail and a controlled cinematic dynamic range.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [],
-      "subcategoryId": "ambience-foley"
-    },
-    {
-      "id": "p12",
-      "title": "Technical Fashion Editorial",
-      "domainId": "photo",
-      "description": "Technical apparel photographed with precise editorial composition.",
-      "tags": [
-        "fashion",
-        "editorial",
-        "technical"
-      ],
-      "prompt": "Technical fashion editorial featuring modular utility apparel, engineered panel construction, tactile industrial textiles, precise seam detailing, sculptural directional lighting, restrained palette, architectural studio set, premium contemporary magazine photography.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [],
-      "subcategoryId": "portrait-fashion"
-    },
-    {
-      "id": "p13",
-      "title": "Modern Cel Animation Character",
-      "domainId": "art",
-      "description": "A clean character design using confident modern cel-animation language.",
-      "tags": [
-        "anime",
-        "cartoon",
-        "cel-shading"
-      ],
-      "prompt": "Design an original animated character with expressive silhouette, clean contour hierarchy, controlled cel shading, two-step shadow shapes, deliberate colour blocking, readable facial features, dynamic but balanced pose, polished animation key-art presentation.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [
-        "anime-cartoon"
-      ],
-      "subcategoryId": "character-creature"
-    },
-    {
-      "id": "p14",
-      "title": "Retro Anime Key Visual",
-      "domainId": "art",
-      "description": "A nostalgic hand-drawn animation key visual with analogue finish.",
-      "tags": [
-        "anime",
-        "retro",
-        "1980s"
-      ],
-      "prompt": "Create an original retro-inspired Japanese animation key visual, expressive hand-drawn linework, carefully simplified facial planes, painted background, limited warm-cool palette, subtle analogue grain, dramatic perspective and authentic cel-animation finish.",
-      "status": "published",
-      "visibility": "public",
-      "version": 1,
-      "collectionIds": [
-        "anime-cartoon"
-      ],
-      "subcategoryId": "key-illustration"
-    },
-    {
       "id": "p15",
-      "title": "Manga Ink Splash Page",
+      "title": "Manga & Sequential Art — Dynamic Proportion with disciplined proportion / LEGACY p15",
       "domainId": "art",
-      "description": "High-impact monochrome manga composition with deliberate panel rhythm.",
+      "description": "A reusable, subject-neutral manga & sequential art direction focused on visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "tags": [
-        "manga",
-        "ink",
-        "black-and-white"
+        "art",
+        "manga-comics",
+        "dynamic-proportion",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Compose an original manga splash page in monochrome ink, expressive brush contours, varied line weight, speed lines, dense blacks, carefully controlled screentone, cinematic panel rhythm and a clear focal hierarchy; no lettering or speech bubbles.",
+      "prompt": "Develop a universal manga & sequential art direction based on dynamic proportion with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual hierarchy, formal language, mark-making, value structure and expressive control as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable manga & sequential art direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "anime-cartoon"
       ],
@@ -272,75 +302,83 @@
     },
     {
       "id": "p16",
-      "title": "Chibi Character Sheet",
+      "title": "Generative & Experimental Art — Surface Rhythm with disciplined proportion / LEGACY p16",
       "domainId": "art",
-      "description": "A compact character turnaround with simplified proportions.",
+      "description": "A reusable, subject-neutral generative & experimental art direction focused on visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "tags": [
-        "anime",
-        "chibi",
-        "character-sheet"
+        "art",
+        "generative-visuals",
+        "surface-rhythm",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Create an original chibi character reference sheet with oversized head, compact body, clear silhouette, front three-quarter and side views, consistent proportions, expressive face variations, clean flat colours and a neutral reference background.",
+      "prompt": "Develop a universal generative & experimental art direction based on surface rhythm with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual hierarchy, formal language, mark-making, value structure and expressive control as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable generative & experimental art direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "anime-cartoon"
       ],
-      "subcategoryId": "character-creature"
+      "subcategoryId": "generative-visuals"
     },
     {
       "id": "p17",
-      "title": "Mecha Design Blueprint",
+      "title": "Typography & Lettering — Directional Flow with disciplined proportion / LEGACY p17",
       "domainId": "design",
-      "description": "A functional mechanical character design with readable engineering.",
+      "description": "A reusable, subject-neutral typography & lettering direction focused on type anatomy, hierarchy, spacing, rhythm, legibility and expressive letterform systems..",
       "tags": [
-        "anime",
-        "mecha",
-        "blueprint"
+        "design",
+        "typography-lettering",
+        "directional-flow",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Develop an original humanoid mecha design with articulated joints, layered armour plates, visible mechanical logic, restrained warning markings, front and side orthographic views, proportion callouts and a clean technical blueprint layout.",
+      "prompt": "Develop a universal typography & lettering direction based on directional flow with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use type anatomy, hierarchy, spacing, rhythm, legibility and expressive letterform systems. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply type anatomy, hierarchy, spacing, rhythm, legibility and expressive letterform systems. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "anime-cartoon"
       ],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "typography-lettering"
     },
     {
       "id": "p18",
-      "title": "Shojo-Inspired Portrait",
+      "title": "Concept Art & Visual Development — Systematic Variation with disciplined proportion / LEGACY p18",
       "domainId": "art",
-      "description": "A delicate expressive portrait with decorative visual rhythm.",
+      "description": "A reusable, subject-neutral concept art & visual development direction focused on visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "tags": [
-        "anime",
-        "portrait",
-        "shojo"
+        "art",
+        "concept-visual-development",
+        "systematic-variation",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Illustrate an original romantic animation portrait with elegant facial expression, flowing hair shapes, refined linework, delicate highlights, subtle decorative motifs, luminous but restrained colour and a composed editorial crop.",
+      "prompt": "Develop a universal concept art & visual development direction based on systematic variation with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual hierarchy, formal language, mark-making, value structure and expressive control as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable concept art & visual development direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "anime-cartoon"
       ],
-      "subcategoryId": "key-illustration"
+      "subcategoryId": "concept-visual-development"
     },
     {
       "id": "p19",
-      "title": "Western Cartoon Model Sheet",
+      "title": "Character & Creature Design — Visual Tension with disciplined proportion / LEGACY p19",
       "domainId": "art",
-      "description": "A flexible original cartoon character designed for animation.",
+      "description": "A reusable, subject-neutral character & creature design direction focused on visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "tags": [
-        "cartoon",
-        "model-sheet",
-        "western-animation"
+        "art",
+        "character-creature",
+        "visual-tension",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Create an original western cartoon character model sheet with clear shape language, exaggerated but consistent proportions, front side and three-quarter views, mouth and eye expression studies, bold outlines and flat production-ready colours.",
+      "prompt": "Develop a universal character & creature design direction based on visual tension with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual hierarchy, formal language, mark-making, value structure and expressive control as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable character & creature design direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "anime-cartoon"
       ],
@@ -348,18 +386,20 @@
     },
     {
       "id": "p20",
-      "title": "Rubber-Hose Cartoon Motion",
+      "title": "Animation & Motion Design — Quiet Contrast with disciplined proportion / LEGACY p20",
       "domainId": "video",
-      "description": "A vintage-inspired animation action pose and motion concept.",
+      "description": "A reusable, subject-neutral animation & motion design direction focused on temporal rhythm, shot grammar, movement continuity and editorial clarity.",
       "tags": [
-        "cartoon",
-        "rubber-hose",
-        "animation"
+        "video",
+        "animation-motion",
+        "quiet-contrast",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Create a short looping rubber-hose animation concept featuring an original character, elastic limbs, rhythmic squash and stretch, graphic silhouette, simple staging, vintage-inspired monochrome accents and clean frame-to-frame continuity.",
+      "prompt": "Develop a universal animation & motion design direction based on quiet contrast with disciplined proportion. Establish a clear hierarchy of primary, secondary and supporting decisions. Use temporal rhythm, shot grammar, movement continuity and editorial clarity as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable animation & motion design direction using temporal rhythm, shot grammar, movement continuity and editorial clarity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "anime-cartoon"
       ],
@@ -367,227 +407,251 @@
     },
     {
       "id": "p21",
-      "title": "Stop-Motion Felt Character",
+      "title": "Fine Art & Painting — Structural Reduction through deliberate negative space / LEGACY p21",
       "domainId": "art",
-      "description": "A tactile handcrafted character with miniature-set charm.",
+      "description": "A reusable, subject-neutral fine art & painting direction focused on visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "tags": [
-        "cartoon",
-        "stop-motion",
-        "felt"
+        "art",
+        "fine-art-painting",
+        "structural-reduction",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Design an original stop-motion character made from felt, wool and handmade fabric, visible stitching, tactile fibres, imperfect handcrafted edges, expressive eyes, soft miniature studio lighting and a charming physical presence.",
+      "prompt": "Develop a universal fine art & painting direction based on structural reduction through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual hierarchy, formal language, mark-making, value structure and expressive control as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable fine art & painting direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "anime-cartoon"
       ],
-      "subcategoryId": "character-creature"
+      "subcategoryId": "fine-art-painting"
     },
     {
       "id": "p22",
-      "title": "Saturday-Morning Cartoon Scene",
+      "title": "Abstract & Geometric Art — Rhythmic Hierarchy through deliberate negative space / LEGACY p22",
       "domainId": "art",
-      "description": "A bright graphic scene built around readable staging.",
+      "description": "A reusable, subject-neutral abstract & geometric art direction focused on visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "tags": [
-        "cartoon",
-        "retro",
-        "environment"
+        "art",
+        "abstract-geometric",
+        "rhythmic-hierarchy",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Illustrate an original Saturday-morning cartoon scene with bold silhouettes, energetic perspective, simplified architectural shapes, expressive environmental details, bright controlled palette, clean outlines and clear foreground-midground-background separation.",
+      "prompt": "Develop a universal abstract & geometric art direction based on rhythmic hierarchy through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual hierarchy, formal language, mark-making, value structure and expressive control as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable abstract & geometric art direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "anime-cartoon"
       ],
-      "subcategoryId": "key-illustration"
+      "subcategoryId": "abstract-geometric"
     },
     {
       "id": "p23",
-      "title": "Designer Vinyl Figure",
+      "title": "Industrial Design — Controlled Asymmetry through deliberate negative space / LEGACY p23",
       "domainId": "3d-objects",
-      "description": "A premium collectible figure with simplified sculptural character design.",
+      "description": "A reusable, subject-neutral industrial design direction focused on product architecture, user needs, function, ergonomics, manufacturability and assembly..",
       "tags": [
-        "toy",
-        "vinyl",
-        "collectible"
+        "3d-objects",
+        "industrial-design",
+        "controlled-asymmetry",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Render an original designer vinyl collectible figure with a distinctive sculptural silhouette, smooth matte vinyl, precise moulded details, controlled studio reflections, neutral seamless backdrop, premium product lighting and front three-quarter presentation.",
+      "prompt": "Develop a universal industrial design direction based on controlled asymmetry through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use product architecture, user needs, function, ergonomics, manufacturability and assembly. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply product architecture, user needs, function, ergonomics, manufacturability and assembly. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "toys-collectibles"
       ],
-      "subcategoryId": "props-collectibles"
+      "subcategoryId": "industrial-design"
     },
     {
       "id": "p24",
-      "title": "Blind-Box Figure Series",
+      "title": "Product Form & Development — Tonal Compression through deliberate negative space / LEGACY p24",
       "domainId": "3d-objects",
-      "description": "A cohesive family of collectible figures designed as a series.",
+      "description": "A reusable, subject-neutral product form & development direction focused on primary volumes, proportion, design iteration, interfaces and coherent product language..",
       "tags": [
-        "toy",
-        "blind-box",
-        "series"
+        "3d-objects",
+        "product-form-development",
+        "tonal-compression",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Develop a cohesive blind-box collectible figure series of six original characters, shared scale and material language, distinct silhouettes and colour identities, consistent product photography, arranged as a premium retail collection.",
+      "prompt": "Develop a universal product form & development direction based on tonal compression through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use primary volumes, proportion, design iteration, interfaces and coherent product language. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply primary volumes, proportion, design iteration, interfaces and coherent product language. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "toys-collectibles"
       ],
-      "subcategoryId": "props-collectibles"
+      "subcategoryId": "product-form-development"
     },
     {
       "id": "p25",
-      "title": "Articulated Action Figure",
+      "title": "Furniture & Lighting — Material Contrast through deliberate negative space / LEGACY p25",
       "domainId": "3d-objects",
-      "description": "A production-aware action figure with visible articulation.",
+      "description": "A reusable, subject-neutral furniture & lighting direction focused on human scale, structural logic, ergonomics, stability, illumination and material construction..",
       "tags": [
-        "toy",
-        "action-figure",
-        "engineering"
+        "3d-objects",
+        "furniture-lighting",
+        "material-contrast",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Design an original premium action figure with functional articulation at shoulders, elbows, wrists, hips, knees and ankles, layered costume components, interchangeable hands, realistic joint engineering and a clean collector product render.",
+      "prompt": "Develop a universal furniture & lighting direction based on material contrast through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use human scale, structural logic, ergonomics, stability, illumination and material construction. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply human scale, structural logic, ergonomics, stability, illumination and material construction. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "toys-collectibles"
       ],
-      "subcategoryId": "props-collectibles"
+      "subcategoryId": "furniture-lighting"
     },
     {
       "id": "p26",
-      "title": "Museum-Grade Collectible Statue",
+      "title": "Sculptural Forms — Modular Continuity through deliberate negative space / LEGACY p26",
       "domainId": "3d-objects",
-      "description": "A high-end display statue with sculptural finish and display base.",
+      "description": "A reusable, subject-neutral sculptural forms direction focused on mass, void, balance, silhouette, surface continuity and spatial presence..",
       "tags": [
-        "collectible",
-        "statue",
-        "sculpture"
+        "3d-objects",
+        "sculptural-forms",
+        "modular-continuity",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Create a museum-grade collectible statue of an original fantasy subject, intricate sculpted surface detail, layered material finishes, carefully engineered support structure, premium display plinth, dramatic but readable studio lighting.",
+      "prompt": "Develop a universal sculptural forms direction based on modular continuity through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use mass, void, balance, silhouette, surface continuity and spatial presence. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply mass, void, balance, silhouette, surface continuity and spatial presence. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "toys-collectibles"
       ],
-      "subcategoryId": "props-collectibles"
+      "subcategoryId": "sculptural-forms"
     },
     {
       "id": "p27",
-      "title": "Plush Character Prototype",
+      "title": "Architectural Objects — Spatial Restraint through deliberate negative space / LEGACY p27",
       "domainId": "3d-objects",
-      "description": "A manufacturable plush character with soft material definition.",
+      "description": "A reusable, subject-neutral architectural objects direction focused on scale, structural expression, modular logic, spatial relationships and construction detail..",
       "tags": [
-        "toy",
-        "plush",
-        "soft-toy"
+        "3d-objects",
+        "architectural-objects",
+        "spatial-restraint",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Design an original plush collectible with simplified sewn pattern pieces, soft pile fabric, embroidered facial details, visible seam placement, stable sitting proportions, manufacturable construction and clean catalogue photography.",
+      "prompt": "Develop a universal architectural objects direction based on spatial restraint through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use scale, structural expression, modular logic, spatial relationships and construction detail. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply scale, structural expression, modular logic, spatial relationships and construction detail. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "toys-collectibles"
       ],
-      "subcategoryId": "props-collectibles"
+      "subcategoryId": "architectural-objects"
     },
     {
       "id": "p28",
-      "title": "Die-Cast Vehicle Collectible",
+      "title": "Material & Surface Design — Expressive Abstraction through deliberate negative space / LEGACY p28",
       "domainId": "3d-objects",
-      "description": "A miniature vehicle collectible with precise paint and metal finish.",
+      "description": "A reusable, subject-neutral material & surface design direction focused on surface response, finish transitions, edge treatment, wear logic and physical plausibility..",
       "tags": [
-        "toy",
-        "die-cast",
-        "vehicle"
+        "3d-objects",
+        "material-surface-design",
+        "expressive-abstraction",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Render a premium 1:64 scale die-cast vehicle collectible, accurate miniature proportions, crisp tampo graphics, metallic paint, transparent glazing, detailed wheels, realistic casting seams and neutral collector display lighting.",
+      "prompt": "Develop a universal material & surface design direction based on expressive abstraction through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use surface response, finish transitions, edge treatment, wear logic and physical plausibility. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply surface response, finish transitions, edge treatment, wear logic and physical plausibility. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "toys-collectibles"
       ],
-      "subcategoryId": "props-collectibles"
+      "subcategoryId": "material-surface-design"
     },
     {
       "id": "p29",
-      "title": "Premium Toy Packaging",
+      "title": "Graphic Design — Precision Alignment through deliberate negative space / LEGACY p29",
       "domainId": "design",
-      "description": "A shelf-ready packaging system for a collectible figure.",
+      "description": "A reusable, subject-neutral graphic design direction focused on visual communication, hierarchy, grids, image-text relationships and reproducible systems..",
       "tags": [
-        "toy",
-        "packaging",
-        "retail"
+        "design",
+        "graphic-design",
+        "precision-alignment",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Design premium collectible toy packaging with a strong front-panel hierarchy, clear product window, restrained typography, series identification, colour-coded edition marker, side-panel character artwork and a practical retail-ready dieline presentation.",
+      "prompt": "Develop a universal graphic design direction based on precision alignment through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual communication, hierarchy, grids, image-text relationships and reproducible systems. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply visual communication, hierarchy, grids, image-text relationships and reproducible systems. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "toys-collectibles"
       ],
-      "subcategoryId": "packaging"
+      "subcategoryId": "graphic-design"
     },
     {
       "id": "p30",
-      "title": "Blister-Pack Collectible",
+      "title": "Documentary & Street — Organic Geometry through deliberate negative space / LEGACY p30",
       "domainId": "photo",
-      "description": "A retail blister pack photographed as a premium product.",
+      "description": "A reusable, subject-neutral documentary & street direction focused on optical behaviour, exposure, focus, lighting ratios and photographic intent.",
       "tags": [
-        "toy",
-        "blister-pack",
-        "product-photo"
+        "photo",
+        "documentary-street",
+        "organic-geometry",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Photograph an original collectible action figure inside a clear blister pack on a printed backing card, realistic plastic reflections, crisp typography, accurate scale cues, controlled glare and premium retail catalogue lighting.",
+      "prompt": "Develop a universal documentary & street direction based on organic geometry through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use optical behaviour, exposure, focus, lighting ratios and photographic intent as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable documentary & street direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "toys-collectibles"
       ],
-      "subcategoryId": "product-still-life"
+      "subcategoryId": "documentary-street"
     },
     {
       "id": "p31",
-      "title": "Miniature Diorama Display",
+      "title": "Mechanical & Functional Objects — Functional Clarity through deliberate negative space / LEGACY p31",
       "domainId": "3d-objects",
-      "description": "A small-scale scene built for a collectible display.",
+      "description": "A reusable, subject-neutral mechanical & functional objects direction focused on part hierarchy, tolerances, joints, motion, clearances and functional construction..",
       "tags": [
-        "toy",
-        "diorama",
-        "miniature"
+        "3d-objects",
+        "mechanical-functional-objects",
+        "functional-clarity",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Create a highly detailed miniature diorama for a collectible figure, layered scenic depth, convincing scale texture, hand-finished props, integrated display base, controlled focal lighting and a clean three-quarter collector presentation.",
+      "prompt": "Develop a universal mechanical & functional objects direction based on functional clarity through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use part hierarchy, tolerances, joints, motion, clearances and functional construction. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply part hierarchy, tolerances, joints, motion, clearances and functional construction. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "toys-collectibles"
       ],
-      "subcategoryId": "props-collectibles"
+      "subcategoryId": "mechanical-functional-objects"
     },
     {
       "id": "p32",
-      "title": "Toy Photography Campaign",
+      "title": "Commercial & Campaign — Optical Balance through deliberate negative space / LEGACY p32",
       "domainId": "photo",
-      "description": "A dynamic studio campaign image for a collectible toy.",
+      "description": "A reusable, subject-neutral commercial & campaign direction focused on optical behaviour, exposure, focus, lighting ratios and photographic intent.",
       "tags": [
-        "toy",
-        "photography",
-        "campaign"
+        "photo",
+        "commercial-campaign",
+        "optical-balance",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Create a premium toy photography campaign featuring an original collectible figure, miniature practical set, dramatic scale illusion, carefully controlled rim light, tactile surface detail, energetic composition and polished commercial art direction.",
+      "prompt": "Develop a universal commercial & campaign direction based on optical balance through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use optical behaviour, exposure, focus, lighting ratios and photographic intent as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable commercial & campaign direction using optical behaviour, exposure, focus, lighting ratios and photographic intent. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "toys-collectibles"
       ],
@@ -595,37 +659,41 @@
     },
     {
       "id": "p33",
-      "title": "Seamless Concrete Texture",
+      "title": "Wood Grain & Timber — Layered Complexity through deliberate negative space / LEGACY p33",
       "domainId": "textures",
-      "description": "A tileable industrial surface map with no visible seams.",
+      "description": "A reusable, subject-neutral wood grain & timber direction focused on pattern scale, repetition, directional structure, surface variation and seamless continuity.",
       "tags": [
-        "texture",
-        "seamless",
-        "concrete"
+        "textures",
+        "wood-grain",
+        "layered-complexity",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Generate a perfectly seamless square concrete texture, evenly distributed mineral aggregate, subtle pores and micro-cracks, neutral diffuse lighting, no cast shadows, no perspective, no vignette, uniform scale and physically plausible surface detail.",
+      "prompt": "Develop a universal wood grain & timber direction based on layered complexity through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use pattern scale, repetition, directional structure, surface variation and seamless continuity as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable wood grain & timber direction using pattern scale, repetition, directional structure, surface variation and seamless continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "material-atlas"
       ],
-      "subcategoryId": "pbr-seamless"
+      "subcategoryId": "wood-grain"
     },
     {
       "id": "p34",
-      "title": "Brushed Metal Material",
+      "title": "Metals & Alloys — Minimal Intervention through deliberate negative space / LEGACY p34",
       "domainId": "materials",
-      "description": "A physically plausible brushed metal surface reference.",
+      "description": "A reusable, subject-neutral metals & alloys direction focused on physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
       "tags": [
-        "material",
-        "metal",
-        "pbr"
+        "materials",
+        "metals-alloys",
+        "minimal-intervention",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Create a neutral material reference of brushed aluminium, fine directional machining lines, anisotropic reflection, subtle micro-scratches, accurate metallic response, flat evenly lit presentation and no surrounding objects.",
+      "prompt": "Develop a universal metals & alloys direction based on minimal intervention through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use physical properties, microstructure, reflectance, fabrication logic and finish behaviour as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable metals & alloys direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "material-atlas"
       ],
@@ -633,292 +701,324 @@
     },
     {
       "id": "p35",
-      "title": "Fabric Weave Macro",
+      "title": "Stone & Concrete — Dynamic Proportion through deliberate negative space / LEGACY p35",
       "domainId": "textures",
-      "description": "A close-up textile surface with repeatable woven structure.",
+      "description": "A reusable, subject-neutral stone & concrete direction focused on pattern scale, repetition, directional structure, surface variation and seamless continuity.",
       "tags": [
-        "texture",
-        "fabric",
-        "macro"
+        "textures",
+        "stone-concrete",
+        "dynamic-proportion",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Produce a high-resolution macro study of a technical woven textile, visible warp and weft structure, subtle fibre variation, consistent repeat scale, soft raking light and a neutral colour-managed reference presentation.",
+      "prompt": "Develop a universal stone & concrete direction based on dynamic proportion through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use pattern scale, repetition, directional structure, surface variation and seamless continuity as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable stone & concrete direction using pattern scale, repetition, directional structure, surface variation and seamless continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "material-atlas"
       ],
-      "subcategoryId": "textiles-fibres"
+      "subcategoryId": "stone-concrete"
     },
     {
       "id": "p36",
-      "title": "Chromatic Palette Architecture",
+      "title": "UI / UX Design — Surface Rhythm through deliberate negative space / LEGACY p36",
       "domainId": "design",
-      "description": "A modular colour system applied to a geometric composition.",
+      "description": "A reusable, subject-neutral ui / ux design direction focused on user journeys, interaction states, accessibility, feedback and interface consistency..",
       "tags": [
-        "colour",
-        "palette",
-        "system"
+        "design",
+        "ui-ux-design",
+        "surface-rhythm",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Construct a modular architectural colour study using a disciplined four-role palette: dominant 55 percent, disruptor 25 percent, counterpoint 15 percent and accent 5 percent; preserve legibility, balance and clear colour relationships.",
+      "prompt": "Develop a universal ui / ux design direction based on surface rhythm through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use user journeys, interaction states, accessibility, feedback and interface consistency. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply user journeys, interaction states, accessibility, feedback and interface consistency. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "chromatic-systems"
       ],
-      "subcategoryId": "digital-ui"
+      "subcategoryId": "ui-ux-design"
     },
     {
       "id": "p37",
-      "title": "Colour-Field Geometry",
+      "title": "Fine Art & Painting — Directional Flow through deliberate negative space / LEGACY p37",
       "domainId": "art",
-      "description": "A reduced abstract artwork based on colour relationships.",
+      "description": "A reusable, subject-neutral fine art & painting direction focused on visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "tags": [
-        "abstract",
-        "colour-field",
-        "geometry"
+        "art",
+        "fine-art-painting",
+        "directional-flow",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Create a precise colour-field composition from a small number of geometric planes, deliberate proportion, controlled edge relationships, balanced negative space, flat matte surfaces and a coherent chromatic hierarchy.",
+      "prompt": "Develop a universal fine art & painting direction based on directional flow through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual hierarchy, formal language, mark-making, value structure and expressive control as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable fine art & painting direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "chromatic-systems",
         "style-operators"
       ],
-      "subcategoryId": "abstract-geometric"
+      "subcategoryId": "fine-art-painting"
     },
     {
       "id": "p38",
-      "title": "Optical Light Refraction",
+      "title": "Optical & Lens Effects — Systematic Variation through deliberate negative space / LEGACY p38",
       "domainId": "effects",
-      "description": "A controlled light effect study through transparent material.",
+      "description": "A reusable, subject-neutral optical & lens effects direction focused on light behaviour, optical coherence, atmospheric depth and controlled post-processing.",
       "tags": [
-        "effect",
-        "refraction",
-        "glass"
+        "effects",
+        "optics-lens",
+        "systematic-variation",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Visualise controlled optical refraction through thick transparent glass, physically plausible bending and dispersion, precise caustic highlights, dark neutral environment, crisp material boundaries and no excessive bloom.",
+      "prompt": "Develop a universal optical & lens effects direction based on systematic variation through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use light behaviour, optical coherence, atmospheric depth and controlled post-processing as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable optical & lens effects direction using light behaviour, optical coherence, atmospheric depth and controlled post-processing. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [],
       "subcategoryId": "optics-lens"
     },
     {
       "id": "p39",
-      "title": "Creative Director Agent",
+      "title": "Automation & Tool Use — Visual Tension through deliberate negative space / LEGACY p39",
       "domainId": "agents",
-      "description": "A structured agent prompt for turning briefs into creative direction.",
+      "description": "A reusable, subject-neutral automation & tool use direction focused on role boundaries, explicit instructions, input validation, decision logic and measurable outputs.",
       "tags": [
-        "agent",
-        "creative-direction",
-        "system-prompt"
+        "agents",
+        "automation-tool-use",
+        "visual-tension",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "You are a senior creative director. Convert the user's brief into a concise creative strategy, identify audience and intended outcome, propose three differentiated directions, define visual principles, flag missing constraints and produce an actionable production brief. Do not invent user requirements.",
+      "prompt": "Develop a universal automation & tool use direction based on visual tension through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use role boundaries, explicit instructions, input validation, decision logic and measurable outputs as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable automation & tool use direction using role boundaries, explicit instructions, input validation, decision logic and measurable outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "creative-workflows"
       ],
-      "subcategoryId": "prompt-engineering"
+      "subcategoryId": "automation-tool-use"
     },
     {
       "id": "p40",
-      "title": "Prompt Refinement Agent",
+      "title": "Multi-agent Systems — Quiet Contrast through deliberate negative space / LEGACY p40",
       "domainId": "agents",
-      "description": "An agent workflow for improving prompts without losing intent.",
+      "description": "A reusable, subject-neutral multi-agent systems direction focused on role boundaries, explicit instructions, input validation, decision logic and measurable outputs.",
       "tags": [
-        "agent",
-        "prompt-engineering",
-        "workflow"
+        "agents",
+        "multi-agent-systems",
+        "quiet-contrast",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Act as a prompt editor. Preserve the user's subject and intent, identify ambiguity, separate subject, medium, style, composition, lighting and technical constraints, then return one refined prompt and a short change log. Never add contradictory instructions.",
+      "prompt": "Develop a universal multi-agent systems direction based on quiet contrast through deliberate negative space. Establish a clear hierarchy of primary, secondary and supporting decisions. Use role boundaries, explicit instructions, input validation, decision logic and measurable outputs as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable multi-agent systems direction using role boundaries, explicit instructions, input validation, decision logic and measurable outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "creative-workflows"
       ],
-      "subcategoryId": "prompt-engineering"
+      "subcategoryId": "multi-agent-systems"
     },
     {
       "id": "p41",
-      "title": "Procedural Pattern System",
+      "title": "Procedural Graphics — Structural Reduction using a coherent visual grammar / LEGACY p41",
       "domainId": "generative-systems",
-      "description": "A parameterised repeat pattern with controlled variation.",
+      "description": "A reusable, subject-neutral procedural graphics direction focused on parameter relationships, rule hierarchies, controlled variation and reproducible outputs.",
       "tags": [
-        "generative",
-        "pattern",
-        "procedural"
+        "generative-systems",
+        "procedural-graphics",
+        "structural-reduction",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Design a procedural pattern system with adjustable scale, rotation, density, spacing and seed. Maintain consistent geometry, controlled variation, seamless tiling and reproducible outputs; document the parameter ranges and visual effect of each control.",
+      "prompt": "Develop a universal procedural graphics direction based on structural reduction using a coherent visual grammar. Establish a clear hierarchy of primary, secondary and supporting decisions. Use parameter relationships, rule hierarchies, controlled variation and reproducible outputs as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable procedural graphics direction using parameter relationships, rule hierarchies, controlled variation and reproducible outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "creative-workflows"
       ],
-      "subcategoryId": "algorithmic-art"
+      "subcategoryId": "procedural-graphics"
     },
     {
       "id": "p42",
-      "title": "Cinematic Environment Sequence",
+      "title": "Brand & Commercial Film — Rhythmic Hierarchy using a coherent visual grammar / LEGACY p42",
       "domainId": "video",
-      "description": "A short shot sequence that establishes a coherent environment.",
+      "description": "A reusable, subject-neutral brand & commercial film direction focused on temporal rhythm, shot grammar, movement continuity and editorial clarity.",
       "tags": [
         "video",
-        "cinematic",
-        "sequence"
+        "brand-commercial",
+        "rhythmic-hierarchy",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Plan a six-shot cinematic environment sequence with establishing wide, directional movement, detail insert, reveal, character-scale reference and closing composition. Maintain spatial continuity, consistent lighting logic and deliberate camera language.",
+      "prompt": "Develop a universal brand & commercial film direction based on rhythmic hierarchy using a coherent visual grammar. Establish a clear hierarchy of primary, secondary and supporting decisions. Use temporal rhythm, shot grammar, movement continuity and editorial clarity as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable brand & commercial film direction using temporal rhythm, shot grammar, movement continuity and editorial clarity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [],
-      "subcategoryId": "short-form-social"
+      "subcategoryId": "brand-commercial"
     },
     {
       "id": "p43",
-      "title": "Product Turntable Render",
+      "title": "Abstract 3D Forms — Controlled Asymmetry using a coherent visual grammar / LEGACY p43",
       "domainId": "3d-objects",
-      "description": "A clean multi-angle render sequence for a designed object.",
+      "description": "A reusable, subject-neutral abstract 3d forms direction focused on parametric geometry, repetition, deformation, proportion and formal experimentation..",
       "tags": [
-        "3d",
-        "product",
-        "turntable"
+        "3d-objects",
+        "abstract-3d-forms",
+        "controlled-asymmetry",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Create a studio turntable render of an original designed object, consistent camera distance and focal length, neutral background, accurate contact shadow, stable exposure and evenly spaced rotational views for product evaluation.",
+      "prompt": "Develop a universal abstract 3d forms direction based on controlled asymmetry using a coherent visual grammar. Establish a clear hierarchy of primary, secondary and supporting decisions. Use parametric geometry, repetition, deformation, proportion and formal experimentation. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply parametric geometry, repetition, deformation, proportion and formal experimentation. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [],
-      "subcategoryId": "product-industrial"
+      "subcategoryId": "abstract-3d-forms"
     },
     {
       "id": "p44",
-      "title": "Architectural Worldbuilding",
+      "title": "Fantasy & Mythic Worlds — Tonal Compression using a coherent visual grammar / LEGACY p44",
       "domainId": "worlds",
-      "description": "A coherent fictional built environment with functional logic.",
+      "description": "A reusable, subject-neutral fantasy & mythic worlds direction focused on spatial logic, scale relationships, environmental systems and visual continuity.",
       "tags": [
-        "worldbuilding",
-        "architecture",
-        "environment"
+        "worlds",
+        "fantasy-mythic",
+        "tonal-compression",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Develop a believable fictional urban district with a clear climate, material culture, infrastructure logic, building typologies, circulation routes and human-scale details. Present a wide establishing view and a concise environmental design rationale.",
+      "prompt": "Develop a universal fantasy & mythic worlds direction based on tonal compression using a coherent visual grammar. Establish a clear hierarchy of primary, secondary and supporting decisions. Use spatial logic, scale relationships, environmental systems and visual continuity as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable fantasy & mythic worlds direction using spatial logic, scale relationships, environmental systems and visual continuity. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [],
-      "subcategoryId": "architecture-urban"
+      "subcategoryId": "fantasy-mythic"
     },
     {
       "id": "p45",
-      "title": "Graphic Identity System",
+      "title": "Typography & Lettering — Material Contrast using a coherent visual grammar / LEGACY p45",
       "domainId": "design",
-      "description": "A scalable visual identity with a consistent design grammar.",
+      "description": "A reusable, subject-neutral typography & lettering direction focused on type anatomy, hierarchy, spacing, rhythm, legibility and expressive letterform systems..",
       "tags": [
-        "branding",
-        "identity",
-        "graphic-design"
+        "design",
+        "typography-lettering",
+        "material-contrast",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Develop a complete visual identity system for a fictional contemporary studio: logo construction principles, typography hierarchy, colour palette, graphic devices, layout grid and three realistic applications. Prioritise consistency and reproducibility.",
+      "prompt": "Develop a universal typography & lettering direction based on material contrast using a coherent visual grammar. Establish a clear hierarchy of primary, secondary and supporting decisions. Use type anatomy, hierarchy, spacing, rhythm, legibility and expressive letterform systems. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply type anatomy, hierarchy, spacing, rhythm, legibility and expressive letterform systems. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [],
-      "subcategoryId": "brand-identity"
+      "subcategoryId": "typography-lettering"
     },
     {
       "id": "p46",
-      "title": "Spatial Sound Environment",
+      "title": "Mixing & Mastering — Modular Continuity using a coherent visual grammar / LEGACY p46",
       "domainId": "audio",
-      "description": "A layered spatial audio brief for an immersive environment.",
+      "description": "A reusable, subject-neutral mixing & mastering direction focused on frequency balance, rhythmic structure, timbre, dynamics and spatial placement.",
       "tags": [
         "audio",
-        "spatial",
-        "sound-design"
+        "mixing-mastering",
+        "modular-continuity",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Compose a spatial sound environment with a stable low-frequency foundation, distinct near and distant layers, controlled transient events, evolving movement and clear frequency separation. Specify the listener position and intended emotional effect.",
+      "prompt": "Develop a universal mixing & mastering direction based on modular continuity using a coherent visual grammar. Establish a clear hierarchy of primary, secondary and supporting decisions. Use frequency balance, rhythmic structure, timbre, dynamics and spatial placement as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable mixing & mastering direction using frequency balance, rhythmic structure, timbre, dynamics and spatial placement. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [],
-      "subcategoryId": "interactive-game-audio"
+      "subcategoryId": "mixing-mastering"
     },
     {
       "id": "p47",
-      "title": "Atmospheric Fog and Light",
+      "title": "Motion, Speed & Digital Glitch — Spatial Restraint using a coherent visual grammar / LEGACY p47",
       "domainId": "effects",
-      "description": "A physically legible atmosphere with layered depth.",
+      "description": "A reusable, subject-neutral motion, speed & digital glitch direction focused on light behaviour, optical coherence, atmospheric depth and controlled post-processing.",
       "tags": [
         "effects",
-        "fog",
-        "lighting"
+        "motion-glitch",
+        "spatial-restraint",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Create an atmospheric scene with physically coherent volumetric fog, visible light scattering, layered depth cues, readable silhouettes and restrained highlight intensity. Preserve subject clarity and avoid uniform haze.",
+      "prompt": "Develop a universal motion, speed & digital glitch direction based on spatial restraint using a coherent visual grammar. Establish a clear hierarchy of primary, secondary and supporting decisions. Use light behaviour, optical coherence, atmospheric depth and controlled post-processing as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable motion, speed & digital glitch direction using light behaviour, optical coherence, atmospheric depth and controlled post-processing. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [],
-      "subcategoryId": "lighting-illumination"
+      "subcategoryId": "motion-glitch"
     },
     {
       "id": "p48",
-      "title": "AI Research Agent",
+      "title": "Multi-agent Systems — Expressive Abstraction using a coherent visual grammar / LEGACY p48",
       "domainId": "agents",
-      "description": "A research agent that structures sources and separates evidence from inference.",
+      "description": "A reusable, subject-neutral multi-agent systems direction focused on role boundaries, explicit instructions, input validation, decision logic and measurable outputs.",
       "tags": [
-        "agent",
-        "research",
-        "fact-checking"
+        "agents",
+        "multi-agent-systems",
+        "expressive-abstraction",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "You are a research agent. Break the question into verifiable claims, gather primary sources first, record publication dates, distinguish source evidence from inference, identify contradictions and return a concise answer with traceable citations. Never fabricate sources.",
+      "prompt": "Develop a universal multi-agent systems direction based on expressive abstraction using a coherent visual grammar. Establish a clear hierarchy of primary, secondary and supporting decisions. Use role boundaries, explicit instructions, input validation, decision logic and measurable outputs as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable multi-agent systems direction using role boundaries, explicit instructions, input validation, decision logic and measurable outputs. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "creative-workflows"
       ],
-      "subcategoryId": "research-synthesis"
+      "subcategoryId": "multi-agent-systems"
     },
     {
       "id": "p49",
-      "title": "Low-Poly Environment Kit",
+      "title": "Architectural Objects — Precision Alignment using a coherent visual grammar / LEGACY p49",
       "domainId": "3d-objects",
-      "description": "A coherent modular asset kit for real-time environments.",
+      "description": "A reusable, subject-neutral architectural objects direction focused on scale, structural expression, modular logic, spatial relationships and construction detail..",
       "tags": [
-        "3d",
-        "low-poly",
-        "game-assets"
+        "3d-objects",
+        "architectural-objects",
+        "precision-alignment",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Design a modular low-poly environment asset kit with consistent grid scale, shared bevel language, restrained material count, reusable wall floor and prop modules, clean pivots and an orthographic presentation sheet.",
+      "prompt": "Develop a universal architectural objects direction based on precision alignment using a coherent visual grammar. Establish a clear hierarchy of primary, secondary and supporting decisions. Use scale, structural expression, modular logic, spatial relationships and construction detail. as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Apply scale, structural expression, modular logic, spatial relationships and construction detail. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [],
-      "subcategoryId": "architecture-structures"
+      "subcategoryId": "architectural-objects"
     },
     {
       "id": "p50",
-      "title": "Character Costume Design",
+      "title": "Concept Art & Visual Development — Organic Geometry using a coherent visual grammar / LEGACY p50",
       "domainId": "art",
-      "description": "A practical costume concept with clear material and silhouette logic.",
+      "description": "A reusable, subject-neutral concept art & visual development direction focused on visual hierarchy, formal language, mark-making, value structure and expressive control.",
       "tags": [
-        "character",
-        "costume",
-        "concept-art"
+        "art",
+        "concept-visual-development",
+        "organic-geometry",
+        "universal",
+        "subject-neutral"
       ],
-      "prompt": "Design an original character costume with a readable silhouette, functional garment layering, material contrast, construction details, controlled accessories and front-back turnaround views. Keep the design coherent and production-ready.",
+      "prompt": "Develop a universal concept art & visual development direction based on organic geometry using a coherent visual grammar. Establish a clear hierarchy of primary, secondary and supporting decisions. Use visual hierarchy, formal language, mark-making, value structure and expressive control as the governing framework, balancing consistency with deliberate variation. Define the relationships between scale, proportion, rhythm, contrast, detail and negative space where relevant. Keep the instruction adaptable: do not prescribe a particular subject, character, location, scene, object arrangement or campaign concept. Treat the creative brief as the variable and the visual or technical system as the reusable method. Develop a reusable concept art & visual development direction using visual hierarchy, formal language, mark-making, value structure and expressive control. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief. Maintain coherence across iterations, make constraints explicit, and ensure that every formal choice has a clear purpose.",
       "status": "published",
       "visibility": "public",
-      "version": 1,
+      "version": 2,
       "collectionIds": [
         "style-operators"
       ],
-      "subcategoryId": "character-creature"
+      "subcategoryId": "concept-visual-development"
     }
   ]
 }
