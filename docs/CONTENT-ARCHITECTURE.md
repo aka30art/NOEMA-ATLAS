@@ -1,19 +1,63 @@
 # NOEMA ATLAS — Content Architecture
 
-## Phase 2B — Universal domains and specialist collections
+## Current taxonomy — Stage 1 and Stage 2
 
-The catalogue separates universal creative domains from specialist collections and departments:
+NOEMA ATLAS uses a three-level taxonomy:
 
-- **Universal domains** classify the creative task: ART, DESIGN, PHOTO, VIDEO, AGENTS, MATERIALS, TEXTURES, EFFECTS, 3D & OBJECTS, WORLDS, AUDIO, GENERATIVE SYSTEMS, TOYS, COLLECTIBLES and COMPLEX & DETAIL.
-- **MATERIALS** contains 23 standalone universal material prompts. Glass and ceramics are separated into individual types, including soda-lime glass, borosilicate glass, optical glass, porcelain, stoneware and technical ceramics. Material prompts do not inherit complex specification language.
-- **COMPLEX & DETAIL** preserves the 200 former specification-heavy MATERIALS prompts as a separate department for advanced creative requirements.
-- **Specialist collections** group dedicated creative universes across domains. Initial specialist collections are ANIME & CARTOON and TOYS & COLLECTIBLES.
+**Domain → Subcategory → Individual prompt**
 
-A prompt has one canonical record and may be indexed into multiple collections through `collectionIds`. Each collection maintains the reciprocal `promptIds` index. The content validator checks both sides of this relationship. The library can filter by domain and collection without duplicating prompt records.
+Cross-domain collections are separate curated shelves. They can reference a prompt without changing its domain ownership or duplicating its canonical record.
 
-The catalogue contains 2,823 published public prompt records across 15 domains. MATERIALS contains 23 individually defined universal material prompts; COMPLEX & DETAIL contains the 200 former advanced MATERIALS prompts. The other 13 original domains and COMPLEX & DETAIL retain the 200-prompt minimum. Six curated collections remain available. The original 50 records remain in `data/prompts.json`; domain-specific additions are stored in `data/prompts/<domain-id>.json`. MATERIALS uses a quality-led 20-prompt minimum and currently contains 23 material-specific prompts; all other domains retain a 200-prompt minimum. This keeps each file small, makes discipline-level updates reviewable and avoids one oversized catalogue payload.
+The current catalogue contains **15 domains and 144 subcategories**. Domain responsibility and routing boundaries, together with the complete subcategory map, are documented in [TAXONOMY-MAP.md](TAXONOMY-MAP.md).
 
-## Phase 2A.2
+### Domain ownership
+
+- **ART** owns expressive image-making and visual artwork.
+- **DESIGN** owns functional visual communication and design systems.
+- **PHOTO** owns still-image capture and photographic interpretation.
+- **VIDEO** owns time-based image-making and moving-image sequences.
+- **AGENTS** owns AI-agent instructions, operations, tool use and evaluation.
+- **MATERIALS** owns physical material identity, properties, manufacture and behaviour.
+- **TEXTURES** owns surface appearance, pattern, wear and texture-map work.
+- **EFFECTS** owns applied visual phenomena and treatments.
+- **3D & OBJECTS** owns individual three-dimensional objects, assets and their construction.
+- **WORLDS** owns complete built, natural and imagined environments.
+- **AUDIO** owns music and sound creation and production.
+- **GENERATIVE SYSTEMS** owns procedural and computational creative systems.
+- **TOYS** owns physical play products and experiences.
+- **COLLECTIBLES** owns collectible-first objects and collection systems.
+- **COMPLEX & DETAIL** owns technically demanding creative studies where structure, fabrication, precision or performance materially affect the result.
+
+### MATERIALS
+
+MATERIALS contains **23 standalone universal material prompts**. The broad material families remain separate from the named types of glass and ceramics. Each of the 16 glass and ceramic types has its own universal prompt. Material prompts remain subject-neutral and do not inherit the advanced specification language of COMPLEX & DETAIL.
+
+### COMPLEX & DETAIL
+
+COMPLEX & DETAIL contains **200 advanced material studies organised into eight subcategories**: Wood & Timber; Metals & Alloys; Fibres & Textiles; Stone & Minerals; Glass & Ceramics; Polymers & Rubber; Paper, Board & Leather; and Composites & Finishes.
+
+The 200 records are assigned to these subcategories using the material family already named in each title. Their prompt IDs, prompt text, tags, status, visibility and collection relationships remain unchanged. This structure replaces the previous generic catch-all specialism with material-specific advanced routing.
+
+### Collections
+
+Six curated collections remain cross-discipline shelves:
+
+- MATERIAL ATLAS
+- CHROMATIC SYSTEMS
+- STYLE OPERATORS
+- CREATIVE WORKFLOWS
+- ANIME & CARTOON
+- TOYS & COLLECTIBLES
+
+Each prompt has one canonical record and may be indexed in multiple collections through `collectionIds`. Each collection maintains a reciprocal `promptIds` index. The content validator checks both sides of this relationship.
+
+## Catalogue size and storage
+
+The catalogue contains **2,823 published public prompt records across 15 domains**, plus **220 named style-reference records**. MATERIALS contains 23 universal prompt records; COMPLEX & DETAIL contains 200 advanced material studies. The other original domains retain their published records.
+
+The original base records remain in `data/prompts.json`; domain-specific additions are stored in `data/prompts/<domain-id>.json`. The app merges these datasets into a searchable library.
+
+## Phase 2A.2 — Static application
 
 This repository is the canonical source of public NOEMA ATLAS content. The application remains static and deploys through GitHub Pages. No external service or runtime backend is introduced.
 
@@ -27,17 +71,18 @@ This repository is the canonical source of public NOEMA ATLAS content. The appli
 
 ## Stable identifiers
 
-IDs are lowercase slugs and are treated as permanent references. Titles and display names may change without changing IDs. Relationships use IDs, not array positions or display labels.
+Prompt IDs are lowercase slugs and are treated as permanent references. Titles and display names may change without changing IDs. Relationships use IDs, not array positions or display labels. The taxonomy migration preserves every existing prompt ID and collection reference.
 
 ## Prompt record
 
-Required fields: `id`, `title`, `domainId`, `description`, `tags`, `prompt`, `status`, `visibility`, `version`.
+Required fields: `id`, `title`, `domainId`, `description`, `tags`, `prompt`, `status`, `visibility`, `version`, `subcategoryId`.
 
 Optional extension fields include timestamps, collection references, model compatibility and parameters. New fields must be documented and schema-validated.
 
 ## Dataset envelope
 
 Every catalogue dataset uses:
+
 ```json
 { "schemaVersion": "1.0.0", "items": [] }
 ```
