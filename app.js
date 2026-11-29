@@ -284,7 +284,7 @@ function wireInterface(){
  $("#close").onclick=closeDetail;$("#modal").onclick=e=>{if(e.target.id==="modal")closeDetail()};$("#detail-copy").onclick=()=>activePrompt&&copyText(activePrompt.prompt);$("#detail-save").onclick=()=>activePrompt&&savePrompt(activePrompt.id);
  $("#copy").onclick=()=>copyText($("#output").value);$("#save").onclick=()=>{const text=$("#output").value.trim();if(!text)return notify("BUILD A PROMPT FIRST");custom.unshift({id:"custom-"+Date.now(),title:"Custom Prompt",domain:"CUSTOM",subcategory:"CUSTOM",desc:"Prompt assembled in Prompt Builder.",tags:["custom","builder"],prompt:text});storage.set("custom",custom);renderVault();notify("SAVED TO VAULT")};
  $("#clear").onclick=resetBuilder;$("#new").onclick=createCustom;
- $("[data-builder-mode]").forEach(b=>b.onclick=()=>setBuilderMode(b.dataset.builderMode));
+ $$("[data-builder-mode]").forEach(b=>b.onclick=()=>setBuilderMode(b.dataset.builderMode));
  $("#chaos-level").onchange=e=>builderState.chaos=e.target.value;$("#chaos-reroll").onclick=rerollBuilder;
  $("#purpose-interpret").onclick=interpretPurpose;$("#purpose-brief").oninput=()=>builderState.purposeBrief=$("#purpose-brief").value;
  ["builder-domain","builder-medium","builder-intent","builder-priority"].forEach(id=>$("#"+id).onchange=build);
