@@ -32,13 +32,32 @@ try {
   browser = await chromium.launch({ headless: true });
   const page = await browser.newPage();
   const pageErrors = [];
+  const consoleErrors = [];
+  const failedRequests = [];
   page.on("pageerror", error => pageErrors.push(error.message));
+  page.on("console", message => { if (message.type() === "error") consoleErrors.push(message.text()); });
+  page.on("requestfailed", request => failedRequests.push({ url: request.url(), error: request.failure()?.errorText }));
   const datasetResponses = new Map();
   page.on("response", response => {
     const url = new URL(response.url());
     if (url.pathname.includes("/data/")) datasetResponses.set(url.pathname, response.status());
   });
   await page.goto("http://127.0.0.1:4173/NOEMA-ATLAS/", { waitUntil: "networkidle" });
+  await page.waitForFunction(() => {
+    const status = document.querySelector(".status")?.textContent || "";
+    return status.includes("SYSTEM ONLINE") || status.includes("CONTENT UNAVAILABLE");
+  }, { timeout: 15000 });
+  const startupStatus = await page.locator(".status").innerText();
+  if (!startupStatus.includes("SYSTEM ONLINE")) {
+    throw new Error("NOEMA ATLAS startup failed. " + JSON.stringify({
+      status: startupStatus,
+      toast: await page.locator("#toast").innerText(),
+      datasetResponses: [...datasetResponses],
+      pageErrors,
+      consoleErrors,
+      failedRequests
+    }, null, 2));
+  }
 
   await page.waitForFunction(() => document.querySelectorAll("#cards .card").length > 0);
   assert.equal(await page.title(), "NOEMA ATLAS");
