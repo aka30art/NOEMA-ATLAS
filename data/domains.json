@@ -4,74 +4,86 @@
     {
       "id": "art",
       "name": "ART",
-      "description": "Illustration, fine art, concept art and generative imagery",
+      "description": "Universal illustration, fine art, visual development and image-making systems",
       "order": 1
-    },
-    {
-      "id": "photo",
-      "name": "PHOTO",
-      "description": "Editorial, commercial, product and cinematic photography",
-      "order": 2
-    },
-    {
-      "id": "video",
-      "name": "VIDEO",
-      "description": "Cinematography, animation, motion design and sequences",
-      "order": 3
-    },
-    {
-      "id": "agents",
-      "name": "AGENTS",
-      "description": "AI agents, system instructions, assistants and creative workflows",
-      "order": 4
-    },
-    {
-      "id": "materials",
-      "name": "MATERIALS",
-      "description": "Physical materials, finishes, PBR response and material studies",
-      "order": 5
-    },
-    {
-      "id": "textures",
-      "name": "TEXTURES",
-      "description": "Surface patterns, seamless maps, displacement and micro-detail",
-      "order": 6
-    },
-    {
-      "id": "effects",
-      "name": "EFFECTS",
-      "description": "Lighting, atmosphere, optical treatments and visual effects",
-      "order": 7
-    },
-    {
-      "id": "3d-objects",
-      "name": "3D & OBJECTS",
-      "description": "Modelling, rendering, product forms and dimensional assets",
-      "order": 8
     },
     {
       "id": "design",
       "name": "DESIGN",
-      "description": "Graphic design, identity, typography, packaging and layouts",
+      "description": "Universal graphic, communication, identity, product and digital design principles",
+      "order": 2
+    },
+    {
+      "id": "photo",
+      "name": "PHOTO",
+      "description": "Universal photographic language, optics, lighting, capture and image-making methods",
+      "order": 3
+    },
+    {
+      "id": "video",
+      "name": "VIDEO",
+      "description": "Universal cinematography, motion, animation, editing and temporal design",
+      "order": 4
+    },
+    {
+      "id": "agents",
+      "name": "AGENTS",
+      "description": "Universal agent instructions, reasoning workflows, orchestration and evaluation systems",
+      "order": 5
+    },
+    {
+      "id": "materials",
+      "name": "MATERIALS",
+      "description": "Universal material properties, physical response, fabrication and finish language",
+      "order": 6
+    },
+    {
+      "id": "textures",
+      "name": "TEXTURES",
+      "description": "Universal surface structure, pattern systems, micro-detail and texture workflows",
+      "order": 7
+    },
+    {
+      "id": "effects",
+      "name": "EFFECTS",
+      "description": "Universal optical, atmospheric, lighting and post-production treatments",
+      "order": 8
+    },
+    {
+      "id": "3d-objects",
+      "name": "3D & OBJECTS",
+      "description": "Universal three-dimensional form, modelling, industrial design and spatial object development",
       "order": 9
     },
     {
       "id": "worlds",
       "name": "WORLDS",
-      "description": "Worldbuilding, environments, architecture and landscapes",
+      "description": "Universal environment, spatial, architectural and worldbuilding principles",
       "order": 10
     },
     {
       "id": "audio",
       "name": "AUDIO",
-      "description": "Music, sound design, voice and spatial ambience",
+      "description": "Universal sound design, music, composition, recording and spatial audio systems",
       "order": 11
     },
     {
       "id": "generative-systems",
       "name": "GENERATIVE SYSTEMS",
-      "description": "Procedural art, visual systems, code and parameterised outputs",
+      "description": "Universal procedural, parametric, computational and rule-based creative systems",
       "order": 12
+    },
+    {
+      "id": "toys",
+      "name": "TOYS",
+      "description": "Universal toy design, play systems, character products and interactive play objects",
+      "order": 13
+    },
+    {
+      "id": "collectibles",
+      "name": "COLLECTIBLES",
+      "description": "Universal collectible product systems including trading cards, vinyl figures, blind boxes and limited editions",
+      "order": 14
     }
   ]
 }
