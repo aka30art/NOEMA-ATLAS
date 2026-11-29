@@ -187,21 +187,82 @@ function initLibrary(){
  renderSubcategoryControls();
 }
 
-function build(){
- const value=Object.fromEntries($$("#fields input").map(i=>[i.dataset.field,i.value.trim()]).filter(([,v])=>v));
- const parts=[
-  value.subject?`Create ${value.subject}.`:null,
-  value.visual?`Visual direction: ${value.visual}.`:null,
-  value.reference&&value.reference!=="Original visual language"?`Reference: ${value.reference}.`:null,
-  value.styleDna?`Style DNA: ${value.styleDna}`:null,
-  value.materials?`Materials and surface response: ${value.materials}.`:null,
-  value.lighting?`Lighting and atmosphere: ${value.lighting}.`:null,
-  value.composition?`Composition and camera: ${value.composition}.`:null,
-  value.delivery?`Delivery: ${value.delivery}.`:null,
-  "Keep the focal hierarchy clear; make every detail serve the brief."
- ].filter(Boolean);
- $("#output").value=parts.join("\n\n");
+const builderRandom={
+ subject:["A monumental glass sculpture suspended above a flooded city plaza","A lone figure crossing an immense brutalist interior","A precision-engineered object presented as an archaeological artefact","A quiet domestic scene interrupted by impossible geometry","A futuristic transport vessel resting in a stark salt landscape"],
+ visual:["Monumental minimalism with restrained surrealism","Industrial editorial language and tactile material truth","Neo-futurist geometry with documentary restraint","Soft brutalism interrupted by vivid colour","Dreamlike scale shifts with precise spatial logic"],
+ reference:["Original visual language","Swiss editorial design principles","Contemporary cinematic concept art","Modern product campaign language","Architectural photography grammar"],
+ styleDna:["Clear silhouette hierarchy, deliberate negative space and controlled tonal separation.","Material-led detail, restrained contrast and disciplined colour relationships.","Geometric reduction, precise edges and a single disruptive visual event.","Atmospheric depth with a legible focal structure and coherent visual grammar."],
+ materials:["Blackened steel, translucent resin and raw concrete","Brushed aluminium, smoked glass and ceramic","Weathered stone, oxidised copper and woven technical fabric","Satin polymer, mineral pigment and clear acrylic"],
+ lighting:["A narrow hard key with deep structured shadows","Overcast ambient light with one saturated practical source","Volumetric backlight and controlled specular highlights","Low-key studio lighting with a precise rim and soft fill"],
+ composition:["Low viewpoint, central mass and extreme negative space","Asymmetric editorial framing with a strong diagonal","Wide environmental frame with a compact focal subject","Macro crop with layered depth and graphic balance"],
+ delivery:["High detail, 4:5 portrait, crisp material definition and no unintended text","Wide 16:9 composition, production-ready finish and controlled grain","Square 1:1 crop, clean silhouette and strong thumbnail readability","High-resolution output, accurate perspective and no extraneous elements"]
+};
+const builderState={mode:"chaotic",chaos:"experimental",locks:new Set(),purposeBrief:""};
+function pick(list){return list[Math.floor(Math.random()*list.length)]}
+function fieldValues(){return Object.fromEntries($$("#fields input[data-field]").map(i=>[i.dataset.field,i.value.trim()]).filter(([,v])=>v))}
+function renderCompatibility(value){
+ const medium=$("#builder-medium")?.value||"IMAGE",text=Object.values(value).join(" ").toLowerCase(),issues=[];
+ if(/audio|music|soundtrack|song/.test(text)&&!/audio|music/.test(medium.toLowerCase()))issues.push("Audio intent may not match the selected output medium.");
+ if(/photoreal|photorealistic|documentary/.test(text)&&/flat vector|flat illustration|cel shading/.test(text))issues.push("Photorealism and flat-vector rendering may compete. Choose a dominant rendering approach.");
+ if(/macro|close.?up/.test(text)&&/wide establishing|extreme wide/.test(text))issues.push("Macro framing conflicts with a wide establishing composition.");
+ const el=$("#builder-compatibility");if(!el)return;
+ el.classList.toggle("has-warning",issues.length>0);el.querySelector("b").textContent=issues.length?"REVIEW":"COMPATIBLE";
+ el.querySelector("small").textContent=issues[0]||"No obvious conflicts detected by local rules.";
 }
+function build(){
+ const value=fieldValues(),mode=builderState.mode,parts=[];
+ if(mode==="purpose"&&$("#purpose-brief").value.trim())parts.push("Creative brief: "+$("#purpose-brief").value.trim()+".");
+ if(mode==="build"){
+  parts.push("Creative domain: "+$("#builder-domain").selectedOptions[0].text+".","Output medium: "+$("#builder-medium").value+".","Creative intent: "+$("#builder-intent").value+".");
+  const priority=$("#builder-priority").value;if(priority==="subject")parts.push("Priority: preserve subject clarity and focal hierarchy.");if(priority==="style")parts.push("Priority: maintain a coherent and distinctive visual language.");if(priority==="technical")parts.push("Priority: enforce technical accuracy and production constraints.");
+ }
+ parts.push(value.subject?"Create "+value.subject+".":null,value.visual?"Visual direction: "+value.visual+".":null,value.reference&&value.reference!=="Original visual language"?"Reference: "+value.reference+".":null,value.styleDna?"Style DNA: "+value.styleDna:null,value.materials?"Materials and surface response: "+value.materials+".":null,value.lighting?"Lighting and atmosphere: "+value.lighting+".":null,value.composition?"Composition and camera: "+value.composition+".":null,value.delivery?"Delivery: "+value.delivery+".":null,"Keep the focal hierarchy clear; make every detail serve the brief.");
+ $("#output").value=parts.filter(Boolean).join("\n\n");
+ const words=$("#output").value.trim().split(/\s+/).filter(Boolean).length;$("#output-words").textContent=words+" WORDS";renderCompatibility(value);
+}
+function setBuilderMode(mode){
+ builderState.mode=mode;
+ const copy={chaotic:["// MODE 01","CHAOTIC MODE","Controlled creative discovery. Reroll the whole direction or individual unlocked components."],build:["// MODE 02","BUILD MODE","Construct a deliberate prompt from modular components and production context."],purpose:["// MODE 03","PURPOSE MODE","Describe the outcome. The local interpreter maps your brief into editable prompt components."]}[mode];
+ $("#builder-mode-index").textContent=copy[0];$("#builder-mode-title").textContent=copy[1];$("#builder-mode-description").textContent=copy[2];
+ $$("[data-builder-mode]").forEach(b=>{const active=b.dataset.builderMode===mode;b.classList.toggle("active",active);b.setAttribute("aria-selected",String(active))});
+ $("#mode-chaotic").hidden=mode!=="chaotic";$("#mode-build").hidden=mode!=="build";$("#mode-purpose").hidden=mode!=="purpose";
+ $("#builder-fields-heading").hidden=mode==="purpose";$("#fields").hidden=mode==="purpose";$("#builder-compatibility").hidden=mode==="purpose";
+ build();
+}
+function rerollBuilder(){
+ const level=$("#chaos-level").value,fields=builderRandom;
+ for(const [id,options] of Object.entries(fields)){
+  if(builderState.locks.has(id))continue;
+  let choices=options;
+  if(level==="controlled")choices=options.slice(0,Math.max(2,options.length-1));
+  if(level==="extreme"&&id==="visual")choices=[...options,"Radical scale distortion, fragmented geometry and deliberate visual collision"];
+  const input=$("#fields input[data-field='"+id+"']");if(input)input.value=pick(choices);
+ }
+ build();notify("UNLOCKED COMPONENTS REROLLED");
+}
+function interpretPurpose(){
+ const brief=$("#purpose-brief").value.trim();if(!brief)return notify("ADD A SHORT CREATIVE BRIEF FIRST");
+ const lower=brief.toLowerCase(),deliverable=$("#purpose-deliverable").value;
+ const set=(id,v)=>{const input=$("#fields input[data-field='"+id+"']");if(input)input.value=v};
+ set("subject",brief);
+ const intent=/sell|launch|brand|product|campaign|advert/.test(lower)?"Commercial campaign direction with a clear hero subject and persuasive visual hierarchy":/document|report|realistic|accurate/.test(lower)?"Documentary visual language with factual detail and restrained interpretation":/anime|manga|character|fantasy/.test(lower)?"Expressive character-led visual language with deliberate shape design":/abstract|surreal|impossible|dream/.test(lower)?"Surreal conceptual direction with controlled spatial disruption":"Clear contemporary visual direction, purposeful composition and material-led detail";
+ set("visual",intent);
+ const style=/minimal|brutalist|industrial/.test(lower)?"Minimalist industrial language, reduced forms and tactile surfaces":/retro|vintage|nostalgic/.test(lower)?"Contemporary reinterpretation of vintage visual grammar":/anime|manga/.test(lower)?"Anime-influenced line, silhouette and colour language; original character design":"Coherent original visual grammar, strong silhouette and controlled colour relationships";
+ set("styleDna",style);
+ set("materials",/metal|steel|car|vehicle/.test(lower)?"Brushed metal, glass and carefully controlled surface reflections":"Materials selected to reinforce the subject, setting and intended mood");
+ set("lighting",/dark|night|dramatic|cinematic/.test(lower)?"Directional cinematic lighting with deep shadow structure and controlled highlights":"Motivated key light, natural falloff and clear subject separation");
+ set("composition",/close|detail|macro/.test(lower)?"Close framing with precise focal control and layered material detail":/wide|landscape|environment/.test(lower)?"Wide environmental composition with readable scale and negative space":"Clear focal hierarchy, balanced framing and intentional negative space");
+ const delivery={image:"High-resolution image, clean edges and no unintended text",video:"Motion-ready framing, coherent scene continuity and deliberate camera movement",campaign:"Campaign-ready hero visual with a clear product or message hierarchy",design:"Production-ready graphic composition with legible hierarchy and considered typography", "3d":"Accurate 3D form, physically plausible materials and controlled lighting",audio:"Audio-focused output; define genre, arrangement, sound palette and mix intent",general:"Clear, structured output with all details serving the brief"}[deliverable];
+ set("delivery",delivery);
+ setBuilderMode("build");$("#builder-medium").value=({image:"IMAGE",video:"VIDEO",campaign:"PRODUCT CAMPAIGN",design:"EDITORIAL DESIGN","3d":"3D RENDER",audio:"AUDIO",general:"OTHER"})[deliverable];build();notify("BRIEF INTERPRETED — REVIEW AND REFINE THE COMPONENTS");
+}
+function resetBuilder(){
+ fields.forEach(field=>{const input=$("#fields input[data-field='"+field.id+"']");if(input)input.value=field.value});
+ builderState.locks.clear();$$("[data-lock]").forEach(c=>c.checked=false);
+ $("#purpose-brief").value="";$("#builder-medium").value="IMAGE";$("#builder-domain").value="visual";$("#builder-intent").value="Explore";$("#builder-priority").value="balanced";
+ setBuilderMode("chaotic");build();notify("BUILDER RESET");
+}
+
 
 async function loadContent(){
  const fetchItems=async name=>{const response=await fetch(new URL("./data/"+name+".json",document.baseURI),{cache:"no-cache"});if(!response.ok)throw new Error(name+".json returned HTTP "+response.status);const payload=await response.json();if(!payload||!Array.isArray(payload.items))throw new Error(name+".json has an invalid dataset envelope");return payload.items};
@@ -222,14 +283,22 @@ function wireInterface(){
  document.addEventListener("keydown",e=>{if(e.key==="/"&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)){e.preventDefault();$("#search").focus()}if(e.key==="Escape")closeDetail()});
  $("#close").onclick=closeDetail;$("#modal").onclick=e=>{if(e.target.id==="modal")closeDetail()};$("#detail-copy").onclick=()=>activePrompt&&copyText(activePrompt.prompt);$("#detail-save").onclick=()=>activePrompt&&savePrompt(activePrompt.id);
  $("#copy").onclick=()=>copyText($("#output").value);$("#save").onclick=()=>{const text=$("#output").value.trim();if(!text)return notify("BUILD A PROMPT FIRST");custom.unshift({id:"custom-"+Date.now(),title:"Custom Prompt",domain:"CUSTOM",subcategory:"CUSTOM",desc:"Prompt assembled in Prompt Builder.",tags:["custom","builder"],prompt:text});storage.set("custom",custom);renderVault();notify("SAVED TO VAULT")};
- $("#clear").onclick=()=>{$$("#fields input").forEach(i=>i.value="");build()};$("#new").onclick=createCustom;
+ $("#clear").onclick=resetBuilder;$("#new").onclick=createCustom;
+ $("[data-builder-mode]").forEach(b=>b.onclick=()=>setBuilderMode(b.dataset.builderMode));
+ $("#chaos-level").onchange=e=>builderState.chaos=e.target.value;$("#chaos-reroll").onclick=rerollBuilder;
+ $("#purpose-interpret").onclick=interpretPurpose;$("#purpose-brief").oninput=()=>builderState.purposeBrief=$("#purpose-brief").value;
+ ["builder-domain","builder-medium","builder-intent","builder-priority"].forEach(id=>$("#"+id).onchange=build);
+ $("#builder-variation").onclick=()=>{if(builderState.mode==="chaotic")rerollBuilder();else{setBuilderMode("chaotic");rerollBuilder()}};
+ $("#builder-to-build").onclick=()=>setBuilderMode("build");
+ $("#fields").addEventListener("change",e=>{if(e.target.matches("[data-lock]")){const id=e.target.dataset.lock;e.target.checked?builderState.locks.add(id):builderState.locks.delete(id)}});
+
  $("#style-search").oninput=renderStyleReferences;$("#style-type").onchange=renderStyleReferences;$("#style-industry").onchange=renderStyleReferences;$("#brand-ad-brand").onchange=e=>{selectedBrandId=e.target.value;};$("#brand-ad-random").onclick=()=>generateBrandAd("random");$("#brand-ad-variation").onclick=()=>generateBrandAd("variation");$("#brand-ad-concept").onclick=()=>generateBrandAd("concept");$("#brand-ad-copy").onclick=()=>currentBrandAd&&copyText(currentBrandAd.prompt);$("#brand-ad-use").onclick=useGeneratedBrandAd;
 }
 
 function init(){
  try{
   loadContent().then(()=>{renderDomains();renderCollections();renderLab();renderWorkflows();recent();
-   $("#fields").innerHTML=fields.map((field,i)=>`<div class="field"><label>${String(i+1).padStart(2,"0")} / ${safe(field.label)}</label><input data-field="${field.id}" value="${safe(field.value)}"></div>`).join("");
+   $("#fields").innerHTML=fields.map((field,i)=>`<div class="field"><label>${String(i+1).padStart(2,"0")} / ${safe(field.label)}</label><div class="field-edit"><input data-field="${field.id}" value="${safe(field.value)}"><label class="field-lock"><input type="checkbox" data-lock="${field.id}"> LOCK</label></div></div>`).join("");
    $("#fields").addEventListener("input",build);build();initLibrary();filters();renderSaved();renderVault();
    $("#style-type").innerHTML='<option value="all">ALL STYLE REFERENCES</option>'+[["anime","ANIME SERIES"],["cartoon","CARTOONS"],["game","VIDEO GAMES"],["brand","BRANDS"]].map(([type,label])=>`<option value="${type}">${label} (${styleReferences.filter(item=>item.type===type).length})</option>`).join("");
    renderStyleReferences();wireInterface();const start=location.hash.slice(1);if(start&&$("#"+start))view(start);
