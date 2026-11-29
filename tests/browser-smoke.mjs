@@ -112,6 +112,8 @@ try {
   await page.locator("#builder-medium").selectOption({ label: "PRODUCT CAMPAIGN" });
   await page.locator("#builder-domain").selectOption(["design","3d-objects","collectibles"]);
   assert.match(await page.locator("#output").inputValue(), /DESIGN \/ COMMUNICATION \+ 3D & OBJECTS \+ COLLECTIBLES \/ TCG/, "Build mode composes compatible directions across disciplines");
+  await page.locator('[data-builder-mode="chaotic"]').click();
+  assert.match(await page.locator("#output").inputValue(), /DESIGN \/ COMMUNICATION \+ 3D & OBJECTS \+ COLLECTIBLES \/ TCG/, "Chaotic mode preserves cross-discipline blending");
 
   await page.locator('[data-builder-mode="purpose"]').click();
   assert.equal(await page.locator("#builder-mode-title").innerText(), "PURPOSE MODE");
