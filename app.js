@@ -139,7 +139,7 @@ function useGeneratedBrandAd(){
  set("lighting",currentBrandAd.lighting);
  set("composition",currentBrandAd.composition);
  set("delivery","Campaign-ready advertising visual, clear headline zone, premium production finish, 4:5 or 16:9");
- build();view("builder");notify(currentBrandAd.brand.name.toUpperCase()+" AD CAMPAIGN LOADED INTO BUILDER");
+ setBuilderMode("build");build();view("builder");notify(currentBrandAd.brand.name.toUpperCase()+" AD CAMPAIGN LOADED INTO BUILDER");
 }
 function renderStyleReferences(){
  const type=$("#style-type").value||"all",query=$("#style-search").value.trim().toLowerCase();
@@ -163,7 +163,7 @@ function useStyleReference(id){
  const ref=styleReferences.find(x=>x.id===id);if(!ref)return;
  const visual=$("#fields input[data-field='visual']"),reference=$("#fields input[data-field='reference']"),dna=$("#fields input[data-field='styleDna']");
  if(visual)visual.value=ref.subtitle;if(reference)reference.value=ref.name;if(dna)dna.value=ref.stylePrompt;
- build();view("builder");notify(`${ref.name.toUpperCase()} STYLE LOADED INTO BUILDER`);
+ setBuilderMode("build");build();view("builder");notify(`${ref.name.toUpperCase()} STYLE LOADED INTO BUILDER`);
 }
 
 function filters(resetPage=true){
