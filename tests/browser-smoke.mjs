@@ -81,7 +81,7 @@ try {
     const expectedPromptCount = domain === "MATERIALS" ? 23 : 200;
     assert.equal(await page.locator("#count").innerText(), `${expectedPromptCount} MATCHING RECORDS`, `${domain} has its expected published prompt count`);
     assert.equal(await page.locator("#cards .card").count(), Math.min(36, expectedPromptCount), `${domain} first page renders the expected number of prompts`);
-    const expectedSpecialisms = domain === "DESIGN" ? 14 : domain === "3D & OBJECTS" ? 11 : domain === "MATERIALS" ? 23 : domain === "COMPLEX & DETAIL" ? 2 : 8;
+    const expectedSpecialisms = domain === "DESIGN" ? 14 : domain === "3D & OBJECTS" ? 11 : domain === "MATERIALS" ? 23 : 8;
     assert.equal(await page.locator("#subcategory option").count(), expectedSpecialisms + 1, `${domain} has the expected populated specialist categories`);
     await page.locator("#subcategory").selectOption({ index: 1 });
     assert.ok(Number((await page.locator("#count").innerText()).split(" ")[0].replace(/,/g, "")) > 0, `${domain} subcategory filter returns prompts`);
@@ -100,7 +100,23 @@ try {
   }
   await page.locator("#domain").selectOption("COMPLEX & DETAIL");
   assert.equal(await page.locator("#count").innerText(), "200 MATCHING RECORDS", "all former advanced material prompts are preserved in Complex & Detail");
-  assert.equal(await page.locator("#subcategory option").count(), 3, "Complex & Detail exposes its two specialist categories");
+  assert.equal(await page.locator("#subcategory option").count(), 9, "Complex & Detail exposes eight material-family specialisms");
+  const complexFamilies = [
+    ["complex-wood-timber", 25, "Wood & Timber"],
+    ["complex-metals-alloys", 26, "Metals & Alloys"],
+    ["complex-fibres-textiles", 25, "Fibres & Textiles"],
+    ["complex-stone-minerals", 25, "Stone & Minerals"],
+    ["glass-ceramics", 25, "Glass & Ceramics"],
+    ["complex-polymers-rubber", 25, "Polymers & Rubber"],
+    ["complex-paper-leather", 24, "Paper, Board & Leather"],
+    ["complex-detail-general", 25, "Composites & Finishes"]
+  ];
+  for (const [subcategoryId, expected, family] of complexFamilies) {
+    await page.locator("#subcategory").selectOption(subcategoryId);
+    assert.equal(await page.locator("#count").innerText(), expected + " MATCHING RECORDS", family + " advanced studies are routed to their specialist category");
+    assert.ok((await page.locator("#cards h3").first().innerText()).startsWith(family + " —"), family + " category contains its own material-family records");
+  }
+  await page.locator("#subcategory").selectOption("all");
   await page.locator("#domain").selectOption("all");
   await page.locator("#pagination [data-page=\"next\"]").click();
   assert.match(await page.locator("#pagination .page-status").innerText(), /PAGE 2 \/ 85/);
@@ -224,7 +240,7 @@ try {
   await page.locator("#collection").selectOption("toys-collectibles");
   assert.equal(await page.locator("#cards .card").count(), 10, "specialist Toys & Collectibles collection filters correctly");
   assert.deepEqual(pageErrors, [], "no uncaught browser errors");
-  console.log("NOEMA ATLAS browser smoke passed: data rendering, prompt detail, save flow, builder, global search and zero page errors.");
+  console.log("NOEMA ATLAS browser smoke passed: data rendering, 15-domain taxonomy, eight COMPLEX & DETAIL specialisms, prompt detail, save flow, builder, global search and zero page errors.");
 } finally {
   if (browser) await browser.close();
   await new Promise(resolve => server.close(resolve));

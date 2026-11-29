@@ -4,92 +4,122 @@
     {
       "id": "art",
       "name": "ART",
-      "description": "Universal illustration, fine art, visual development and image-making systems",
-      "order": 1
+      "description": "Visual art and image-making: illustration, drawing, painting, concept art, sequential art and experimental expression.",
+      "order": 1,
+      "scope": "The creation and direction of visual artworks. Includes illustration, drawing, painting, concept art, character and creature art, editorial image-making, manga and experimental visual expression.",
+      "boundary": "Use DESIGN for functional communication, layout or identity; PHOTO for camera-based still-image capture; VIDEO for time-based sequences; and GENERATIVE SYSTEMS for building the procedural engine rather than directing its artistic output."
     },
     {
       "id": "design",
       "name": "DESIGN",
-      "description": "Universal graphic, communication, identity, product and digital design principles",
-      "order": 2
+      "description": "Functional visual communication and design systems across identity, typography, publication, campaigns, products and digital experiences.",
+      "order": 2,
+      "scope": "The design of functional communication and coherent systems for people, products and organisations. Includes graphic and identity systems, typography, publications, packaging, campaigns, information, interfaces, fashion and product design.",
+      "boundary": "Use ART for expressive image-making; PHOTO or VIDEO for capture and sequence production; and 3D & OBJECTS for detailed three-dimensional geometry, mechanisms or asset construction rather than the product's broader design purpose."
     },
     {
       "id": "photo",
       "name": "PHOTO",
-      "description": "Universal photographic language, optics, lighting, capture and image-making methods",
-      "order": 3
+      "description": "Still-image capture and photographic interpretation, including subject, lens, exposure, lighting and photographic intent.",
+      "order": 3,
+      "scope": "Still photography as a capture and image-making discipline. Includes portraiture, fashion, product, architecture, automotive, landscape, documentary, macro and commercial photography.",
+      "boundary": "Use VIDEO when time, motion or shot continuity is central; MATERIALS to define the physical substance; TEXTURES to create surface maps rather than photograph them; and EFFECTS for a designed visual phenomenon rather than the photographic capture itself."
     },
     {
       "id": "video",
       "name": "VIDEO",
-      "description": "Universal cinematography, motion, animation, editing and temporal design",
-      "order": 4
+      "description": "Time-based image-making, including shot design, motion, animation, continuity, editing and moving-image storytelling.",
+      "order": 4,
+      "scope": "Moving-image production and temporal visual communication. Includes shot grammar, coverage, commercial film, music video, animation, motion design, VFX integration, documentary and short-form sequences.",
+      "boundary": "Use PHOTO for still-image capture; AUDIO when sound or music is the primary deliverable; and EFFECTS when the primary task is an isolated visual phenomenon or treatment rather than the complete moving-image work."
     },
     {
       "id": "agents",
       "name": "AGENTS",
-      "description": "Universal agent instructions, reasoning workflows, orchestration and evaluation systems",
-      "order": 5
+      "description": "AI-agent instruction and operation: briefing, research, reasoning, tool use, orchestration, evaluation and delivery.",
+      "order": 5,
+      "scope": "The behaviour and operation of AI assistants and agents. Includes task decomposition, planning, research, synthesis, instruction design, tool use, quality assurance, automation and multi-agent orchestration.",
+      "boundary": "Use the relevant creative domain when the desired output is the artwork, design, image, object, environment, music or video itself. AGENTS defines how an AI system works toward and evaluates a task."
     },
     {
       "id": "materials",
       "name": "MATERIALS",
-      "description": "Universal material properties, physical response, fabrication and finish language",
-      "order": 6
+      "description": "Physical materials and their composition, properties, manufacture, treatment and real-world behaviour.",
+      "order": 6,
+      "scope": "The identity and behaviour of physical substances. Includes material families and named glass and ceramic types, composition, physical properties, manufacture, processing, finishing and real-world performance.",
+      "boundary": "Use TEXTURES for surface appearance or texture maps without investigating the substance; 3D & OBJECTS for shaping the object made from it; and COMPLEX & DETAIL when advanced material, fabrication or performance constraints are the primary challenge."
     },
     {
       "id": "textures",
       "name": "TEXTURES",
-      "description": "Universal surface structure, pattern systems, micro-detail and texture workflows",
-      "order": 7
+      "description": "Visible and tactile surface character, including grain, pattern, wear, microdetail and production-ready texture maps.",
+      "order": 7,
+      "scope": "The appearance and structure of surfaces. Includes grain, weave, surface pattern, organic detail, weathering, wear, imperfections, seamless textures and PBR map sets.",
+      "boundary": "Use MATERIALS for the substance's identity and physical properties; EFFECTS for lighting, atmosphere or optical transformations; and DESIGN when a pattern is primarily a communication or layout system rather than a surface treatment."
     },
     {
       "id": "effects",
       "name": "EFFECTS",
-      "description": "Universal optical, atmospheric, lighting and post-production treatments",
-      "order": 8
+      "description": "Applied visual phenomena and treatments: lighting effects, atmosphere, simulations, optics, motion and compositing.",
+      "order": 8,
+      "scope": "Visual phenomena and treatments applied to an image, scene or moving sequence. Includes illumination effects, volumetrics, particles, fluids, fire, smoke, weather, lens phenomena, digital distortion and compositing.",
+      "boundary": "Use PHOTO or VIDEO for the capture method or complete sequence; MATERIALS for the physical substance; and TEXTURES for intrinsic surface detail. EFFECTS owns the added phenomenon or treatment."
     },
     {
       "id": "3d-objects",
       "name": "3D & OBJECTS",
-      "description": "Universal three-dimensional form, modelling, industrial design and spatial object development",
-      "order": 9
+      "description": "Three-dimensional objects and assets: form, geometry, modelling, mechanisms, construction and visualisation.",
+      "order": 9,
+      "scope": "Individual three-dimensional objects, products, props and digital assets. Includes industrial and product forms, furniture, sculpture, architectural objects, modelling, geometry, mechanisms, material assignment and 3D visualisation.",
+      "boundary": "Use DESIGN for the broader product, user or communication strategy; WORLDS for complete environments; and MATERIALS for standalone substance studies. 3D & OBJECTS owns the individual object's form, structure and three-dimensional construction."
     },
     {
       "id": "worlds",
       "name": "WORLDS",
-      "description": "Universal environment, spatial, architectural and worldbuilding principles",
-      "order": 10
+      "description": "Built, natural and imagined environments, from spatial systems and biomes to narrative and interactive worlds.",
+      "order": 10,
+      "scope": "Complete environments and world-building systems. Includes architecture and urban spaces, natural biomes, science-fiction and fantasy settings, historical settings, ruined worlds, underwater environments and production environments for games and film.",
+      "boundary": "Use 3D & OBJECTS for individual props or standalone assets; PHOTO and VIDEO for capturing or presenting a world; and WORLDS when the environment itself, its spatial logic and its world context are the primary subject."
     },
     {
       "id": "audio",
       "name": "AUDIO",
-      "description": "Universal sound design, music, composition, recording and spatial audio systems",
-      "order": 11
+      "description": "Music and sound creation, including composition, production, sound design, voice, mixing and interactive audio.",
+      "order": 11,
+      "scope": "Music, sound and audio production. Includes composition, scoring, beatmaking, arrangement, sound design, ambience, foley, voice, dialogue, mixing, mastering, audio identity and interactive audio.",
+      "boundary": "Use VIDEO when the complete moving-image sequence is the primary task. AUDIO owns the sound or music deliverable, including sound intended for use in film, games or campaigns."
     },
     {
       "id": "generative-systems",
       "name": "GENERATIVE SYSTEMS",
-      "description": "Universal procedural, parametric, computational and rule-based creative systems",
-      "order": 12
+      "description": "Procedural and computational creative systems, including algorithms, parameters, code, shaders, simulation and interaction.",
+      "order": 12,
+      "scope": "The design and implementation logic of rule-based creative systems. Includes procedural graphics, algorithms, parametric design, creative coding, shaders, simulations, data-driven visualisation and responsive interaction.",
+      "boundary": "Use ART for the finished expressive visual work and DESIGN for a functional communication or interface system. GENERATIVE SYSTEMS owns the underlying rules, parameters, code, simulation or engine that produces the output."
     },
     {
       "id": "toys",
       "name": "TOYS",
-      "description": "Universal toy design, play systems, character products and interactive play objects",
-      "order": 13
+      "description": "Physical play products and experiences, including toy forms, character play, construction, soft toys, mechanisms and safety.",
+      "order": 13,
+      "scope": "Physical products whose primary purpose is play. Includes designer toys, action figures, character toys, educational toys, construction systems, plush toys, interactive mechanisms, play value and toy-specific product constraints.",
+      "boundary": "Use COLLECTIBLES when ownership, rarity, edition or display is the primary purpose rather than play. Use 3D & OBJECTS for non-toy objects and DESIGN for wider product or brand systems."
     },
     {
       "id": "collectibles",
       "name": "COLLECTIBLES",
-      "description": "Universal collectible product systems including trading cards, vinyl figures, blind boxes and limited editions",
-      "order": 14
+      "description": "Collectible-first objects and systems, including cards, figures, editions, blind boxes, rarity and display.",
+      "order": 14,
+      "scope": "Products and systems primarily intended to be collected, owned, traded or displayed. Includes trading cards, collectible card design, figures, designer objects, blind-box series, limited editions, character collectibles and presentation.",
+      "boundary": "Use TOYS when play, repeated interaction or educational function is primary. COLLECTIBLES focuses on collection logic, series identity, rarity, edition control, display and ownership."
     },
     {
       "id": "complex-detail",
       "name": "COMPLEX & DETAIL",
-      "description": "Advanced creative prompts with detailed structural, technical, material and production specifications.",
-      "order": 15
+      "description": "Advanced, technically specific creative studies where material structure, fabrication, precision or performance drives the result.",
+      "order": 15,
+      "scope": "Advanced creative work in which material structure, fabrication sequence, technical accuracy, tolerances, performance, interfaces or production constraints materially determine the result. The current catalogue contains advanced studies of eight material families.",
+      "boundary": "Use MATERIALS for concise, universal material exploration. COMPLEX & DETAIL is for genuine technical or production complexity—not merely longer wording, added adjectives or generic visual styling."
     }
   ]
 }

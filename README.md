@@ -5,10 +5,10 @@
 A responsive, dependency-free static web app for the NOEMA ATLAS creative prompt ecosystem, styled in the approved dark Swiss / brutalist identity.
 
 ## Features
-- Discover dashboard and 15 creative domains, including MATERIALS and COMPLEX & DETAIL
-- 2,823 published, searchable prompts across 15 domains; MATERIALS contains 23 individual universal material prompts, while COMPLEX & DETAIL preserves 200 advanced specification prompts
+- Discover dashboard and 15 creative domains with a documented domain → subcategory → prompt hierarchy
+- 2,823 published, searchable prompts across 15 domains; MATERIALS contains 23 universal material prompts, while COMPLEX & DETAIL organises 200 advanced studies into eight material-family specialisms
 - Six curated collections, including dedicated ANIME & CARTOON and TOYS & COLLECTIBLES specialist libraries
-- Domain catalogues are stored in separate JSON files and merged into one searchable library. Glass and ceramics are split into individual material types, each with its own universal prompt.
+- Domain catalogues are stored in separate JSON files and merged into one searchable library. Glass and ceramics are split into individual material types, each with its own universal prompt. The complete domain and subcategory definitions are documented in [the taxonomy map](docs/TAXONOMY-MAP.md).
 - Prompt library pagination renders 36 records per page
 - Cross-category collection indexing: one prompt record can appear in multiple relevant collections
 - Searchable and filterable prompt archive by domain, collection and tag

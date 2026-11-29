@@ -1951,33 +1951,124 @@
       "promptRule": "Explore technical ceramics through the performance requirements that define the selected composition, such as hardness, wear resistance, thermal stability, electrical insulation, dielectric behaviour or chemical resistance. Identify relevant manufacturing and finishing constraints without inventing specifications. Keep the application open until the brief establishes it, and distinguish engineered ceramic materials from decorative pottery."
     },
     {
+      "id": "complex-wood-timber",
+      "domainId": "complex-detail",
+      "name": "Advanced Wood & Timber",
+      "description": "Advanced studies of wood anatomy, grain orientation, moisture behaviour, engineered timber, joinery and fabrication constraints.",
+      "keywords": [
+        "advanced wood",
+        "timber engineering",
+        "grain orientation",
+        "joinery",
+        "moisture movement"
+      ],
+      "focus": "wood anatomy, grain direction, moisture movement, engineered timber, joint design, machining and protective treatments",
+      "promptRule": "Develop an advanced wood and timber study using the supplied technical brief. Prioritise the properties, fabrication decisions and performance constraints that materially affect the result. Distinguish natural timber from engineered wood and do not invent specifications."
+    },
+    {
+      "id": "complex-metals-alloys",
+      "domainId": "complex-detail",
+      "name": "Advanced Metals & Alloys",
+      "description": "Advanced studies of alloy composition, forming, heat treatment, machining, joining, corrosion and performance-critical finishes.",
+      "keywords": [
+        "advanced metals",
+        "alloy systems",
+        "heat treatment",
+        "machining",
+        "corrosion"
+      ],
+      "focus": "alloy identity, forming, heat treatment, machining, joining, corrosion behaviour, surface treatment and performance limits",
+      "promptRule": "Develop an advanced metals and alloys study from the supplied brief. Keep alloy identity, processing, finishing and performance technically coherent. Include only specifications supported by the brief or reliable source information."
+    },
+    {
+      "id": "complex-fibres-textiles",
+      "domainId": "complex-detail",
+      "name": "Advanced Fibres & Textiles",
+      "description": "Advanced studies of fibre and yarn structure, weaving and knitting systems, technical textiles, treatments and mechanical behaviour.",
+      "keywords": [
+        "advanced fibres",
+        "technical textiles",
+        "yarn structure",
+        "weave engineering",
+        "textile finishing"
+      ],
+      "focus": "fibre and yarn structure, weave or knit construction, tensile behaviour, drape, coatings, dyeing and technical textile performance",
+      "promptRule": "Develop an advanced fibre and textile study from the supplied brief. Keep fibre, yarn, construction, treatment and performance relationships distinct. Avoid prescribing a textile appearance that is not supported by the selected material or process."
+    },
+    {
+      "id": "complex-stone-minerals",
+      "domainId": "complex-detail",
+      "name": "Advanced Stone & Mineral Studies",
+      "description": "Advanced studies of mineral composition, geological structure, fracture, porosity, extraction, cutting and finishing constraints.",
+      "keywords": [
+        "advanced stone",
+        "mineral structure",
+        "geology",
+        "fracture",
+        "stone fabrication"
+      ],
+      "focus": "mineral composition, grain and strata, veining, fracture, porosity, extraction, cutting, polishing and weathering",
+      "promptRule": "Develop an advanced stone and mineral study grounded in the selected material and brief. Preserve geological and physical distinctions, and account for extraction, fabrication and finishing limits without inventing properties."
+    },
+    {
       "id": "glass-ceramics",
       "domainId": "complex-detail",
-      "name": "Glass & Ceramics — Complex Studies",
-      "description": "Legacy advanced glass and ceramic prompt studies retained in the dedicated complex department.",
+      "name": "Advanced Glass & Ceramic Studies",
+      "description": "Advanced studies of glass composition, optical behaviour, forming and annealing, ceramic bodies, glaze systems and kiln processes.",
       "keywords": [
-        "glass",
-        "ceramics",
-        "complex",
-        "detail",
-        "advanced study"
+        "advanced glass",
+        "advanced ceramics",
+        "glass forming",
+        "glaze chemistry",
+        "kiln firing"
       ],
-      "focus": "advanced glass and ceramic specifications and detailed material studies",
-      "promptRule": "Use detailed material-specific requirements to develop the glass or ceramic brief. Resolve technical behaviour, production constraints and the requested level of detail without flattening the work into a generic universal material prompt."
+      "focus": "glass composition, optical and thermal behaviour, forming and annealing, ceramic body, glaze, firing atmosphere and kiln process",
+      "promptRule": "Develop an advanced glass and ceramic study from the supplied brief. Distinguish glass-forming, annealing, ceramic-body and glaze processes, and preserve the technical behaviour specific to the selected material."
+    },
+    {
+      "id": "complex-polymers-rubber",
+      "domainId": "complex-detail",
+      "name": "Advanced Polymers & Rubber",
+      "description": "Advanced studies of polymer families, elastomer behaviour, formulation, moulding, processing, ageing and performance.",
+      "keywords": [
+        "advanced polymers",
+        "elastomers",
+        "rubber formulation",
+        "moulding",
+        "polymer ageing"
+      ],
+      "focus": "polymer or elastomer identity, formulation, flexibility, moulding, extrusion, thermal response, degradation and performance",
+      "promptRule": "Develop an advanced polymer and rubber study based on the selected material and brief. Distinguish polymer families and elastomer behaviour, and keep processing, ageing and performance claims technically credible."
+    },
+    {
+      "id": "complex-paper-leather",
+      "domainId": "complex-detail",
+      "name": "Advanced Paper, Board & Leather",
+      "description": "Advanced studies of paper and board fibre systems, sizing and coatings, leather structure, treatment and conversion processes.",
+      "keywords": [
+        "advanced paper",
+        "board engineering",
+        "leather structure",
+        "fibre treatment",
+        "surface coating"
+      ],
+      "focus": "fibre formation, paper and board structure, sizing, lamination, coatings, hide grain, tanning, treatment and conversion",
+      "promptRule": "Develop an advanced paper, board or leather study based on the chosen material and brief. Keep sheet formation and hide processing distinct, and account for conversion, treatment and performance constraints."
     },
     {
       "id": "complex-detail-general",
       "domainId": "complex-detail",
-      "name": "Advanced Creative Specifications",
-      "description": "Detailed, multi-layered and technically directed prompts for complex creative requirements.",
+      "name": "Advanced Composites & Finishes",
+      "description": "Advanced studies of composite constituents, reinforcement, bonding, layered manufacture, interface behaviour and engineered finish systems.",
       "keywords": [
-        "complex",
-        "detail",
-        "advanced specification",
-        "technical direction"
+        "advanced composites",
+        "reinforcement",
+        "bonding systems",
+        "engineered finishes",
+        "laminates"
       ],
-      "focus": "complex construction, detailed specification, interdependent requirements and technical direction",
-      "promptRule": "Develop the brief through its full set of technical, structural, visual and functional requirements. Resolve dependencies, constraints and interactions explicitly. Retain the depth needed by the task; do not simplify a complex brief into a generic universal material prompt."
+      "focus": "constituent materials, reinforcement architecture, bonding, fabrication sequence, interface behaviour, engineered finishes and failure modes",
+      "promptRule": "Develop an advanced composite or engineered-finish study using the supplied brief. Identify relevant constituents, reinforcement, bonding and manufacturing constraints, and keep performance and finish behaviour specific to the system."
     }
   ]
 }
