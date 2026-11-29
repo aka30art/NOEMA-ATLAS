@@ -84,6 +84,12 @@
       "name": "COLLECTIBLES",
       "description": "Universal collectible product systems including trading cards, vinyl figures, blind boxes and limited editions",
       "order": 14
+    },
+    {
+      "id": "complex-detail",
+      "name": "COMPLEX & DETAIL",
+      "description": "Advanced creative prompts with detailed structural, technical, material and production specifications.",
+      "order": 15
     }
   ]
 }
