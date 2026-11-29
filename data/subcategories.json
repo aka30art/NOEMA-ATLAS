@@ -663,159 +663,85 @@
       "id": "wood-timber",
       "domainId": "materials",
       "name": "Wood & Timber",
-      "description": "Universal wood & timber principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
+      "description": "Explore wood and timber through grain, cellular structure, moisture response, density, natural variation and working characteristics.",
       "keywords": [
-        "wood",
-        "timber",
-        "walnut",
-        "oak",
-        "maple",
-        "bamboo",
-        "plywood",
-        "veneer",
-        "woodgrain"
+        "materials",
+        "wood-timber"
       ],
-      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
-      "promptRule": "Develop a reusable wood & timber direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
+      "focus": "explore wood and timber through grain, cellular structure, moisture response, density, natural variation and working characteristics.",
+      "promptRule": "Create a universal material study of wood and timber. Examine the selected species through its grain, growth structure, density, moisture response, natural colour and behaviour under cutting, shaping and finishing. Keep the investigation centred on the actual character of the wood rather than a predetermined product or scene. Let the brief determine how the timber is applied, while retaining the distinctions that make the selected wood recognisable."
     },
     {
       "id": "metals-alloys",
       "domainId": "materials",
       "name": "Metals & Alloys",
-      "description": "Universal metals & alloys principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
+      "description": "Explore metallic composition, weight, hardness, ductility, conductivity, corrosion response and finishing behaviour.",
       "keywords": [
-        "metal",
-        "steel",
-        "aluminium",
-        "aluminum",
-        "titanium",
-        "copper",
-        "brass",
-        "bronze",
-        "iron",
-        "chrome",
-        "alloy",
-        "anodised",
-        "anodized"
+        "materials",
+        "metals-alloys"
       ],
-      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
-      "promptRule": "Develop a reusable metals & alloys direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
+      "focus": "explore metallic composition, weight, hardness, ductility, conductivity, corrosion response and finishing behaviour.",
+      "promptRule": "Develop a universal exploration of the selected metal or alloy. Consider its composition, weight, hardness, ductility, conductivity, corrosion behaviour and response to forming or machining. Represent the material according to its real physical character, including how its surface changes through polishing, brushing, oxidation or coating where relevant. Do not prescribe a particular object or application; let the brief establish the use and keep the metal itself accurately understood."
     },
     {
       "id": "fibres-textiles",
       "domainId": "materials",
       "name": "Fibres & Textiles",
-      "description": "Universal fibres & textiles principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
+      "description": "Explore fibre origin, weave or knit structure, drape, stretch, hand, durability and response to dyeing or finishing.",
       "keywords": [
-        "fibre",
-        "fiber",
-        "textile",
-        "fabric",
-        "woven",
-        "knit",
-        "cotton",
-        "wool",
-        "linen",
-        "silk",
-        "carbon fibre"
+        "materials",
+        "fibres-textiles"
       ],
-      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
-      "promptRule": "Develop a reusable fibres & textiles direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
+      "focus": "explore fibre origin, weave or knit structure, drape, stretch, hand, durability and response to dyeing or finishing.",
+      "promptRule": "Explore the selected fibre or textile as a material in its own right. Identify its source, yarn or filament character, weave or knit structure, weight, drape, stretch, hand feel and durability. Consider how dyeing, washing, abrasion and finishing affect its appearance and performance. Keep the prompt open to any subject or application, allowing the textile's actual behaviour and the creative brief to guide the outcome."
     },
     {
       "id": "stone-mineral",
       "domainId": "materials",
       "name": "Stone & Minerals",
-      "description": "Universal stone & minerals principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
+      "description": "Explore mineral composition, grain, veining, hardness, fracture, porosity, translucency and weathering.",
       "keywords": [
-        "stone",
-        "marble",
-        "granite",
-        "limestone",
-        "slate",
-        "mineral",
-        "concrete",
-        "volcanic",
-        "sediment",
-        "quartz"
+        "materials",
+        "stone-mineral"
       ],
-      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
-      "promptRule": "Develop a reusable stone & minerals direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
-    },
-    {
-      "id": "glass-ceramics",
-      "domainId": "materials",
-      "name": "Glass & Ceramics",
-      "description": "Universal glass & ceramics principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
-      "keywords": [
-        "glass",
-        "ceramic",
-        "porcelain",
-        "stoneware",
-        "enamel",
-        "glaze",
-        "clay",
-        "borosilicate"
-      ],
-      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
-      "promptRule": "Develop a reusable glass & ceramics direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
+      "focus": "explore mineral composition, grain, veining, hardness, fracture, porosity, translucency and weathering.",
+      "promptRule": "Create a universal study of the chosen stone or mineral. Pay attention to its geological character, mineral composition, grain, veining, hardness, fracture, porosity, translucency and weathering. Distinguish natural features from marks introduced by cutting, polishing or other treatment. Avoid assigning the material to a fixed object, setting or style; use the creative brief to determine its application while preserving the specific qualities of the stone."
     },
     {
       "id": "polymers-rubber",
       "domainId": "materials",
       "name": "Polymers & Rubber",
-      "description": "Universal polymers & rubber principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
+      "description": "Explore polymer structure, flexibility, elasticity, hardness, transparency, thermal response and moulding behaviour.",
       "keywords": [
-        "polymer",
-        "plastic",
-        "resin",
-        "rubber",
-        "silicone",
-        "acrylic",
-        "nylon",
-        "urethane",
-        "moulded",
-        "molded"
+        "materials",
+        "polymers-rubber"
       ],
-      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
-      "promptRule": "Develop a reusable polymers & rubber direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
+      "focus": "explore polymer structure, flexibility, elasticity, hardness, transparency, thermal response and moulding behaviour.",
+      "promptRule": "Investigate the selected polymer or rubber through its material identity and practical behaviour. Consider flexibility, elasticity, hardness, resilience, transparency, thermal response, ageing and suitability for moulding, extrusion or other forming methods. Describe the material without assuming a particular product or visual treatment. The intended brief should determine its use; preserve the differences between the selected polymer and other plastics or elastomers."
     },
     {
       "id": "paper-leather",
       "domainId": "materials",
       "name": "Paper, Board & Leather",
-      "description": "Universal paper, board & leather principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
+      "description": "Explore fibre formation, sheet or hide structure, thickness, grain, flexibility, strength, absorbency and surface treatment.",
       "keywords": [
-        "paper",
-        "card",
-        "board",
-        "leather",
-        "hide",
-        "vellum",
-        "pulp",
-        "cardboard"
+        "materials",
+        "paper-leather"
       ],
-      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
-      "promptRule": "Develop a reusable paper, board & leather direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
+      "focus": "explore fibre formation, sheet or hide structure, thickness, grain, flexibility, strength, absorbency and surface treatment.",
+      "promptRule": "Explore the chosen paper, board or leather according to its own structure and handling qualities. Consider fibre formation or hide grain, thickness, weight, flexibility, tear or tensile strength, absorbency, surface texture and response to folding, cutting, embossing or finishing. Keep the application unrestricted. Let the brief decide what is made or represented, without imposing an object, layout or decorative treatment in advance."
     },
     {
       "id": "composites-finishes",
       "domainId": "materials",
       "name": "Composites & Finishes",
-      "description": "Universal composites & finishes principles for physical properties, microstructure, reflectance, fabrication logic and finish behaviour.",
+      "description": "Explore constituent materials, reinforcement, bonding, layered manufacture, surface treatment and performance.",
       "keywords": [
-        "composite",
-        "carbon-fibre",
-        "carbon fiber",
-        "coating",
-        "finish",
-        "paint",
-        "lacquer",
-        "patina",
-        "laminate"
+        "materials",
+        "composites-finishes"
       ],
-      "focus": "physical properties, microstructure, reflectance, fabrication logic and finish behaviour",
-      "promptRule": "Develop a reusable composites & finishes direction using physical properties, microstructure, reflectance, fabrication logic and finish behaviour. Keep the instruction subject-neutral, avoid prescribing a scene or one-off arrangement, and make every decision serve the creative brief."
+      "focus": "explore constituent materials, reinforcement, bonding, layered manufacture, surface treatment and performance.",
+      "promptRule": "Create a universal material exploration of the selected composite or finish. Identify its constituent materials, reinforcement, bonding method, manufacturing process and resulting performance. Examine the actual surface response, edge condition, wear, repairability and limits of the finish. Avoid treating all composites as interchangeable or prescribing a standard visual effect. Keep the final application open so the material can be used appropriately within different creative briefs."
     },
     {
       "id": "wood-grain",
@@ -1831,6 +1757,311 @@
       ],
       "focus": "protective structure, unboxing sequence, display logic and collection information.",
       "promptRule": "Apply protective structure, unboxing sequence, display logic and collection information. as a reusable design system. Keep the direction subject-neutral and adaptable to different briefs; prioritise clarity, internal consistency and functional purpose."
+    },
+    {
+      "id": "wood-timber",
+      "domainId": "materials",
+      "name": "Wood & Timber",
+      "description": "Explore wood and timber through grain, cellular structure, moisture response, density, natural variation and working characteristics.",
+      "keywords": [
+        "materials",
+        "wood-timber"
+      ],
+      "focus": "explore wood and timber through grain, cellular structure, moisture response, density, natural variation and working characteristics.",
+      "promptRule": "Create a universal material study of wood and timber. Examine the selected species through its grain, growth structure, density, moisture response, natural colour and behaviour under cutting, shaping and finishing. Keep the investigation centred on the actual character of the wood rather than a predetermined product or scene. Let the brief determine how the timber is applied, while retaining the distinctions that make the selected wood recognisable."
+    },
+    {
+      "id": "metals-alloys",
+      "domainId": "materials",
+      "name": "Metals & Alloys",
+      "description": "Explore metallic composition, weight, hardness, ductility, conductivity, corrosion response and finishing behaviour.",
+      "keywords": [
+        "materials",
+        "metals-alloys"
+      ],
+      "focus": "explore metallic composition, weight, hardness, ductility, conductivity, corrosion response and finishing behaviour.",
+      "promptRule": "Develop a universal exploration of the selected metal or alloy. Consider its composition, weight, hardness, ductility, conductivity, corrosion behaviour and response to forming or machining. Represent the material according to its real physical character, including how its surface changes through polishing, brushing, oxidation or coating where relevant. Do not prescribe a particular object or application; let the brief establish the use and keep the metal itself accurately understood."
+    },
+    {
+      "id": "fibres-textiles",
+      "domainId": "materials",
+      "name": "Fibres & Textiles",
+      "description": "Explore fibre origin, weave or knit structure, drape, stretch, hand, durability and response to dyeing or finishing.",
+      "keywords": [
+        "materials",
+        "fibres-textiles"
+      ],
+      "focus": "explore fibre origin, weave or knit structure, drape, stretch, hand, durability and response to dyeing or finishing.",
+      "promptRule": "Explore the selected fibre or textile as a material in its own right. Identify its source, yarn or filament character, weave or knit structure, weight, drape, stretch, hand feel and durability. Consider how dyeing, washing, abrasion and finishing affect its appearance and performance. Keep the prompt open to any subject or application, allowing the textile's actual behaviour and the creative brief to guide the outcome."
+    },
+    {
+      "id": "stone-mineral",
+      "domainId": "materials",
+      "name": "Stone & Minerals",
+      "description": "Explore mineral composition, grain, veining, hardness, fracture, porosity, translucency and weathering.",
+      "keywords": [
+        "materials",
+        "stone-mineral"
+      ],
+      "focus": "explore mineral composition, grain, veining, hardness, fracture, porosity, translucency and weathering.",
+      "promptRule": "Create a universal study of the chosen stone or mineral. Pay attention to its geological character, mineral composition, grain, veining, hardness, fracture, porosity, translucency and weathering. Distinguish natural features from marks introduced by cutting, polishing or other treatment. Avoid assigning the material to a fixed object, setting or style; use the creative brief to determine its application while preserving the specific qualities of the stone."
+    },
+    {
+      "id": "polymers-rubber",
+      "domainId": "materials",
+      "name": "Polymers & Rubber",
+      "description": "Explore polymer structure, flexibility, elasticity, hardness, transparency, thermal response and moulding behaviour.",
+      "keywords": [
+        "materials",
+        "polymers-rubber"
+      ],
+      "focus": "explore polymer structure, flexibility, elasticity, hardness, transparency, thermal response and moulding behaviour.",
+      "promptRule": "Investigate the selected polymer or rubber through its material identity and practical behaviour. Consider flexibility, elasticity, hardness, resilience, transparency, thermal response, ageing and suitability for moulding, extrusion or other forming methods. Describe the material without assuming a particular product or visual treatment. The intended brief should determine its use; preserve the differences between the selected polymer and other plastics or elastomers."
+    },
+    {
+      "id": "paper-leather",
+      "domainId": "materials",
+      "name": "Paper, Board & Leather",
+      "description": "Explore fibre formation, sheet or hide structure, thickness, grain, flexibility, strength, absorbency and surface treatment.",
+      "keywords": [
+        "materials",
+        "paper-leather"
+      ],
+      "focus": "explore fibre formation, sheet or hide structure, thickness, grain, flexibility, strength, absorbency and surface treatment.",
+      "promptRule": "Explore the chosen paper, board or leather according to its own structure and handling qualities. Consider fibre formation or hide grain, thickness, weight, flexibility, tear or tensile strength, absorbency, surface texture and response to folding, cutting, embossing or finishing. Keep the application unrestricted. Let the brief decide what is made or represented, without imposing an object, layout or decorative treatment in advance."
+    },
+    {
+      "id": "composites-finishes",
+      "domainId": "materials",
+      "name": "Composites & Finishes",
+      "description": "Explore constituent materials, reinforcement, bonding, layered manufacture, surface treatment and performance.",
+      "keywords": [
+        "materials",
+        "composites-finishes"
+      ],
+      "focus": "explore constituent materials, reinforcement, bonding, layered manufacture, surface treatment and performance.",
+      "promptRule": "Create a universal material exploration of the selected composite or finish. Identify its constituent materials, reinforcement, bonding method, manufacturing process and resulting performance. Examine the actual surface response, edge condition, wear, repairability and limits of the finish. Avoid treating all composites as interchangeable or prescribing a standard visual effect. Keep the final application open so the material can be used appropriately within different creative briefs."
+    },
+    {
+      "id": "glass-soda-lime",
+      "domainId": "materials",
+      "name": "Soda-Lime Glass",
+      "description": "Common glass used in containers, windows and formed glass products.",
+      "keywords": [
+        "materials",
+        "glass-soda-lime"
+      ],
+      "focus": "common glass used in containers, windows and formed glass products.",
+      "promptRule": "Study soda-lime glass through its familiar clarity, green edge tint where present, working temperature, forming behaviour, thickness and surface condition. Account for the way light passes through the material and how cutting, moulding, annealing or surface treatment changes it. Keep the application open to the brief; do not assign a specific vessel, window or scene."
+    },
+    {
+      "id": "glass-borosilicate",
+      "domainId": "materials",
+      "name": "Borosilicate Glass",
+      "description": "Heat-resistant glass known for low thermal expansion and chemical durability.",
+      "keywords": [
+        "materials",
+        "glass-borosilicate"
+      ],
+      "focus": "heat-resistant glass known for low thermal expansion and chemical durability.",
+      "promptRule": "Explore borosilicate glass with attention to its low thermal expansion, thermal-shock resistance, chemical durability, clarity and forming limits. Distinguish it from ordinary soda-lime glass through properties that affect its real use. Allow the brief to determine the subject and application, while keeping the material's temperature performance and physical behaviour accurate."
+    },
+    {
+      "id": "glass-lead-crystal",
+      "domainId": "materials",
+      "name": "Lead Crystal Glass",
+      "description": "High-refractive-index glass associated with brilliance, dispersion and weight.",
+      "keywords": [
+        "materials",
+        "glass-lead-crystal"
+      ],
+      "focus": "high-refractive-index glass associated with brilliance, dispersion and weight.",
+      "promptRule": "Create a material-specific study of lead crystal glass. Consider its refractive index, dispersion, brilliance, density, weight, clarity and response to cutting or polishing. Show optical effects only where they follow from the glass itself and its actual treatment. Do not prescribe a decorative object or arrangement; keep the material available for any application the brief requires."
+    },
+    {
+      "id": "glass-optical",
+      "domainId": "materials",
+      "name": "Optical Glass",
+      "description": "Precision glass formulated for controlled refractive and transmission properties.",
+      "keywords": [
+        "materials",
+        "glass-optical"
+      ],
+      "focus": "precision glass formulated for controlled refractive and transmission properties.",
+      "promptRule": "Explore optical glass as a precision material. Focus on refractive index, dispersion, transmission, homogeneity, inclusions, surface accuracy and the requirements of optical finishing. Avoid inventing lens geometry or a particular instrument unless the brief asks for one. Preserve the distinction between optical-grade glass and ordinary transparent glass, and let the intended application guide all further decisions."
+    },
+    {
+      "id": "glass-stained",
+      "domainId": "materials",
+      "name": "Stained Glass",
+      "description": "Coloured glass whose hue may be integral to the body or introduced through surface treatment.",
+      "keywords": [
+        "materials",
+        "glass-stained"
+      ],
+      "focus": "coloured glass whose hue may be integral to the body or introduced through surface treatment.",
+      "promptRule": "Study stained glass through the origin and distribution of its colour, transparency, opacity, texture and response to transmitted light. Distinguish body-coloured glass from flashed or surface-treated examples where relevant. Treat colour as a property of the selected glass rather than a preset palette. Leave the final subject and use open to the creative brief."
+    },
+    {
+      "id": "glass-fused",
+      "domainId": "materials",
+      "name": "Fused Glass",
+      "description": "Glass formed by joining compatible pieces through controlled kiln heating.",
+      "keywords": [
+        "materials",
+        "glass-fused"
+      ],
+      "focus": "glass formed by joining compatible pieces through controlled kiln heating.",
+      "promptRule": "Explore fused glass through compatibility, coefficient of expansion, kiln-forming behaviour, thickness, edge quality and the character of the joined surfaces. Consider how heat changes the relationship between separate pieces without assuming a specific pattern or object. Keep the prompt universal: the material process is the subject, and the creative brief decides what form or application is appropriate."
+    },
+    {
+      "id": "glass-dichroic",
+      "domainId": "materials",
+      "name": "Dichroic Glass",
+      "description": "Coated glass that reflects and transmits different colours depending on viewing conditions.",
+      "keywords": [
+        "materials",
+        "glass-dichroic"
+      ],
+      "focus": "coated glass that reflects and transmits different colours depending on viewing conditions.",
+      "promptRule": "Investigate dichroic glass through its optical coating, reflected and transmitted colour, viewing angle, illumination and substrate. Describe the colour shift as a real optical response rather than a generic iridescent effect. Do not prescribe a lighting setup or object. Let the brief establish the context while retaining the material's distinctive two-way colour behaviour."
+    },
+    {
+      "id": "glass-tempered",
+      "domainId": "materials",
+      "name": "Tempered Glass",
+      "description": "Heat-treated safety glass with characteristic strength and fragmentation behaviour.",
+      "keywords": [
+        "materials",
+        "glass-tempered"
+      ],
+      "focus": "heat-treated safety glass with characteristic strength and fragmentation behaviour.",
+      "promptRule": "Explore tempered glass as a heat-treated safety material. Account for its surface compression, strength, edge sensitivity, thickness, optical quality and characteristic fragmentation when broken. Distinguish it from annealed or laminated glass and avoid implying that tempering makes it unbreakable. Keep the application open and describe only properties relevant to the brief."
+    },
+    {
+      "id": "ceramic-porcelain",
+      "domainId": "materials",
+      "name": "Porcelain",
+      "description": "Fine, dense ceramic body valued for whiteness, vitrification and low porosity.",
+      "keywords": [
+        "materials",
+        "ceramic-porcelain"
+      ],
+      "focus": "fine, dense ceramic body valued for whiteness, vitrification and low porosity.",
+      "promptRule": "Create a universal study of porcelain based on its fine particle structure, whiteness, translucency where applicable, vitrification, low porosity and firing behaviour. Consider how glaze, unglazed surfaces and wall thickness affect its appearance and performance. Do not assume tableware, sculpture or architecture; allow the brief to define the application while keeping porcelain's material identity clear."
+    },
+    {
+      "id": "ceramic-bone-china",
+      "domainId": "materials",
+      "name": "Bone China",
+      "description": "Translucent ceramic body made with bone ash and known for a light, refined structure.",
+      "keywords": [
+        "materials",
+        "ceramic-bone-china"
+      ],
+      "focus": "translucent ceramic body made with bone ash and known for a light, refined structure.",
+      "promptRule": "Explore bone china through its composition, translucency, whiteness, strength, lightness and firing characteristics. Distinguish its body and response to light from porcelain and other fine ceramics. Consider glaze and edge thickness only where relevant to the material being described. Leave the intended object or use unspecified so the prompt remains adaptable to different briefs."
+    },
+    {
+      "id": "ceramic-stoneware",
+      "domainId": "materials",
+      "name": "Stoneware",
+      "description": "Vitrified, durable ceramic body with a broad range of natural clay and glaze finishes.",
+      "keywords": [
+        "materials",
+        "ceramic-stoneware"
+      ],
+      "focus": "vitrified, durable ceramic body with a broad range of natural clay and glaze finishes.",
+      "promptRule": "Study stoneware through its clay body, firing range, density, water absorption, strength and surface response. Consider the differences between glazed and unglazed finishes and the way mineral content affects the fired colour. Avoid assigning a standard rustic or handmade aesthetic. Let the specific stoneware and creative brief determine the final treatment."
+    },
+    {
+      "id": "ceramic-earthenware",
+      "domainId": "materials",
+      "name": "Earthenware",
+      "description": "Porous, lower-fired ceramic body with varied colour and glaze requirements.",
+      "keywords": [
+        "materials",
+        "ceramic-earthenware"
+      ],
+      "focus": "porous, lower-fired ceramic body with varied colour and glaze requirements.",
+      "promptRule": "Explore earthenware through its clay composition, lower firing temperature, porosity, colour and need for suitable sealing or glaze where required. Describe the body honestly rather than presenting it as vitrified stoneware or porcelain. Keep the subject and application open, allowing the brief to determine how its particular surface and practical limits are used."
+    },
+    {
+      "id": "ceramic-terracotta",
+      "domainId": "materials",
+      "name": "Terracotta",
+      "description": "Iron-rich fired clay commonly recognised by its warm natural body colour.",
+      "keywords": [
+        "materials",
+        "ceramic-terracotta"
+      ],
+      "focus": "iron-rich fired clay commonly recognised by its warm natural body colour.",
+      "promptRule": "Create a material study of terracotta based on its clay content, iron-derived colour, porosity, texture, firing variation and response to weathering or sealing. Distinguish the natural body from applied coatings and glazes. Do not automatically turn terracotta into a pot, tile or architectural feature; let the brief decide the application."
+    },
+    {
+      "id": "ceramic-raku",
+      "domainId": "materials",
+      "name": "Raku Ceramics",
+      "description": "Ceramics produced through a rapid firing and removal process with distinctive surface outcomes.",
+      "keywords": [
+        "materials",
+        "ceramic-raku"
+      ],
+      "focus": "ceramics produced through a rapid firing and removal process with distinctive surface outcomes.",
+      "promptRule": "Explore raku ceramics through the specific firing and post-firing process, thermal shock, glaze response, reduction effects and resulting surface variation. Treat cracks, metallic effects and carbon marking as process-dependent outcomes rather than guaranteed decoration. Keep the prompt open to different forms and uses, and avoid prescribing a particular raku appearance."
+    },
+    {
+      "id": "ceramic-celadon",
+      "domainId": "materials",
+      "name": "Celadon Ceramics",
+      "description": "Glazed ceramics associated with subtle green-blue tones and glaze depth.",
+      "keywords": [
+        "materials",
+        "ceramic-celadon"
+      ],
+      "focus": "glazed ceramics associated with subtle green-blue tones and glaze depth.",
+      "promptRule": "Study celadon ceramics through glaze chemistry, thickness, firing atmosphere, colour range, translucency and the way the glaze interacts with the ceramic body. Avoid reducing celadon to a single green hue or a fixed historical style. Let the chosen material and brief determine its presentation while retaining the qualities specific to celadon glaze."
+    },
+    {
+      "id": "ceramic-technical",
+      "domainId": "materials",
+      "name": "Technical Ceramics",
+      "description": "Engineered ceramic materials developed for defined mechanical, thermal, electrical or chemical performance.",
+      "keywords": [
+        "materials",
+        "ceramic-technical"
+      ],
+      "focus": "engineered ceramic materials developed for defined mechanical, thermal, electrical or chemical performance.",
+      "promptRule": "Explore technical ceramics through the performance requirements that define the selected composition, such as hardness, wear resistance, thermal stability, electrical insulation, dielectric behaviour or chemical resistance. Identify relevant manufacturing and finishing constraints without inventing specifications. Keep the application open until the brief establishes it, and distinguish engineered ceramic materials from decorative pottery."
+    },
+    {
+      "id": "glass-ceramics",
+      "domainId": "complex-detail",
+      "name": "Glass & Ceramics — Complex Studies",
+      "description": "Legacy advanced glass and ceramic prompt studies retained in the dedicated complex department.",
+      "keywords": [
+        "glass",
+        "ceramics",
+        "complex",
+        "detail",
+        "advanced study"
+      ],
+      "focus": "advanced glass and ceramic specifications and detailed material studies",
+      "promptRule": "Use detailed material-specific requirements to develop the glass or ceramic brief. Resolve technical behaviour, production constraints and the requested level of detail without flattening the work into a generic universal material prompt."
+    },
+    {
+      "id": "complex-detail-general",
+      "domainId": "complex-detail",
+      "name": "Advanced Creative Specifications",
+      "description": "Detailed, multi-layered and technically directed prompts for complex creative requirements.",
+      "keywords": [
+        "complex",
+        "detail",
+        "advanced specification",
+        "technical direction"
+      ],
+      "focus": "complex construction, detailed specification, interdependent requirements and technical direction",
+      "promptRule": "Develop the brief through its full set of technical, structural, visual and functional requirements. Resolve dependencies, constraints and interactions explicitly. Retain the depth needed by the task; do not simplify a complex brief into a generic universal material prompt."
     }
   ]
 }
