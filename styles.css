@@ -96,3 +96,9 @@
 .builder-output-tools{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
 @media(max-width:1050px){.builder-workspace{grid-template-columns:1fr}.builder-output{position:static}.builder-output textarea{min-height:280px}}
 @media(max-width:680px){.builder-modebar{gap:4px}.builder-mode{display:grid;gap:4px;padding:10px 7px;font-size:9px}.builder-mode small{font-size:8px}.builder-workspace-main,.builder-output{padding:12px}.builder-select-grid{grid-template-columns:1fr}.builder-fields .field{grid-template-columns:1fr;gap:7px}.field-edit{align-items:stretch}.builder-output textarea{min-height:260px}.builder-compatibility{grid-template-columns:auto auto}.builder-compatibility small{grid-column:1/-1;text-align:left}}
+
+/* Universal cross-discipline builder control */
+.discipline-blend-label{display:flex;flex-direction:column;gap:8px;max-width:100%;margin:10px 0 16px;font-size:11px;letter-spacing:.08em;color:var(--muted)}
+.discipline-blend-label select{min-height:112px;max-width:100%;padding:10px;background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:4px}
+.discipline-blend-label option{padding:5px}
+.discipline-blend-label small{font-size:10px;letter-spacing:0;color:var(--muted)}
