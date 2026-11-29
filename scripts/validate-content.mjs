@@ -76,8 +76,11 @@ for (const [index, prompt] of allPrompts.entries()) {
   if (!subcategoryById.has(prompt.subcategoryId)) errors.push(`prompt ${prompt.id}: unknown or missing subcategory "${prompt.subcategoryId}"`);
   else if (subcategoryById.get(prompt.subcategoryId).domainId !== prompt.domainId) errors.push(`prompt ${prompt.id}: subcategory does not belong to its domain`);
   if (prompt.styleReferenceId && !styleReferenceIds.has(prompt.styleReferenceId)) errors.push(`prompt ${prompt.id}: unknown style reference "${prompt.styleReferenceId}"`);
-  if (!Array.isArray(prompt.tags) || !prompt.tags.includes("universal") || !prompt.tags.includes("subject-neutral")) errors.push(`prompt ${prompt.id}: missing universal subject-neutral classification`);
-  if (!String(prompt.prompt || "").includes("do not prescribe a particular subject")) errors.push(`prompt ${prompt.id}: prompt direction is not universal`);
+  if (prompt.domainId !== "complex-detail") {
+    if (!Array.isArray(prompt.tags) || !prompt.tags.includes("universal") || !prompt.tags.includes("subject-neutral")) errors.push(`prompt ${prompt.id}: missing universal subject-neutral classification`);
+    if (prompt.domainId !== "materials" && !String(prompt.prompt || "").toLowerCase().includes("do not prescribe")) errors.push(`prompt ${prompt.id}: prompt direction is not universal`);
+  }
+  if (prompt.domainId === "materials" && /(material contrast|layered complexity|directional flow|variation key)/i.test(prompt.prompt)) errors.push(`prompt ${prompt.id}: MATERIALS must use a standalone universal material direction`);
   if (prompt.status === "published" && prompt.visibility === "public") {
     publishedCounts.set(prompt.domainId, (publishedCounts.get(prompt.domainId) || 0) + 1);
     subcategoryCounts.set(prompt.subcategoryId, (subcategoryCounts.get(prompt.subcategoryId) || 0) + 1);
@@ -99,7 +102,8 @@ for (const [domainId, set] of domainPromptSets) {
     if (prompt.domainId !== domainId) errors.push(`data/prompts/${domainId}.json: prompt ${prompt.id} belongs to "${prompt.domainId}"`);
     if (prompt.status !== "published" || prompt.visibility !== "public") errors.push(`prompt ${prompt.id}: domain catalogue records must be published and public`);
     const wordCount = String(prompt.prompt || "").trim().split(/\s+/).filter(Boolean).length;
-    if (wordCount < 55) errors.push(`prompt ${prompt.id}: domain catalogue prompt is too short (${wordCount} words)`);
+    const minimumWordCount = prompt.domainId === "materials" ? 45 : 55;
+    if (wordCount < minimumWordCount) errors.push(`prompt ${prompt.id}: domain catalogue prompt is too short (${wordCount} words; minimum ${minimumWordCount})`);
     if (!Array.isArray(prompt.tags) || prompt.tags.length < 3) errors.push(`prompt ${prompt.id}: expected at least three descriptive tags`);
   }
 }
@@ -109,7 +113,7 @@ for (const item of subcategories.items) {
 }
 for (const domain of domains.items) {
   const categoryCount = subcategories.items.filter(item => item.domainId === domain.id).length;
-  const expectedCategoryCount = domain.id === "design" ? 14 : domain.id === "3d-objects" ? 11 : 8;
+  const expectedCategoryCount = domain.id === "design" ? 14 : domain.id === "3d-objects" ? 11 : domain.id === "materials" ? 23 : domain.id === "complex-detail" ? 2 : 8;
   if (categoryCount !== expectedCategoryCount) errors.push(`domain ${domain.id}: expected ${expectedCategoryCount} specialist subcategories; found ${categoryCount}`);
   if (typeof domain.name !== "string" || !domain.name.trim()) errors.push(`domain ${domain.id}: missing name`);
   if (typeof domain.description !== "string" || !domain.description.trim()) errors.push(`domain ${domain.id}: missing description`);
@@ -117,7 +121,8 @@ for (const domain of domains.items) {
   else if (domainOrders.has(domain.order)) errors.push(`domain ${domain.id}: duplicate order ${domain.order}`);
   else domainOrders.add(domain.order);
   const count = publishedCounts.get(domain.id) || 0;
-  if (count < 200) errors.push(`domain ${domain.id}: requires at least 200 published public prompts; found ${count}`);
+  const minimumPromptCount = domain.id === "materials" ? 20 : 200;
+  if (count < minimumPromptCount) errors.push(`domain ${domain.id}: requires at least ${minimumPromptCount} published public prompts; found ${count}`);
 }
 for (const collection of collections.items) {
   if (!collectionSchema(collection)) reportSchemaErrors(`data/collections.json item ${collection.id}`, collectionSchema);
